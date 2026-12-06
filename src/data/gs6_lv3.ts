@@ -644,5 +644,1283 @@ export const GS6_LEVEL3: IC3Question[] = [
       { left: "[___] can be used to represent either Input or Output in a flowchart.", right: "C (Parallelogram)" },
       { left: "[___] marks the beginning and end of a flowchart.", right: "A (Terminator)" }
     ]
+  },
+
+  // Dữ liệu câu hỏi Level 3 — LV3_OT1 (id: "lv3-ot1-01-en" -> "lv3-ot1-40-en", language: "en", levelId: "level-3", subsetId: "OT1")
+
+  {
+    id: "lv3-ot1-01-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 1,
+    type: "multiple_choice",
+    text: "In the following image, which information is System information used to identify the Model number of the PC?",
+    options: [
+      { key: "A", text: "81Y6" },
+      { key: "B", text: "UEFI" },
+      { key: "C", text: "10.0.18363 Build 18363" },
+      { key: "D", text: "x64-based PC" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-02-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 2,
+    type: "multiple_choice",
+    text: "Why is it important for a user to know the OS and OS version? (Choose two)",
+    options: [
+      { key: "A", text: "Tasks differ between operating systems" },
+      { key: "B", text: "Version updates are available" },
+      { key: "C", text: "Software is expensive" },
+      { key: "D", text: "Many apps are free" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-ot1-03-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 3,
+    type: "matching",
+    text: "Place the steps for using the Start Menu to uninstall Outlook on a PC in the correct order.",
+    pairs: [
+      { left: "Select the Start Menu icon", right: "Step 1" },
+      { left: "Select and hold (or right-click) Outlook", right: "Step 2" },
+      { left: "Select Uninstall", right: "Step 3" }
+    ]
+  },
+  {
+    id: "lv3-ot1-04-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 4,
+    type: "multiple_choice",
+    text: "Select the appropriate word to complete the following statement: \"A Computer Model Number is a personalized number assigned to a computer by its __________ manufacturer.\"",
+    options: [
+      { key: "A", text: "Software" },
+      { key: "B", text: "Model" },
+      { key: "C", text: "OS" },
+      { key: "D", text: "Hardware" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-05-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 5,
+    type: "multiple_choice",
+    text: "You need to find drivers for a Windows 10 laptop computer. Device Manager displays \"unknown device\" for a few device components. What should you do?",
+    options: [
+      { key: "A", text: "Restart the computer and use the repair tool for Windows 10" },
+      { key: "B", text: "From Device Manager, scan for hardware changes" },
+      { key: "C", text: "Use the computer's Model Number to find drivers on the laptop manufacturer's website" },
+      { key: "D", text: "Buy driver installation software from the store that sold the computer" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-06-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 6,
+    type: "multiple_choice",
+    text: "For an application to work, what must a computer's hardware and software have in common?",
+    options: [
+      { key: "A", text: "Special Program" },
+      { key: "B", text: "Binary Language" },
+      { key: "C", text: "Supplemental Code" },
+      { key: "D", text: "Network" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-07-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 7,
+    type: "matching",
+    text: "Place the steps for using the Apple Menu to check for updates on a Mac in the correct order.",
+    pairs: [
+      { left: "Select the Apple Menu icon", right: "Step 1" },
+      { left: "Select System Preferences", right: "Step 2" },
+      { left: "Select Software Update", right: "Step 3" }
+    ]
+  },
+  {
+    id: "lv3-ot1-08-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 8,
+    type: "yes_no",
+    text: "You post a video to your company's website. Users complain that the video takes too long to load. You need to reduce video loading time. For each action, select Yes if the action helps load the video faster, or No if it does not.",
+    statements: [
+      { text: "Increase the video bit rate", correct: "False" },
+      { text: "Convert the video to HTML5", correct: "True" },
+      { text: "Decrease the video resolution", correct: "True" },
+      { text: "Replace the video with an uncompressed version", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot1-09-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 9,
+    type: "multiple_choice",
+    text: "What is the effect of increasing image resolution before taking a photo?",
+    options: [
+      { key: "A", text: "The image becomes pixelated" },
+      { key: "B", text: "Image quality is improved" },
+      { key: "C", text: "Image dimensions are smaller" },
+      { key: "D", text: "File size is reduced" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-10-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 10,
+    type: "multiple_choice",
+    text: "A user presses the power button, but the computer does not start. Which actions can the user take to troubleshoot the problem? (Choose three)",
+    options: [
+      { key: "A", text: "Check if a circuit breaker tripped" },
+      { key: "B", text: "Switch to a new computer" },
+      { key: "C", text: "Make sure the outlet is working" },
+      { key: "D", text: "Wait 24 hours before trying to turn the computer back on" },
+      { key: "E", text: "Make sure the power cable is plugged in" }
+    ],
+    correctKeys: ["A", "C", "E"]
+  },
+  {
+    id: "lv3-ot1-11-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 11,
+    type: "multiple_choice",
+    text: "Software communicates with and provides ________________ for hardware.",
+    options: [
+      { key: "A", text: "Suggestions" },
+      { key: "B", text: "Instructions" },
+      { key: "C", text: "Assistance" },
+      { key: "D", text: "Malware" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-12-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 12,
+    type: "multiple_choice",
+    text: "Which program can be used to close a frozen application?",
+    options: [
+      { key: "A", text: "Windows Update" },
+      { key: "B", text: "Settings" },
+      { key: "C", text: "Finder" },
+      { key: "D", text: "Task Manager" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-13-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 13,
+    type: "multiple_choice",
+    text: "__________________ involves machines programmed to think and perform actions like humans.",
+    options: [
+      { key: "A", text: "SCADA systems" },
+      { key: "B", text: "RNGs" },
+      { key: "C", text: "iRobot" },
+      { key: "D", text: "Artificial Intelligence" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-14-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 14,
+    type: "multiple_choice",
+    text: "Which action helps remove personal data from a device?",
+    options: [
+      { key: "A", text: "Software update" },
+      { key: "B", text: "Quick scan" },
+      { key: "C", text: "Turn off the device" },
+      { key: "D", text: "Factory reset" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-15-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 15,
+    type: "multiple_choice",
+    text: "Which type of software is unlicensed and not protected by copyright?",
+    options: [
+      { key: "A", text: "Permissive" },
+      { key: "B", text: "Freeware" },
+      { key: "C", text: "Public Domain" },
+      { key: "D", text: "Copyleft" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-16-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 16,
+    type: "multiple_choice",
+    text: "Which option is assigned to each software version?",
+    options: [
+      { key: "A", text: "Unchangeable settings" },
+      { key: "B", text: "Different encryption" },
+      { key: "C", text: "Unique version name" },
+      { key: "D", text: "Topical guide" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-17-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 17,
+    type: "multiple_choice",
+    text: "How do cloud data centers negatively impact the environment? (Choose two)",
+    options: [
+      { key: "A", text: "They use chemical coolants, often made from hazardous materials" },
+      { key: "B", text: "They are built in cold climates, harming the habitats of polar bears and other wildlife" },
+      { key: "C", text: "They use significant amounts of electricity drawn from non-renewable energy sources" },
+      { key: "D", text: "They dump waste heat into nearby water sources, raising temperatures beyond what aquatic life can survive" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot1-18-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 18,
+    type: "multiple_choice",
+    text: "Which type of software does not allow sharing or modifying source code?",
+    options: [
+      { key: "A", text: "Shareware" },
+      { key: "B", text: "Closed Source" },
+      { key: "C", text: "Freeware" },
+      { key: "D", text: "Public Domain" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-19-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 19,
+    type: "yes_no",
+    text: "For each statement about automation technology, select True or False.",
+    statements: [
+      { text: "Automation will replace some existing job roles", correct: "True" },
+      { text: "Automation will create new job roles", correct: "True" },
+      { text: "Activities requiring social interaction are more likely to be automated than others", correct: "False" },
+      { text: "Activities requiring physical manipulation in the environment are predicted to be more likely to be automated than others", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot1-20-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Which keyboard shortcuts are commonly used across software applications? (Choose two)",
+    options: [
+      { key: "A", text: "Ctrl+C" },
+      { key: "B", text: "Shift+P" },
+      { key: "C", text: "Shift+S" },
+      { key: "D", text: "Ctrl+D" },
+      { key: "E", text: "Ctrl+P" }
+    ],
+    correctKeys: ["A", "E"]
+  },
+  {
+    id: "lv3-ot1-21-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 21,
+    type: "multiple_choice",
+    text: "Nowadays, devices can become obsolete very quickly. What should users do with a device they want to dispose of?",
+    options: [
+      { key: "A", text: "Use it for an art project" },
+      { key: "B", text: "Recycle it" },
+      { key: "C", text: "Store it for future generations" },
+      { key: "D", text: "Throw it away" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-22-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 22,
+    type: "multiple_choice",
+    text: "What is the most common video file format used for posting to social media?",
+    options: [
+      { key: "A", text: "MP4" },
+      { key: "B", text: "SAV" },
+      { key: "C", text: "PRO" },
+      { key: "D", text: "JPEG" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-23-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Which statements are true about a high-resolution file compared to a low-resolution file? (Choose three)",
+    options: [
+      { key: "A", text: "Longer download time" },
+      { key: "B", text: "Greater sharpness and clarity" },
+      { key: "C", text: "Shorter download time" },
+      { key: "D", text: "Reduced pixel count" },
+      { key: "E", text: "Larger file size" }
+    ],
+    correctKeys: ["A", "B", "E"]
+  },
+  {
+    id: "lv3-ot1-24-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Which keyboard shortcut can you use to save a document?",
+    options: [
+      { key: "A", text: "Ctrl+S" },
+      { key: "B", text: "Ctrl+P" },
+      { key: "C", text: "Ctrl+D" },
+      { key: "D", text: "Ctrl+C" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-25-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "For which media types is the WAV file format commonly used? (Choose three)",
+    options: [
+      { key: "A", text: "TV" },
+      { key: "B", text: "CDs" },
+      { key: "C", text: "Social Media Posts" },
+      { key: "D", text: "DVDs" },
+      { key: "E", text: "Web Pages" },
+      { key: "F", text: "Web Videos" }
+    ],
+    correctKeys: ["A", "B", "D"]
+  },
+  {
+    id: "lv3-ot1-26-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "Is the following statement True or False: \"One benefit of cloud versioning is that users can store multiple versions of a file.\"",
+    options: [
+      { key: "A", text: "True" },
+      { key: "B", text: "False" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-27-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Is the following statement True or False: \"Older devices can play HD content just as well as newer devices, so exporting in 1080p is always a good idea.\"",
+    options: [
+      { key: "A", text: "True" },
+      { key: "B", text: "False" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-28-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Is the following statement True or False: \"Users can do whatever they want after installing their software. They are not required to read the software license.\"",
+    options: [
+      { key: "A", text: "True" },
+      { key: "B", text: "False" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-29-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "You need to find out which version of Windows your computer is running. In which area of the Settings window should you do this?",
+    options: [
+      { key: "A", text: "System" },
+      { key: "B", text: "Devices" },
+      { key: "C", text: "Personalization" },
+      { key: "D", text: "Update & Security" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-30-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Experts are concerned that society will lose certain skills due to reliance on technology. Which skills may be used less because of technology? (Choose three)",
+    options: [
+      { key: "A", text: "Mental math" },
+      { key: "B", text: "Organization" },
+      { key: "C", text: "Dexterity" },
+      { key: "D", text: "Hand-eye coordination" },
+      { key: "E", text: "Map navigation" },
+      { key: "F", text: "Memorization" }
+    ],
+    correctKeys: ["A", "E", "F"]
+  },
+  {
+    id: "lv3-ot1-31-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "You plan to sell your computer. You delete personal files on the hard drive and then empty the Recycle Bin or Trash. What data remains on your hard drive?",
+    options: [
+      { key: "A", text: "References to the files on the hard drive are deleted. File data still remains" },
+      { key: "B", text: "Nothing remains. References to the files on the hard drive and file data are completely deleted" },
+      { key: "C", text: "Everything remains. References to the files on the hard drive still remain. File data still remains" },
+      { key: "D", text: "References to the files on the hard drive still remain. File data is deleted" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-32-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 32,
+    type: "multiple_choice",
+    text: "Which options are examples of AI? (Choose two)",
+    options: [
+      { key: "A", text: "Predicting fraudulent banking transactions" },
+      { key: "B", text: "Recording music" },
+      { key: "C", text: "Converting speech to text" },
+      { key: "D", text: "Using GPS" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot1-33-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 33,
+    type: "multiple_choice",
+    text: "You save and edit files on Google Drive with Cloud Versioning enabled. You delete the live version of a file without specifying a Generation Number. Which statement is true about the result?",
+    options: [
+      { key: "A", text: "The Live Version is permanently deleted" },
+      { key: "B", text: "The Live Version becomes a Noncurrent Version and retains its Generation Number" },
+      { key: "C", text: "A copy of a Noncurrent Version replaces the Live Version and receives a new Generation Number" },
+      { key: "D", text: "The Noncurrent Version is permanently deleted" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-34-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 34,
+    type: "multiple_choice",
+    text: "What happens when you enlarge a small bitmap image downloaded from a website?",
+    options: [
+      { key: "A", text: "Image file size decreases" },
+      { key: "B", text: "Image resolution decreases" },
+      { key: "C", text: "The image becomes pixelated" },
+      { key: "D", text: "The image becomes sharper" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-35-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 35,
+    type: "multiple_choice",
+    text: "Your computer runs Windows 10 with Microsoft Edge, Microsoft Internet Explorer, and Google Chrome installed. Whenever you click a web link in your email, it opens in Microsoft Edge, but you want it to open in Google Chrome. Which setting should you customize on your computer?",
+    options: [
+      { key: "A", text: "Notifications" },
+      { key: "B", text: "Task Manager" },
+      { key: "C", text: "Email Privacy Settings" },
+      { key: "D", text: "Default Apps" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-36-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 36,
+    type: "multiple_choice",
+    text: "Which types of data are deleted when an Android mobile device is factory reset? (Choose three)",
+    options: [
+      { key: "A", text: "Preloaded screensavers" },
+      { key: "B", text: "Text messaging app" },
+      { key: "C", text: "Photos" },
+      { key: "D", text: "User's Google account information" },
+      { key: "E", text: "Downloaded apps" }
+    ],
+    correctKeys: ["C", "D", "E"]
+  },
+  {
+    id: "lv3-ot1-37-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 37,
+    type: "multiple_choice",
+    text: "Which file size is the largest?",
+    options: [
+      { key: "A", text: "2 terabyte (TB)" },
+      { key: "B", text: "16 gigabyte (GB)" },
+      { key: "C", text: "1.44 megabyte (MB)" },
+      { key: "D", text: "3 petabyte (PB)" },
+      { key: "E", text: "640 kilobyte (KB)" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-38-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 38,
+    type: "matching",
+    text: "Match each troubleshooting action on the left to the corresponding problem on the right.",
+    pairs: [
+      { left: "Check resource usage in Task Manager", right: "The computer screen freezes while you are working on a project file" },
+      { left: "Check the network connection", right: "Web pages load slowly while you are searching for information on the Internet" },
+      { left: "Check for hard drive read/write head wear", right: "When you start the computer, you hear a rhythmic clicking sound inside the case" },
+      { left: "Check app permissions", right: "Your smartphone camera shutter makes a sound, but you are not currently taking a photo" }
+    ]
+  },
+  {
+    id: "lv3-ot1-39-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 39,
+    type: "multiple_choice",
+    text: "Images and text on your laptop screen appear distorted. You need to resolve this issue. What is the first thing you should do?",
+    options: [
+      { key: "A", text: "Download the computer's user manual" },
+      { key: "B", text: "Check display settings" },
+      { key: "C", text: "Attach an external monitor" },
+      { key: "D", text: "Call technical support" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-40-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 40,
+    type: "multiple_choice",
+    text: "You purchased a software program for your project. After finishing the project, a friend asks to borrow the software program, and you do not know if lending it is allowed. Where is the appropriate place to find this information?",
+    options: [
+      { key: "A", text: "Access Control List (ACL)" },
+      { key: "B", text: "Content Management System (CMS)" },
+      { key: "C", text: "Entertainment Software Rating Board (ESRB)" },
+      { key: "D", text: "End User License Agreement (EULA)" }
+    ],
+    correctKeys: ["D"]
+  },
+
+  // Dữ liệu câu hỏi Level 3 — LV3_OT1 (id: "lv3-ot1-01" -> "lv3-ot1-40", language: "vi", levelId: "level-3", subsetId: "OT1")
+
+  {
+    id: "lv3-ot1-01",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 1,
+    type: "multiple_choice",
+    text: "Trong hình ảnh sau đây, thông tin nào là thông tin hệ thống (System information) để xác định số kiểu máy (Model number) của PC?",
+    options: [
+      { key: "A", text: "81Y6" },
+      { key: "B", text: "UEFI" },
+      { key: "C", text: "10.0.18363 Build 18363" },
+      { key: "D", text: "x64-based PC" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-02",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 2,
+    type: "multiple_choice",
+    text: "Tại sao người dùng biết hệ điều hành và phiên bản của hệ điều hành rất quan trọng? (Chọn 2)",
+    options: [
+      { key: "A", text: "Các tác vụ khác nhau giữa các hệ điều hành" },
+      { key: "B", text: "Các bản cập nhật phiên bản khả dụng" },
+      { key: "C", text: "Phần mềm có giá đắt" },
+      { key: "D", text: "Nhiều ứng dụng miễn phí" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-ot1-03",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 3,
+    type: "matching",
+    text: "Hãy sắp xếp các bước sử dụng Start Menu để gỡ cài đặt Outlook trên PC:",
+    pairs: [
+      { left: "Chọn biểu tượng Start Menu", right: "Bước 1" },
+      { left: "Chọn và giữ (hoặc nhấp chuột phải) Outlook", right: "Bước 2" },
+      { left: "Chọn gỡ cài đặt (Uninstall)", right: "Bước 3" }
+    ]
+  },
+  {
+    id: "lv3-ot1-04",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 4,
+    type: "multiple_choice",
+    text: "Hãy chọn từ thích hợp để hoàn thành phát biểu sau đây: \"Số kiểu máy tính (Computer Model Number) là một số được cá nhân hóa do nhà sản xuất __________ của nó cấp cho một máy tính.\"",
+    options: [
+      { key: "A", text: "Software" },
+      { key: "B", text: "Model" },
+      { key: "C", text: "OS" },
+      { key: "D", text: "Hardware" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-05",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 5,
+    type: "multiple_choice",
+    text: "Bạn cần tìm các trình điều khiển (Driver) cho máy tính xách tay chạy Windows 10. Trình quản lý thiết bị hiển thị \"thiết bị không xác định\" đối với một vài thành phần thiết bị. Bạn nên làm gì?",
+    options: [
+      { key: "A", text: "Khởi động lại máy tính và sử dụng công cụ sửa chữa cho Windows 10" },
+      { key: "B", text: "Từ trình quản lý thiết bị, tìm nhanh các thay đổi phần cứng" },
+      { key: "C", text: "Sử dụng số dòng máy (Model Number) của máy để tìm Driver trên trang web của nhà sản xuất máy tính xách tay" },
+      { key: "D", text: "Mua phần mềm cài đặt Driver từ cửa hàng đã bán máy tính" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-06",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 6,
+    type: "multiple_choice",
+    text: "Để một ứng dụng hoạt động, phần cứng và phần mềm của máy tính phải có chung điểm gì?",
+    options: [
+      { key: "A", text: "Chương trình đặc biệt (Special Program)" },
+      { key: "B", text: "Ngôn ngữ nhị phân (Binary Language)" },
+      { key: "C", text: "Mã bổ sung (Supplemental Code)" },
+      { key: "D", text: "Mạng (Network)" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-07",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 7,
+    type: "matching",
+    text: "Hãy sắp xếp các bước sử dụng Menu Apple để kiểm tra các bản cập nhật trên máy Mac:",
+    pairs: [
+      { left: "Chọn biểu tượng Menu Apple", right: "Bước 1" },
+      { left: "Chọn System Preferences", right: "Bước 2" },
+      { left: "Chọn Software Update", right: "Bước 3" }
+    ]
+  },
+  {
+    id: "lv3-ot1-08",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 8,
+    type: "yes_no",
+    text: "Bạn đăng một video lên trang Web của công ty. Người dùng than phiền rằng video tải quá lâu. Bạn cần giảm thời gian tải video. Đối với mỗi hành động, hãy chọn Có nếu hành động đó giúp tải video nhanh hơn. Ngược lại, hãy chọn Không.",
+    statements: [
+      { text: "Tăng tốc độ bit của video", correct: "False" },
+      { text: "Chuyển đổi video thành HTML5", correct: "True" },
+      { text: "Giảm độ phân giải của video", correct: "True" },
+      { text: "Thay thế video bằng phiên bản chưa nén", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot1-09",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 9,
+    type: "multiple_choice",
+    text: "Bạn hãy cho biết, tác dụng của việc tăng độ phân giải hình ảnh trước khi chụp ảnh?",
+    options: [
+      { key: "A", text: "Hình ảnh bị vỡ nét" },
+      { key: "B", text: "Chất lượng hình ảnh được cải thiện" },
+      { key: "C", text: "Kích thước hình ảnh nhỏ hơn" },
+      { key: "D", text: "Kích thước tập tin giảm xuống" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-10",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 10,
+    type: "multiple_choice",
+    text: "Người dùng nhấn nút nguồn nhưng máy tính không khởi động. Người dùng có thể thực hiện hành động nào sau đây để khắc phục sự cố? (Chọn 3)",
+    options: [
+      { key: "A", text: "Xem cầu dao có bị nổ không" },
+      { key: "B", text: "Chuyển sang một máy tính mới" },
+      { key: "C", text: "Đảm bảo ổ cắm đang hoạt động" },
+      { key: "D", text: "Chờ 24 giờ trước khi thử bật lại máy tính" },
+      { key: "E", text: "Đảm bảo đã cắm dây nguồn" }
+    ],
+    correctKeys: ["A", "C", "E"]
+  },
+  {
+    id: "lv3-ot1-11",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 11,
+    type: "multiple_choice",
+    text: "Phần mềm giao tiếp và cung cấp ________________ cho phần cứng.",
+    options: [
+      { key: "A", text: "Đề nghị (Suggestions)" },
+      { key: "B", text: "Chỉ dẫn (Instructions)" },
+      { key: "C", text: "Hỗ trợ (Assistance)" },
+      { key: "D", text: "Phần mềm độc hại (Malware)" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-12",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 12,
+    type: "multiple_choice",
+    text: "Chương trình nào sau đây có thể được sử dụng để đóng một ứng dụng đang bị đóng băng?",
+    options: [
+      { key: "A", text: "Windows Update" },
+      { key: "B", text: "Settings" },
+      { key: "C", text: "Finder" },
+      { key: "D", text: "Task Manager" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-13",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 13,
+    type: "multiple_choice",
+    text: "__________________ liên quan đến máy móc được lập trình để suy nghĩ và thực hiện các hành động như con người.",
+    options: [
+      { key: "A", text: "Hệ thống SCADA" },
+      { key: "B", text: "RNGs" },
+      { key: "C", text: "iRobot" },
+      { key: "D", text: "Trí tuệ nhân tạo (Artificial Intelligence)" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-14",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 14,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây là hành động giúp xóa dữ liệu cá nhân khỏi thiết bị?",
+    options: [
+      { key: "A", text: "Cập nhật phần mềm" },
+      { key: "B", text: "Quét nhanh" },
+      { key: "C", text: "Tắt thiết bị" },
+      { key: "D", text: "Khôi phục cài đặt gốc" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-15",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 15,
+    type: "multiple_choice",
+    text: "Loại phần mềm nào sau đây không được cấp phép, không được bảo vệ bản quyền?",
+    options: [
+      { key: "A", text: "Cho phép (Permissive)" },
+      { key: "B", text: "Phần mềm miễn phí (Freeware)" },
+      { key: "C", text: "Miền công cộng (Public Domain)" },
+      { key: "D", text: "Copyleft" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-16",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 16,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây được chỉ định cho mỗi phiên bản (Version) phần mềm?",
+    options: [
+      { key: "A", text: "Cài đặt không thể thay đổi" },
+      { key: "B", text: "Mã hóa khác biệt" },
+      { key: "C", text: "Tên phiên bản duy nhất" },
+      { key: "D", text: "Hướng dẫn chuyên đề" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-17",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 17,
+    type: "multiple_choice",
+    text: "Trung tâm dữ liệu điện toán đám mây tác động tiêu cực đến môi trường theo cách nào sau đây? (Chọn 2)",
+    options: [
+      { key: "A", text: "Các trung tâm này sử dụng chất làm mát hóa học, thường được làm từ các vật liệu nguy hiểm" },
+      { key: "B", text: "Các trung tâm này được xây dựng ở vùng khí hậu lạnh, gây tổn hại đến môi trường sống của gấu Bắc Cực và các động vật hoang dã khác" },
+      { key: "C", text: "Các trung tâm này sử dụng một lượng điện đáng kể được lấy từ các nguồn năng lượng không thể tái tạo" },
+      { key: "D", text: "Các trung tâm này đổ nhiệt thải vào các nguồn nước gần đó, làm tăng nhiệt, vượt quá mức mà các sinh vật thủy sinh có thể tồn tại" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot1-18",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 18,
+    type: "multiple_choice",
+    text: "Loại phần mềm nào không cho phép chia sẻ hoặc sửa đổi mã nguồn?",
+    options: [
+      { key: "A", text: "Shareware" },
+      { key: "B", text: "Closed Source" },
+      { key: "C", text: "Freeware" },
+      { key: "D", text: "Public Domain" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-19",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 19,
+    type: "yes_no",
+    text: "(*) Với từng phát biểu về công nghệ tự động hoá, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Tự động hóa sẽ thay thế một số vai trò công việc hiện có", correct: "True" },
+      { text: "Tự động hóa sẽ tạo ra các vai trò công việc mới", correct: "True" },
+      { text: "Các hoạt động cần tương tác xã hội có nhiều khả năng sẽ được tự động hóa nhiều hơn những hoạt động khác", correct: "False" },
+      { text: "Các hoạt động cần thao tác vật lý trong môi trường được dự đoán có nhiều khả năng sẽ được tự động hóa nhiều hơn những hoạt động khác", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot1-20",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Những phím tắt nào được sử dụng phổ biến trên các ứng dụng phần mềm? (Chọn 2)",
+    options: [
+      { key: "A", text: "Ctrl+C" },
+      { key: "B", text: "Shift+P" },
+      { key: "C", text: "Shift+S" },
+      { key: "D", text: "Ctrl+D" },
+      { key: "E", text: "Ctrl+P" }
+    ],
+    correctKeys: ["A", "E"]
+  },
+  {
+    id: "lv3-ot1-21",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 21,
+    type: "multiple_choice",
+    text: "Ngày nay, các thiết bị có thể trở nên lỗi thời rất nhanh. Người dùng nên làm gì với thiết bị mà họ muốn loại bỏ?",
+    options: [
+      { key: "A", text: "Sử dụng cho một dự án nghệ thuật" },
+      { key: "B", text: "Tái chế" },
+      { key: "C", text: "Lưu trữ cho các thế hệ tương lai" },
+      { key: "D", text: "Ném di" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-22",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 22,
+    type: "multiple_choice",
+    text: "Định dạng tập tin video phổ biến nhất được sử dụng để đăng lên mạng xã hội là gì?",
+    options: [
+      { key: "A", text: "MP4" },
+      { key: "B", text: "SAV" },
+      { key: "C", text: "PRO" },
+      { key: "D", text: "JPEG" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-23",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây là đúng với tập tin có độ phân giải cao so với tập tin có độ phân giải thấp? (Chọn 3)",
+    options: [
+      { key: "A", text: "Thời gian tải xuống lâu hơn" },
+      { key: "B", text: "Độ sắc nét và rõ ràng hơn" },
+      { key: "C", text: "Thời gian tải xuống ngắn hơn" },
+      { key: "D", text: "Số lượng pixel bị giảm" },
+      { key: "E", text: "Kích thước tập tin lớn hơn" }
+    ],
+    correctKeys: ["A", "B", "E"]
+  },
+  {
+    id: "lv3-ot1-24",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Bạn có thể sử dụng tổ hợp phím nào sau đây để lưu tài liệu?",
+    options: [
+      { key: "A", text: "Ctrl+S" },
+      { key: "B", text: "Ctrl+P" },
+      { key: "C", text: "Ctrl+D" },
+      { key: "D", text: "Ctrl+C" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-25",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Loại tập tin WAV thường được sử dụng cho những loại phương tiện nào? (Chọn 3)",
+    options: [
+      { key: "A", text: "TV" },
+      { key: "B", text: "CDs" },
+      { key: "C", text: "Social Media Posts" },
+      { key: "D", text: "DVDs" },
+      { key: "E", text: "Web Pages" },
+      { key: "F", text: "Web Videos" }
+    ],
+    correctKeys: ["A", "B", "D"]
+  },
+  {
+    id: "lv3-ot1-26",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "Phát biểu sau đây là Đúng hay Sai: \"Một lợi ích của lập phiên bản đám mây là người dùng có thể lưu trữ nhiều phiên bản của một tập tin.\"",
+    options: [
+      { key: "A", text: "Đúng" },
+      { key: "B", text: "Sai" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-27",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Bạn hãy cho biết, phát biểu sau đây là Đúng hay Sai: \"Các thiết bị cũ có thể phát nội dung HD tốt tương tự như các thiết bị mới hơn, vì vậy bạn nên luôn xuất ra định dạng 1080p là một ý tưởng tốt.\"",
+    options: [
+      { key: "A", text: "Đúng" },
+      { key: "B", text: "Sai" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-28",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Hãy cho biết, phát biểu sau đây là Đúng hay Sai: \"Người dùng có thể làm bất cứ điều gì mà họ muốn sau khi họ đã cài đặt phần mềm của mình. Họ không bắt buộc phải đọc giấy phép phần mềm.\"",
+    options: [
+      { key: "A", text: "Đúng" },
+      { key: "B", text: "Sai" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-29",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Bạn cần tìm ra phiên bản Windows mà máy tính của bạn đang chạy. Bạn nên thực hiện hành động này ở khu vực nào của cửa sổ Cài đặt (Setting)? (Để trả lời, hãy nhấp chuột vào biểu tượng phù hợp trong hình sau đây)",
+    options: [
+      { key: "A", text: "Hệ thống" },
+      { key: "B", text: "Thiết bị" },
+      { key: "C", text: "Cá nhân hóa" },
+      { key: "D", text: "Cập nhật & Bảo mật" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-30",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Các chuyên gia lo ngại rằng xã hội sẽ mất đi một số kỹ năng do sự phụ thuộc vào công nghệ. Tùy chọn nào sau đây là kỹ năng có thể ít được vận dụng do sử dụng công nghệ? (Chọn 3)",
+    options: [
+      { key: "A", text: "Tính nhẩm" },
+      { key: "B", text: "Tổ chức" },
+      { key: "C", text: "Sự khéo léo" },
+      { key: "D", text: "Phối hợp tay và mắt" },
+      { key: "E", text: "Điều hướng bản đồ" },
+      { key: "F", text: "Học thuộc lòng" }
+    ],
+    correctKeys: ["A", "E", "F"]
+  },
+  {
+    id: "lv3-ot1-31",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "Bạn lên kế hoạch bán máy tính của mình. Bạn xoá các tập tin cá nhân trên ổ cứng và sau đó, bạn dọn sạch thùng rác của máy tính (Recycle Bin hoặc Trash). Trên ổ cứng của bạn còn lại dữ liệu nào?",
+    options: [
+      { key: "A", text: "Tham chiếu đến các tập tin trên ổ cứng sẽ bị xóa. Dữ liệu tập tin vẫn còn" },
+      { key: "B", text: "Không còn gì. Tham chiếu đến các tập tin trên ổ cứng và dữ liệu tập tin bị xóa hoàn toàn" },
+      { key: "C", text: "Tất cả. Tham chiếu đến các tập tin trên ổ cứng vẫn còn. Dữ liệu tập tin vẫn còn" },
+      { key: "D", text: "Tham chiếu đến các tập tin trên ổ cứng vẫn còn. Dữ liệu tập tin bị xóa hoàn toàn" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot1-32",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 32,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây là ví dụ về AI? (Chọn 2)",
+    options: [
+      { key: "A", text: "Dự đoán các giao dịch ngân hàng gian lận" },
+      { key: "B", text: "Ghi âm nhạc" },
+      { key: "C", text: "Chuyển đổi âm thanh thành văn bản" },
+      { key: "D", text: "Sử dụng GPS" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot1-33",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 33,
+    type: "multiple_choice",
+    text: "Bạn lưu và chỉnh sửa tập tin trên Google Drive. Tính năng lập phiên bản trên nền tảng điện toán đám mây (Cloud Versioning) đã được bật. Bạn xoá phiên bản trực tiếp (live version) của tập tin mà không chỉ định số khởi tạo (Generation Number). Tùy chọn nào sau đây là đúng khi nói về kết quả sẽ xảy ra?",
+    options: [
+      { key: "A", text: "Phiên bản trực tiếp (Live Version) bị xoá vĩnh viễn" },
+      { key: "B", text: "Phiên bản trực tiếp (Live Version) trở thành phiên bản không hiện hành (Noncurrent Version) và số khởi tạo (Generation Number) sẽ được giữ nguyên" },
+      { key: "C", text: "Một bản sao của phiên bản không hiện hành (Noncurrent Version) thay thế phiên bản trực tiếp (Live Version) và nhận số khởi tạo (Generation Number) mới" },
+      { key: "D", text: "Phiên bản không hiện hành (Noncurrent Version) bị xoá vĩnh viễn" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-34",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 34,
+    type: "multiple_choice",
+    text: "Điều gì sẽ xảy ra khi bạn phóng to một hình ảnh Bitmap nhỏ được tải xuống từ trang Web?",
+    options: [
+      { key: "A", text: "Kích thước tập tin ảnh giảm xuống" },
+      { key: "B", text: "Độ phân giải ảnh giảm xuống" },
+      { key: "C", text: "Hình ảnh bị vỡ nét" },
+      { key: "D", text: "Hình ảnh rõ nét hơn" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot1-35",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 35,
+    type: "multiple_choice",
+    text: "Máy tính của bạn sử dụng hệ điều hành Windows 10. Trên máy tính đã cài đặt sẵn các trình duyệt Web như Microsoft Edge, Microsoft Internet Explorer và Google Chrome. Mỗi khi bạn nhấp chuột vào một liên kết trang Web trong Email của mình, trang Web của liên kết đó được mở ra trên trình duyệt Web Microsoft Edge. Tuy nhiên, bạn lại muốn mỗi khi nhấp chuột vào các liên kết trong Email thì các trang Web sẽ được mở trên trình duyệt Web Google Chrome. Tùy chọn nào sau đây là thích hợp để bạn có thể tùy chỉnh trên máy tính của mình?",
+    options: [
+      { key: "A", text: "Các thông báo (Notifications)" },
+      { key: "B", text: "Trình quản lý tác vụ (Task Manager)" },
+      { key: "C", text: "Các cài đặt quyền riêng tư cho Email (Email Privacy Settings)" },
+      { key: "D", text: "Các ứng dụng mặc định (Default Apps)" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-36",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 36,
+    type: "multiple_choice",
+    text: "Loại dữ liệu nào sau đây sẽ bị xóa khi thiết bị di động Android được khôi phục cài đặt gốc? (Chọn 3)",
+    options: [
+      { key: "A", text: "Trình bảo vệ màn hình được tải sẵn" },
+      { key: "B", text: "Ứng dụng nhắn tin văn bản" },
+      { key: "C", text: "Các hình ảnh" },
+      { key: "D", text: "Thông tin tài khoản Google của người dùng" },
+      { key: "E", text: "Các ứng dụng đã tải xuống" }
+    ],
+    correctKeys: ["C", "D", "E"]
+  },
+  {
+    id: "lv3-ot1-37",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 37,
+    type: "multiple_choice",
+    text: "Kích thước tập tin nào sau đây là lớn nhất?",
+    options: [
+      { key: "A", text: "2 terabyte (TB)" },
+      { key: "B", text: "16 gigabyte (GB)" },
+      { key: "C", text: "1,44 megabyte (MB)" },
+      { key: "D", text: "3 petabyte (PB)" },
+      { key: "E", text: "640 kilobyte (KB)" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot1-38",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 38,
+    type: "matching",
+    text: "Bạn cần khắc phục một số vấn đề gặp phải trên máy tính và điện thoại thông minh của mình. Hãy nối cách khắc phục sự cố trong danh sách ở cột bên phải tương ứng với vấn đề mà bạn gặp phải ở cột bên trái.",
+    pairs: [
+      { left: "Kiểm tra mức độ sử dụng tài nguyên trên trình quản lý tác vụ (Task manager)", right: "Màn hình máy tính bị đóng băng khi bạn đang làm việc với tập tin dự án" },
+      { left: "Kiểm tra kết nối mạng", right: "Các trang web hiển thị nội dung chậm khi bạn đang tìm kiếm thông tin trên Internet" },
+      { left: "Kiểm tra hiện tượng mòn đầu đọc/ghi trên ổ đĩa cứng", right: "Khi bạn khởi động máy tính, bạn nghe thấy tiếng tích tắc nhịp nhàng bên trong thùng máy" },
+      { left: "Kiểm tra các quyền ứng dụng", right: "Màn trập máy ảnh trên điện thoại thông minh của bạn phát ra âm thanh, nhưng hiện tại bạn đang không chụp ảnh" }
+    ]
+  },
+  {
+    id: "lv3-ot1-39",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 39,
+    type: "multiple_choice",
+    text: "Hình ảnh và văn bản trên màn hình máy tính xách tay của bạn xuất hiện méo mó. Bạn cần giải quyết vấn đề này. Việc đầu tiên bạn nên làm là gì?",
+    options: [
+      { key: "A", text: "Tải xuống tài liệu hướng dẫn sử dụng của máy tính" },
+      { key: "B", text: "Kiểm tra cài đặt hiển thị" },
+      { key: "C", text: "Gắn thêm một màn hình ngoài" },
+      { key: "D", text: "Gọi hỗ trợ kỹ thuật" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot1-40",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT1",
+    questionNumber: 40,
+    type: "multiple_choice",
+    text: "Bạn mua một chương trình phần mềm để phục vụ cho việc thực hiện dự án của mình. Sau khi bạn đã hoàn thành dự án, một người bạn hỏi mượn chương trình phần mềm này. Bạn không biết việc cho mượn chương trình phần mềm như vậy có được phép hay không. Tùy chọn nào sau đây là nơi thích hợp để bạn tìm kiếm thông tin?",
+    options: [
+      { key: "A", text: "Danh sách kiểm soát truy nhập (ACL)" },
+      { key: "B", text: "Hệ thống quản lý nội dung (CMS)" },
+      { key: "C", text: "Bảng đánh giá phần mềm điện tử (ESRB)" },
+      { key: "D", text: "Thỏa thuận giấy phép người dùng cuối (EULA)" }
+    ],
+    correctKeys: ["D"]
   }
-]
+];

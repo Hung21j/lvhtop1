@@ -94,7 +94,29 @@ import { SPARK_LEVEL3 } from "./spark_lv3";
 const withDefaultLanguage = (questions: IC3Question[], fallback: "vi" | "en" = "vi"): IC3Question[] =>
   questions.map((q) => (q.language ? q : { ...q, language: fallback }));
 
-export const IC3_QUESTIONS: IC3Question[] = [
+const deduplicateQuestionIds = (questions: IC3Question[]): IC3Question[] => {
+  const usedIds = new Set<string>();
+  return questions.map((q) => {
+    const lang = q.language || "vi";
+    let candidateId = q.id;
+    if (usedIds.has(candidateId)) {
+      const langSuffixed = `${q.id}-${lang}`;
+      if (!usedIds.has(langSuffixed)) {
+        candidateId = langSuffixed;
+      } else {
+        let counter = 2;
+        while (usedIds.has(`${q.id}-${lang}-${counter}`)) {
+          counter++;
+        }
+        candidateId = `${q.id}-${lang}-${counter}`;
+      }
+    }
+    usedIds.add(candidateId);
+    return candidateId === q.id ? q : { ...q, id: candidateId };
+  });
+};
+
+export const IC3_QUESTIONS: IC3Question[] = deduplicateQuestionIds([
 
   ...withDefaultLanguage(GS6_LEVEL1, "vi"),
   ...withDefaultLanguage(GS6_LEVEL2, "vi"),
@@ -127,4 +149,4 @@ export const IC3_QUESTIONS: IC3Question[] = [
   // ==========================================
 
 
-];
+]);
