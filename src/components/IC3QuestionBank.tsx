@@ -35,6 +35,7 @@ import { motion, AnimatePresence } from "motion/react";
 interface IC3QuestionBankProps {
   selectedLevel: string;
   selectedProgram?: "gs6" | "spark";
+  selectedLanguage?: "vi" | "en";
   onSelectQuestionToSolve: (data: {
     questionText: string;
     question?: string;
@@ -47,6 +48,7 @@ interface IC3QuestionBankProps {
   customQuestions?: IC3Question[];
   onOpenAdminDashboard?: () => void;
   onSwitchProgram?: () => void;
+  onSwitchLanguage?: () => void;
   onSwitchLevel?: () => void;
 }
 
@@ -78,12 +80,14 @@ const isImageSource = (str?: string | null): boolean => {
 export default function IC3QuestionBank({ 
   selectedLevel, 
   selectedProgram = "gs6",
+  selectedLanguage = "vi",
   onSelectQuestionToSolve, 
   isLoading,
   currentUser,
   customQuestions = [],
   onOpenAdminDashboard,
   onSwitchProgram,
+  onSwitchLanguage,
   onSwitchLevel
 }: IC3QuestionBankProps) {
   // Determine if this session is IC3 Spark or IC3 GS6
@@ -389,8 +393,11 @@ export default function IC3QuestionBank({
     setAllQuestions(Array.from(qMap.values()));
   }, [customQuestions]);
 
-  // Filter questions for active level of the screen
+  // Filter questions for active level and selected language
   const levelQuestions = allQuestions.filter((q) => {
+    const questionLang = q.language || "vi";
+    if (questionLang !== selectedLanguage) return false;
+
     if (isSpark) {
       return (
         q.levelId === activeLevelId ||
@@ -662,13 +669,13 @@ export default function IC3QuestionBank({
     return `${mins.toString().padStart(2, "0")}:${remainder.toString().padStart(2, "0")}`;
   };
 
-  // Reset page index if active level changes or if the safe index shifts
+  // Reset page index if active level or language changes
   useEffect(() => {
     setAppMode("menu");
     setSelectedSubSet(null);
     setIsTimerActive(false);
     setTimeElapsed(0);
-  }, [activeLevelId]);
+  }, [activeLevelId, selectedLanguage]);
 
   // Handle slide transitions
   const handleNext = () => {
@@ -902,6 +909,10 @@ export default function IC3QuestionBank({
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="text-[10px] font-black uppercase font-mono px-2 py-0.5 rounded-md border bg-[var(--lamp-focus-glow)] text-[var(--lamp-glow)] border-[var(--lamp-accent)]/35">
                   {isSpark ? "IC3 SPARK" : "IC3 GS6"}
+                </span>
+
+                <span className="text-[10px] font-black uppercase font-mono px-2 py-0.5 rounded-md border border-white/15 bg-white/[0.06] text-slate-200">
+                  {selectedLanguage === "en" ? "TIẾNG ANH" : "TIẾNG VIỆT"}
                 </span>
 
                 <span className="inline-block text-xs font-black uppercase font-mono px-3 py-1 rounded-md text-white bg-white/10 border border-white/15">
@@ -1449,6 +1460,38 @@ export default function IC3QuestionBank({
                   </span>
                 </div>
 
+                {levelQuestions.length === 0 && (
+                  <div className="bg-white/[0.04] border border-white/15 rounded-2xl p-6 text-center space-y-4 max-w-xl mx-auto">
+                    <p className="text-sm font-bold text-slate-200 leading-relaxed">
+                      Hiện tại cấp độ này chưa có câu hỏi bằng{" "}
+                      <span className="text-[var(--lamp-glow)] font-black">
+                        {selectedLanguage === "en" ? "Tiếng Anh" : "Tiếng Việt"}
+                      </span>
+                      . Bạn có thể chuyển ngôn ngữ hoặc chọn cấp độ khác.
+                    </p>
+                    <div className="flex items-center justify-center gap-3 flex-wrap">
+                      {onSwitchLanguage && (
+                        <button
+                          type="button"
+                          onClick={onSwitchLanguage}
+                          className="lamp-accent-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase font-mono cursor-pointer"
+                        >
+                          Đổi ngôn ngữ
+                        </button>
+                      )}
+                      {onSwitchLevel && (
+                        <button
+                          type="button"
+                          onClick={onSwitchLevel}
+                          className="px-4 py-2.5 rounded-xl text-xs font-black uppercase font-mono border border-white/20 bg-white/[0.06] hover:bg-white/[0.12] text-slate-100 transition cursor-pointer"
+                        >
+                          Chọn cấp độ khác
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                )}
+
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                   {SUBSETS.map((sub) => {
                     const subsetQs = getSubsetQuestions(sub.id, levelQuestions);
@@ -1736,9 +1779,15 @@ export default function IC3QuestionBank({
                               }
                             ];
 
+                        const defaultYesLabel = selectedLanguage === "en"
+                          ? (/\byes\b/i.test(q.text) ? "Yes" : "True")
+                          : "Đúng";
+                        const defaultNoLabel = selectedLanguage === "en"
+                          ? (/\byes\b/i.test(q.text) ? "No" : "False")
+                          : "Sai";
                         const columns: string[] = (q.columnLabels && q.columnLabels.length > 0)
                           ? q.columnLabels
-                          : [q.trueColumnLabel || "Đúng", q.falseColumnLabel || "Sai"];
+                          : [q.trueColumnLabel || defaultYesLabel, q.falseColumnLabel || defaultNoLabel];
 
                         const numCols = columns.length;
                         const colWidth = numCols > 3 ? "75px" : numCols === 3 ? "105px" : "125px";
@@ -1755,7 +1804,9 @@ export default function IC3QuestionBank({
                                   ? `Hãy phân loại theo các nhóm: [ ${columns.join(" ] - [ ")} ]:`
                                   : q.trueColumnLabel && q.falseColumnLabel
                                     ? `Hãy phân loại theo [ ${q.trueColumnLabel} ] hoặc [ ${q.falseColumnLabel} ]:`
-                                    : "Hãy xác định các phát biểu sau là Đúng hay Sai:"}
+                                    : selectedLanguage === "en"
+                                      ? `Select ${defaultYesLabel} or ${defaultNoLabel} for each statement:`
+                                      : "Hãy xác định các phát biểu sau là Đúng hay Sai:"}
                               </span>
                             </div>
 

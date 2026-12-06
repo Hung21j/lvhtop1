@@ -98,7 +98,7 @@ export default function ProgramSelectMenu({
                 CHƯƠNG TRÌNH GS6
               </span>
               <span className="px-2.5 py-0.5 text-[11px] font-bold font-mono text-slate-300 bg-white/[0.06] rounded-md border border-white/10">
-                THCS / THPT / ĐH
+                Secondary
               </span>
             </div>
 
@@ -120,9 +120,6 @@ export default function ProgramSelectMenu({
                 <h3 className="text-xl font-black text-white group-hover:text-[var(--lamp-glow)] transition-colors flex items-center gap-2">
                   <span>IC3 GS6</span>
                 </h3>
-                <p className="text-xs md:text-sm text-slate-400 font-semibold mt-1">
-                  Chuẩn tin học quốc tế đánh giá toàn diện kỹ năng công nghệ thông tin và truyền thông hiện đại.
-                </p>
               </div>
 
               {/* Levels breakdown */}
@@ -181,7 +178,7 @@ export default function ProgramSelectMenu({
                 CHƯƠNG TRÌNH SPARK
               </span>
               <span className="px-2.5 py-0.5 text-[11px] font-bold font-mono text-slate-300 bg-white/[0.06] rounded-md border border-white/10">
-                TIỂU HỌC &amp; KHỞI ĐẦU
+                Primary
               </span>
             </div>
 
@@ -203,9 +200,6 @@ export default function ProgramSelectMenu({
                 <h3 className="text-xl font-black text-white group-hover:text-[var(--lamp-glow)] transition-colors flex items-center gap-2">
                   <span>IC3 SPARK</span>
                 </h3>
-                <p className="text-xs md:text-sm text-slate-400 font-semibold mt-1">
-                  Chương trình chuẩn kỹ năng số quốc tế dành riêng cho lứa tuổi thiếu nhi và học sinh tiểu học.
-                </p>
               </div>
 
               {/* Levels breakdown */}

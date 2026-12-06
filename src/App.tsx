@@ -23,10 +23,11 @@ import QuestionResultView from "./components/QuestionResultView";
 import SolvedHistoryList from "./components/SolvedHistoryList";
 import IC3QuestionBank from "./components/IC3QuestionBank";
 import ProgramSelectMenu from "./components/ProgramSelectMenu";
+import LanguageSelectMenu, { StudyLanguage } from "./components/LanguageSelectMenu";
 import AuthPage from "./components/AuthPage";
 import AdminDashboard from "./components/AdminDashboard";
 import { SolvedResponse, SavedQuestion, QuestionType, User } from "./types";
-import { IC3Question } from "./data/ic3Questions";
+import { IC3Question, IC3_QUESTIONS } from "./data/ic3Questions";
 import { apiService } from "./services/apiService";
 import { motion, AnimatePresence } from "motion/react";
 import { ShieldCheck, LogOut, KeyRound } from "lucide-react";
@@ -166,6 +167,7 @@ export default function App() {
   const [currentView, setCurrentView] = useState<"student" | "admin">("student");
   const [customQuestions, setCustomQuestions] = useState<IC3Question[]>([]);
   const [selectedProgram, setSelectedProgram] = useState<"gs6" | "spark" | null>(null);
+  const [selectedLanguage, setSelectedLanguage] = useState<StudyLanguage | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<string | null>(null);
   const [showUserChangePassword, setShowUserChangePassword] = useState(false);
   const [userToast, setUserToast] = useState<string | null>(null);
@@ -207,14 +209,25 @@ export default function App() {
     setCurrentUser(null);
     setCurrentView("student");
     setSelectedProgram(null);
+    setSelectedLanguage(null);
     setSelectedLevel(null);
     localStorage.removeItem("student_program_ic3");
+    localStorage.removeItem("student_language_ic3");
     localStorage.removeItem("student_level_ic3");
   };
 
   const handleSelectProgram = (program: "gs6" | "spark") => {
     setSelectedProgram(program);
     localStorage.setItem("student_program_ic3", program);
+    setSelectedLanguage(null);
+    localStorage.removeItem("student_language_ic3");
+    setSelectedLevel(null);
+    localStorage.removeItem("student_level_ic3");
+  };
+
+  const handleSelectLanguage = (language: StudyLanguage) => {
+    setSelectedLanguage(language);
+    localStorage.setItem("student_language_ic3", language);
     setSelectedLevel(null);
     localStorage.removeItem("student_level_ic3");
   };
@@ -222,6 +235,15 @@ export default function App() {
   const handleSwitchProgram = () => {
     setSelectedProgram(null);
     localStorage.removeItem("student_program_ic3");
+    setSelectedLanguage(null);
+    localStorage.removeItem("student_language_ic3");
+    setSelectedLevel(null);
+    localStorage.removeItem("student_level_ic3");
+  };
+
+  const handleSwitchLanguage = () => {
+    setSelectedLanguage(null);
+    localStorage.removeItem("student_language_ic3");
     setSelectedLevel(null);
     localStorage.removeItem("student_level_ic3");
   };
@@ -230,8 +252,10 @@ export default function App() {
     setCurrentUser(user);
     // Khi học sinh đăng nhập vào, luôn trả về màn hình chọn chương trình (Bước 1)
     setSelectedProgram(null);
+    setSelectedLanguage(null);
     setSelectedLevel(null);
     localStorage.removeItem("student_program_ic3");
+    localStorage.removeItem("student_language_ic3");
     localStorage.removeItem("student_level_ic3");
 
     if (user.role === "admin") {
@@ -480,8 +504,63 @@ export default function App() {
     );
   }
 
+  if (!selectedLanguage) {
+    return (
+      <>
+        <LanguageSelectMenu
+          currentUser={currentUser}
+          selectedProgram={selectedProgram}
+          customQuestions={customQuestions}
+          lampColor={lampColor}
+          onChangeLampColor={handleChangeLampColor}
+          onSelectLanguage={handleSelectLanguage}
+          onBackToProgram={handleSwitchProgram}
+          onLogout={handleLogout}
+          onOpenChangePassword={() => setShowUserChangePassword(true)}
+          onOpenAdmin={currentUser.role === "admin" ? () => setCurrentView("admin") : undefined}
+        />
+
+        <ChangePasswordModal
+          isOpen={showUserChangePassword}
+          onClose={() => setShowUserChangePassword(false)}
+          userId={currentUser.id}
+          username={currentUser.username}
+          userName={currentUser.name}
+          className={currentUser.className}
+          school={currentUser.school}
+          onSuccess={(msg) => {
+            setUserToast(msg);
+            setTimeout(() => setUserToast(null), 4000);
+          }}
+        />
+      </>
+    );
+  }
+
   const activeProgramLevels = selectedProgram === "spark" ? SPARK_LEVELS : IC3_LEVELS;
   const isSparkProgram = selectedProgram === "spark";
+  const mergedQuestionsForCount = (() => {
+    const qMap = new Map<string, IC3Question>();
+    IC3_QUESTIONS.forEach((q) => qMap.set(q.id, q));
+    customQuestions.forEach((q) => qMap.set(q.id, q));
+    return Array.from(qMap.values()).filter((q) => (q.language || "vi") === selectedLanguage);
+  })();
+
+  const getLevelQuestionCount = (levelId: string) => {
+    return mergedQuestionsForCount.filter((q) => {
+      if (isSparkProgram) {
+        return (
+          q.levelId === levelId ||
+          (q.program === "spark" && (
+            (levelId.endsWith("1") && q.levelId.endsWith("1")) ||
+            (levelId.endsWith("2") && q.levelId.endsWith("2")) ||
+            (levelId.endsWith("3") && q.levelId.endsWith("3"))
+          ))
+        );
+      }
+      return q.levelId === levelId && q.program !== "spark" && !q.levelId.startsWith("spark-");
+    }).length;
+  };
 
   if (!selectedLevel) {
     return (
@@ -502,9 +581,12 @@ export default function App() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-5">
             <div className="flex items-center gap-4">
               <div className="space-y-1">
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 flex-wrap">
                   <span className="text-[11px] font-black uppercase tracking-widest font-mono px-2.5 py-0.5 rounded-md border bg-[var(--lamp-focus-glow)] text-[var(--lamp-glow)] border-[var(--lamp-accent)]/35">
-                    BƯỚC 2: CHỌN CẤP ĐỘ {isSparkProgram ? "IC3 SPARK" : "IC3 GS6"}
+                    BƯỚC 3: CHỌN CẤP ĐỘ {isSparkProgram ? "IC3 SPARK" : "IC3 GS6"}
+                  </span>
+                  <span className="text-[11px] font-black uppercase tracking-wider font-mono px-2.5 py-0.5 rounded-md border border-white/15 bg-white/[0.06] text-slate-200">
+                    {selectedLanguage === "en" ? "Tiếng Anh (EN)" : "Tiếng Việt (VI)"}
                   </span>
                 </div>
 
@@ -517,13 +599,24 @@ export default function App() {
             </div>
 
             <div className="flex items-center gap-2.5 self-end md:self-center">
+              <button
+                type="button"
+                onClick={handleSwitchLanguage}
+                className="flex items-center gap-1.5 px-3 py-2 rounded-xl border border-white/15 bg-white/[0.06] hover:bg-white/[0.12] text-slate-200 hover:text-white text-xs font-bold font-mono transition active:scale-95 cursor-pointer min-h-[40px]"
+              >
+                <ArrowLeft className="w-3.5 h-3.5 text-[var(--lamp-accent)]" />
+                <span>Đổi ngôn ngữ</span>
+              </button>
+
               <UserDropdownMenu
                 currentUser={currentUser}
                 selectedProgram={selectedProgram}
+                selectedLanguage={selectedLanguage}
                 selectedLevel={null}
                 lampColor={lampColor}
                 onChangeLampColor={handleChangeLampColor}
                 onSwitchProgram={handleSwitchProgram}
+                onSwitchLanguage={handleSwitchLanguage}
                 onChangePassword={() => setShowUserChangePassword(true)}
                 onOpenAdmin={currentUser.role === "admin" ? () => setCurrentView("admin") : undefined}
                 onLogout={handleLogout}
@@ -532,7 +625,9 @@ export default function App() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {activeProgramLevels.map((level) => (
+            {activeProgramLevels.map((level) => {
+              const lvlCount = getLevelQuestionCount(level.id);
+              return (
               <motion.div
                 key={level.id}
                 whileHover={{ scale: 1.02 }}
@@ -543,11 +638,13 @@ export default function App() {
                 className="bg-white/[0.04] hover:bg-white/[0.08] border border-white/12 hover:border-[var(--lamp-accent)] rounded-2xl p-5 flex flex-col justify-between transition-all cursor-pointer relative overflow-hidden group select-none shadow-[0_14px_35px_rgba(0,0,0,0.35)] hover:shadow-[0_18px_45px_var(--beam-color)]"
               >
                 <div className="space-y-4">
-                  <div className="flex justify-between items-start">
+                  <div className="flex justify-between items-start gap-2">
                     <span className="px-2.5 py-1 text-[11px] font-black border rounded-md uppercase font-mono bg-[var(--lamp-focus-glow)] text-[var(--lamp-glow)] border-[var(--lamp-accent)]/35">
                       {level.id.replace("spark-", "").replace("-", " ")}
                     </span>
-                    <div className="w-2.5 h-2.5 rounded-full bg-white/25 group-hover:bg-[var(--lamp-accent)] transition-colors shadow-xs" />
+                    <span className="px-2 py-0.5 text-[11px] font-bold font-mono rounded-md bg-white/[0.06] border border-white/10 text-slate-300">
+                      {lvlCount} câu
+                    </span>
                   </div>
 
                   <div className="space-y-1">
@@ -587,11 +684,12 @@ export default function App() {
                   </button>
                 </div>
               </motion.div>
-            ))}
+              );
+            })}
           </div>
 
           <div className="text-center text-xs text-slate-400 font-mono border-t border-white/10 pt-4 flex items-center justify-center gap-2">
-            <span>Chương trình ôn luyện {isSparkProgram ? "IC3 SPARK" : "IC3 GS6"} chuẩn quốc tế Certiport Hoa Kỳ.</span>
+            <span>Chương trình ôn luyện {isSparkProgram ? "IC3 SPARK" : "IC3 GS6"} ({selectedLanguage === "en" ? "Tiếng Anh" : "Tiếng Việt"}) chuẩn quốc tế Certiport Hoa Kỳ.</span>
           </div>
         </motion.div>
 
@@ -628,6 +726,9 @@ export default function App() {
               <span className="text-[10px] font-black uppercase font-mono px-2 py-0.5 rounded border bg-[var(--lamp-focus-glow)] text-[var(--lamp-glow)] border-[var(--lamp-accent)]/35">
                 {isSparkProgram ? "SPARK" : "GS6"}
               </span>
+              <span className="text-[10px] font-black uppercase font-mono px-2 py-0.5 rounded border border-white/15 bg-white/[0.06] text-slate-200">
+                {selectedLanguage === "en" ? "EN" : "VI"}
+              </span>
               <h1 className="text-xs sm:text-base font-black tracking-tight text-white leading-none">
                 ÔN TẬP IC3
               </h1>
@@ -640,10 +741,12 @@ export default function App() {
           <UserDropdownMenu
             currentUser={currentUser}
             selectedProgram={selectedProgram}
+            selectedLanguage={selectedLanguage}
             selectedLevel={selectedLevel}
             lampColor={lampColor}
             onChangeLampColor={handleChangeLampColor}
             onSwitchProgram={handleSwitchProgram}
+            onSwitchLanguage={handleSwitchLanguage}
             onSwitchLevel={() => {
               setSelectedLevel(null);
               localStorage.removeItem("student_level_ic3");
@@ -665,10 +768,12 @@ export default function App() {
               <IC3QuestionBank 
                 selectedLevel={selectedLevel}
                 selectedProgram={selectedProgram || "gs6"}
+                selectedLanguage={selectedLanguage}
                 currentUser={currentUser}
                 customQuestions={customQuestions}
                 onOpenAdminDashboard={currentUser.role === "admin" ? () => setCurrentView("admin") : undefined}
                 onSwitchProgram={handleSwitchProgram}
+                onSwitchLanguage={handleSwitchLanguage}
                 onSwitchLevel={() => {
                   setSelectedLevel(null);
                   localStorage.removeItem("student_level_ic3");

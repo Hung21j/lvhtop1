@@ -109,6 +109,7 @@ export default function AdminDashboard({
   const [questionLevelFilter, setQuestionLevelFilter] = useState<string>("all");
   const [questionSubsetFilter, setQuestionSubsetFilter] = useState<string>("all");
   const [questionTypeFilter, setQuestionTypeFilter] = useState<string>("all");
+  const [questionLanguageFilter, setQuestionLanguageFilter] = useState<string>("all");
 
   // Question editing modal state
   const [editingQuestion, setEditingQuestion] = useState<IC3Question | null>(null);
@@ -141,6 +142,7 @@ export default function AdminDashboard({
   // Add Question Form State
   const [qLevelId, setQLevelId] = useState<"level-1" | "level-2" | "level-3">("level-1");
   const [qSubsetId, setQSubsetId] = useState<"GM1" | "GM2" | "OT1" | "OT2" | "OT3" | "OT4" | "OT5">("GM1");
+  const [qLanguage, setQLanguage] = useState<"vi" | "en">("vi");
   const [qType, setQType] = useState<"multiple_choice" | "yes_no" | "matching">("multiple_choice");
   const [qText, setQText] = useState("");
   const [qImage, setQImage] = useState("");
@@ -686,6 +688,7 @@ export default function AdminDashboard({
       await apiService.addCustomQuestion({
         levelId: qLevelId,
         subsetId: qSubsetId,
+        language: qLanguage,
         type: qType,
         text: qText.trim(),
         image: qImage.trim() || undefined,
@@ -848,6 +851,7 @@ export default function AdminDashboard({
     const matchSearch = q.text.toLowerCase().includes(questionSearch.toLowerCase());
     const matchLevel = questionLevelFilter === "all" || q.levelId === questionLevelFilter;
     const matchSubset = questionSubsetFilter === "all" || q.subsetId === questionSubsetFilter;
+    const matchLang = questionLanguageFilter === "all" || (q.language || "vi") === questionLanguageFilter;
     let matchType = true;
     if (questionTypeFilter === "all") {
       matchType = true;
@@ -860,7 +864,7 @@ export default function AdminDashboard({
     } else {
       matchType = q.type === questionTypeFilter;
     }
-    return matchSearch && matchLevel && matchSubset && matchType;
+    return matchSearch && matchLevel && matchSubset && matchLang && matchType;
   }).sort((a, b) => {
     // Sắp xếp câu hỏi theo Level, Subset, và theo Order
     if (a.levelId !== b.levelId) return a.levelId.localeCompare(b.levelId);
@@ -1597,7 +1601,7 @@ export default function AdminDashboard({
                 <form onSubmit={handleAddQuestion} className="space-y-3.5 text-xs">
                   
                   {/* Select Level & Subset & Order */}
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                     <div className="space-y-1">
                       <label className="block text-[10px] font-extrabold uppercase font-mono text-slate-500">
                         Cấp độ IC3
@@ -1629,6 +1633,20 @@ export default function AdminDashboard({
                         <option value="OT3">Đề OT3</option>
                         <option value="OT4">Đề OT4</option>
                         <option value="OT5">Đề OT5</option>
+                      </select>
+                    </div>
+
+                    <div className="space-y-1">
+                      <label className="block text-[10px] font-extrabold uppercase font-mono text-slate-500">
+                        Ngôn ngữ
+                      </label>
+                      <select
+                        value={qLanguage}
+                        onChange={(e: any) => setQLanguage(e.target.value)}
+                        className="w-full py-2 px-2.5 bg-slate-50 border border-slate-200 rounded-lg font-semibold text-slate-800 focus:outline-none focus:border-indigo-500"
+                      >
+                        <option value="vi">Tiếng Việt</option>
+                        <option value="en">Tiếng Anh</option>
                       </select>
                     </div>
 
@@ -2268,6 +2286,16 @@ export default function AdminDashboard({
                       <option value="OT3">OT3</option>
                       <option value="OT4">OT4</option>
                       <option value="OT5">OT5</option>
+                    </select>
+
+                    <select
+                      value={questionLanguageFilter}
+                      onChange={(e) => setQuestionLanguageFilter(e.target.value)}
+                      className="py-1.5 px-2 bg-slate-50 border border-slate-200 rounded-lg text-xs font-semibold text-slate-700 focus:outline-none"
+                    >
+                      <option value="all">Mọi ngôn ngữ</option>
+                      <option value="vi">Tiếng Việt</option>
+                      <option value="en">Tiếng Anh</option>
                     </select>
                   </div>
                 </div>

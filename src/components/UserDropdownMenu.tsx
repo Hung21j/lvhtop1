@@ -6,7 +6,8 @@ import {
   ShieldCheck,
   LogOut,
   GraduationCap,
-  Palette
+  Palette,
+  Languages
 } from "lucide-react";
 import { User } from "../types";
 import { LampColor, LAMP_COLOR_OPTIONS } from "../utils/lampTheme";
@@ -14,10 +15,12 @@ import { LampColor, LAMP_COLOR_OPTIONS } from "../utils/lampTheme";
 interface UserDropdownMenuProps {
   currentUser: User;
   selectedProgram?: "gs6" | "spark" | null;
+  selectedLanguage?: "vi" | "en" | null;
   selectedLevel?: string | null;
   lampColor?: LampColor;
   onChangeLampColor?: (color: LampColor) => void;
   onSwitchProgram: () => void;
+  onSwitchLanguage?: () => void;
   onSwitchLevel?: () => void;
   onChangePassword: () => void;
   onOpenAdmin?: () => void;
@@ -28,10 +31,12 @@ interface UserDropdownMenuProps {
 export const UserDropdownMenu: React.FC<UserDropdownMenuProps> = ({
   currentUser,
   selectedProgram,
+  selectedLanguage,
   selectedLevel,
   lampColor = "amber",
   onChangeLampColor,
   onSwitchProgram,
+  onSwitchLanguage,
   onSwitchLevel,
   onChangePassword,
   onOpenAdmin,
@@ -150,11 +155,19 @@ export const UserDropdownMenu: React.FC<UserDropdownMenuProps> = ({
               )}
 
               {programLabel && (
-                <div className="mt-2 flex items-center gap-1.5 text-[11px] font-mono font-bold text-slate-200 bg-white/[0.05] border border-white/10 rounded-lg px-2.5 py-1">
+                <div className="mt-2 flex items-center gap-1.5 flex-wrap text-[11px] font-mono font-bold text-slate-200 bg-white/[0.05] border border-white/10 rounded-lg px-2.5 py-1">
                   <span className="text-slate-400">Đang học:</span>
                   <span className="font-black uppercase text-[var(--lamp-accent)]">
                     {programLabel}
                   </span>
+                  {selectedLanguage && (
+                    <>
+                      <span className="text-white/25">•</span>
+                      <span className="text-[var(--lamp-glow)] font-black">
+                        {selectedLanguage === "en" ? "Tiếng Anh" : "Tiếng Việt"}
+                      </span>
+                    </>
+                  )}
                   {selectedLevel && (
                     <>
                       <span className="text-white/25">•</span>
@@ -212,6 +225,26 @@ export const UserDropdownMenu: React.FC<UserDropdownMenuProps> = ({
                   <div className="text-[10px] text-slate-400 font-sans">Chọn giữa IC3 GS6 &amp; IC3 SPARK</div>
                 </div>
               </button>
+
+              {/* 1b. Đổi ngôn ngữ */}
+              {onSwitchLanguage && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsOpen(false);
+                    onSwitchLanguage();
+                  }}
+                  className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-mono text-slate-200 hover:bg-white/[0.08] transition text-left cursor-pointer active:scale-98"
+                >
+                  <div className="w-7 h-7 rounded-lg bg-[var(--lamp-focus-glow)] text-[var(--lamp-accent)] flex items-center justify-center shrink-0 border border-[var(--lamp-accent)]/30">
+                    <Languages className="w-4 h-4" />
+                  </div>
+                  <div className="leading-tight">
+                    <div className="font-black text-white">Đổi ngôn ngữ</div>
+                    <div className="text-[10px] text-slate-400 font-sans">Chọn giữa Tiếng Việt &amp; Tiếng Anh</div>
+                  </div>
+                </button>
+              )}
 
               {/* 2. Đổi Level */}
               {onSwitchLevel && (

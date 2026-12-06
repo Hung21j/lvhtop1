@@ -20,6 +20,7 @@ export const EditQuestionModal: React.FC<EditQuestionModalProps> = ({
 }) => {
   const [qLevelId, setQLevelId] = useState<"level-1" | "level-2" | "level-3">("level-1");
   const [qSubsetId, setQSubsetId] = useState<"GM1" | "GM2" | "OT1" | "OT2" | "OT3" | "OT4" | "OT5">("GM1");
+  const [qLanguage, setQLanguage] = useState<"vi" | "en">("vi");
   const [qType, setQType] = useState<"multiple_choice" | "yes_no" | "matching">("multiple_choice");
   const [qText, setQText] = useState("");
   const [qImage, setQImage] = useState("");
@@ -52,6 +53,7 @@ export const EditQuestionModal: React.FC<EditQuestionModalProps> = ({
     if (question) {
       setQLevelId(question.levelId || "level-1");
       setQSubsetId(question.subsetId || "GM1");
+      setQLanguage(question.language || "vi");
       setQType(question.type || "multiple_choice");
       setQText(question.text || "");
       setQImage(question.image || "");
@@ -303,6 +305,7 @@ export const EditQuestionModal: React.FC<EditQuestionModalProps> = ({
       const updated = await apiService.updateCustomQuestion(question.id, {
         levelId: qLevelId,
         subsetId: qSubsetId,
+        language: qLanguage,
         type: qType,
         text: trimmedText,
         image: qImage.trim() || undefined,
@@ -366,7 +369,7 @@ export const EditQuestionModal: React.FC<EditQuestionModalProps> = ({
             )}
 
             {/* Scope selectors */}
-            <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-5 gap-3">
               <div>
                 <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
                   Cấp độ IC3
@@ -398,6 +401,20 @@ export const EditQuestionModal: React.FC<EditQuestionModalProps> = ({
                   <option value="OT3">OT3 - Bộ ôn tập 3</option>
                   <option value="OT4">OT4 - Bộ ôn tập 4</option>
                   <option value="OT5">OT5 - Bộ ôn tập 5</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                  Ngôn ngữ
+                </label>
+                <select
+                  value={qLanguage}
+                  onChange={(e) => setQLanguage(e.target.value as "vi" | "en")}
+                  className="w-full px-3 py-2 bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-xl text-xs font-mono font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:border-indigo-500"
+                >
+                  <option value="vi">Tiếng Việt</option>
+                  <option value="en">Tiếng Anh</option>
                 </select>
               </div>
 

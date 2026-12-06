@@ -811,6 +811,7 @@ export const apiService = {
   async addCustomQuestion(q: {
     levelId: "level-1" | "level-2" | "level-3";
     subsetId: "GM1" | "GM2" | "OT1" | "OT2" | "OT3" | "OT4" | "OT5";
+    language?: "vi" | "en";
     type: "multiple_choice" | "yes_no" | "matching";
     text: string;
     image?: string;
@@ -833,6 +834,7 @@ export const apiService = {
       id: `custom-q-${Date.now()}-${Math.random().toString(36).substring(2, 5)}`,
       levelId: q.levelId,
       subsetId: q.subsetId,
+      language: q.language || "vi",
       type: q.type,
       text: q.text,
       ...(q.image ? { image: q.image } : {}),
@@ -882,6 +884,7 @@ export const apiService = {
       id: questionId,
       levelId: q.levelId || existing?.levelId || "level-1",
       subsetId: q.subsetId || existing?.subsetId || "GM1",
+      language: q.language || existing?.language || "vi",
       type: q.type || existing?.type || "multiple_choice",
       text: (q.text !== undefined ? q.text : existing?.text || "").trim(),
       ...(q.image !== undefined ? (q.image ? { image: q.image } : {}) : existing?.image ? { image: existing.image } : {}),
