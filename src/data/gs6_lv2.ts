@@ -1,6 +1,6 @@
 import { IC3Question } from "./ic3Questions";
 
-export const LEVEL2_OT_QUESTIONS: IC3Question[] = [
+export const GS6_LEVEL2: IC3Question[] = [
   {
     id: "lv2-gm2-q1",
     levelId: "level-2",

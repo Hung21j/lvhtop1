@@ -4,7 +4,7 @@ import { IC3Question } from "./ic3Questions";
  * Danh sách 45 câu hỏi chuẩn đề thi IC3 Level 1 - OT1, OT1, OT1
  * Nguồn: EXAM_OT1_LV1_45 (chuyển đổi chuẩn hóa theo khung câu hỏi hệ thống)
  */
-export const LEVEL1_OT_QUESTIONS: IC3Question[] = [
+export const GS6_LEVEL1: IC3Question[] = [
  // Dữ liệu câu hỏi Level 1 — LV1_OT1 (id: "lv1-ot1-01" -> "lv1-ot1-45", levelId: "level-1", subsetId: "OT1")
   {
     id: "lv1-ot1-01",

@@ -81,15 +81,21 @@ export function normalizeMCQOptions(
   });
 }
 
-import { LEVEL1_OT_QUESTIONS } from "./questionsLevel1";
-import { ALL_SPARK_QUESTIONS } from "./questionsSpark";
-import { LEVEL2_OT_QUESTIONS } from "./questionLevel2";
+import { GS6_LEVEL1 } from "./gs6_lv1";
+import { GS6_LEVEL2 } from "./gs6_lv2";
+import { GS6_LEVEL3 } from "./gs6_lv3";
+import { SPARK_LEVEL1 } from "./spark_lv1";
+import { SPARK_LEVEL2 } from "./spark_lv2";
+import { SPARK_LEVEL3 } from "./spark_lv3";
 
 export const IC3_QUESTIONS: IC3Question[] = [
 
-  ...LEVEL1_OT_QUESTIONS,
-  ...LEVEL2_OT_QUESTIONS,
-  ...ALL_SPARK_QUESTIONS,
+  ...GS6_LEVEL1,
+  ...GS6_LEVEL2,
+  ...GS6_LEVEL3,
+  ...SPARK_LEVEL1,
+  ...SPARK_LEVEL2,
+  ...SPARK_LEVEL3,
 
   // ==========================================
   // LEVEL 1: MÁY TÍNH CƠ BẢN (level-1)
