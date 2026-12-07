@@ -17,1275 +17,7 @@ export const GS6_LEVEL3: IC3Question[] = [
       { left: "Smartphone", right: "Capable of checking email, sending messages, and receiving voice calls without Wi-Fi" }
     ]
   },
-  // Dữ liệu câu hỏi Level 3 — GM1 - English
-  {
-    id: "lv3-gm1-01-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 1,
-    type: "matching",
-    text: "Match the specific requirement to the most appropriate digital device. To answer, move each need from the list on the left to the digital device on the right.",
-    pairs: [
-      { left: "Desktop Computer", right: "Capable of merging and editing large videos for a client's website" },
-      { left: "Tablet", right: "Portable for classroom use, supports note taking, access to the cloud, and runs most office apps" },
-      { left: "Smartphone", right: "Capable of checking email, sending messages, and receiving voice calls without Wi-Fi" }
-    ]
-  },
-  {
-    id: "lv3-gm1-02",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 2,
-    type: "multiple_choice",
-    text: "Your history class is taking a field trip to a museum. Some of your classmates cannot attend. Your teacher has asked for a volunteer to webcast the field trip. Which software application would be appropriate for producing a webcast?",
-    options: [
-      { key: "A", text: "Google Chrome" },
-      { key: "B", text: "Microsoft PowerPoint" },
-      { key: "C", text: "Zoom" },
-      { key: "D", text: "Adobe InDesign" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-03",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 3,
-    type: "matching",
-    text: "You work in a school computer lab as an assistant to the network administrator. You arrive to the lab early before anyone else and notice you cannot access the Internet. You begin to troubleshoot the problem. Place the troubleshooting steps in the correct order. To answer, move each troubleshooting action from the list on the left to its step order on the right.",
-    pairs: [
-      { left: "Check the hardware", right: "Step 1" },
-      { left: "Use ipconfig", right: "Step 2" },
-      { left: "Use ping or tracert", right: "Step 3" },
-      { left: "Perform a DNS check", right: "Step 4" },
-      { left: "Contact your ISP", right: "Step 5" },
-      { left: "Check on virus and malware protection", right: "Step 6" }
-    ]
-  },
-  {
-    id: "lv3-gm1-04",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 4,
-    type: "multiple_choice",
-    text: "You are having problems with your Windows laptop computer. Before contacting support, you must gather information about your device, its processor, RAM amount, and the version of OS. On a Windows computer, where can you find the device and system information?",
-    options: [
-      { key: "A", text: "Desktop > System Info" },
-      { key: "B", text: "File > Info" },
-      { key: "C", text: "Settings > About" },
-      { key: "D", text: "Settings > System Info" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-05",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 5,
-    type: "multiple_choice",
-    text: "Which two are types of digital licensing that typically allow use for no cost? (Choose two)",
-    options: [
-      { key: "A", text: "Per-seat" },
-      { key: "B", text: "Creative Commons" },
-      { key: "C", text: "Per-user" },
-      { key: "D", text: "Site" },
-      { key: "E", text: "Public Domain" }
-    ],
-    correctKeys: ["B", "E"]
-  },
-  {
-    id: "lv3-gm1-06",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 6,
-    type: "multiple_choice",
-    text: "What are two reasons for software versioning? (Choose two)",
-    options: [
-      { key: "A", text: "Enables computing devices to use less memory." },
-      { key: "B", text: "Allows programmers to track changes." },
-      { key: "C", text: "Allows retailers to charge more money." },
-      { key: "D", text: "Enables customers to recognize updated versions." },
-      { key: "E", text: "Allows software publishers to more efficiently track sales." }
-    ],
-    correctKeys: ["B", "D"]
-  },
-  {
-    id: "lv3-gm1-07",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 7,
-    type: "multiple_choice",
-    text: "Your Windows 10 laptop computer has several communication apps installed, including Mozilla Firefox and Zoom Meetings. You want all apps to use maximum volume when playing audio. Where can you configure the default audio volume used by all apps?",
-    options: [
-      { key: "A", text: "Advanced Sound Options" },
-      { key: "B", text: "System > Sound > Device Properties" },
-      { key: "C", text: "Apps" },
-      { key: "D", text: "Video Playback" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-gm1-08",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 8,
-    type: "multiple_choice",
-    text: "Microsoft Office is known for making it easy to use common features across similar applications such as Word, Excel and PowerPoint. What user interface makes it easy to use common features across similar Microsoft Office applications?",
-    options: [
-      { key: "A", text: "the Ribbon" },
-      { key: "B", text: "Options Menu" },
-      { key: "C", text: "Task Bar" },
-      { key: "D", text: "Panels" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-gm1-09",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 9,
-    type: "multiple_choice",
-    text: "Which three actions might compromise your online privacy? (Choose three)",
-    options: [
-      { key: "A", text: "Downloading files." },
-      { key: "B", text: "Opening email attachments." },
-      { key: "C", text: "Staying logged into websites." },
-      { key: "D", text: "Allowing and keeping browser cookies." },
-      { key: "E", text: "Posting in a forum." },
-      { key: "F", text: "Using the same login and password for multiple accounts." }
-    ],
-    correctKeys: ["C", "D", "F"]
-  },
-  {
-    id: "lv3-gm1-10",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 10,
-    type: "multiple_choice",
-    text: "Which three situations would compromise your privacy by allowing your email message to be available to an employer or school administration? (Choose 3)",
-    options: [
-      { key: "A", text: "Send the email from a work computer using the work account." },
-      { key: "B", text: "Send the email from a work computer using a personal account." },
-      { key: "C", text: "Send the email from a smartphone using the work account." },
-      { key: "D", text: "Send the email from a school computer using the personal account." },
-      { key: "E", text: "Send the email from a work computer using the school account." }
-    ],
-    correctKeys: ["A", "C", "E"]
-  },
-  {
-    id: "lv3-gm1-11",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 11,
-    type: "yes_no",
-    text: "Your best friend feels you should exchange passwords to your school online accounts. Your instructor has instructed your class that allowing another person to know your password has risks associated with it. Select Yes if knowing the password is an acceptable risk or No if it is not.",
-    statements: [
-      { text: "Your mother is in the hospital and asks that you pay her electric bill electronically. She gives you her login and password to the power company.", correct: "True" },
-      { text: "Your friend has the login and password to your Facebook account.", correct: "False" },
-      { text: "Your friend has the login and password to your PayPal account.", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-gm1-12",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 12,
-    type: "multiple_choice",
-    text: "Which are two types of legal claims that relate to unauthorized publication of personal and private information? (Choose two)",
-    options: [
-      { key: "A", text: "Browsing Habits collected by Cookies" },
-      { key: "B", text: "Sharing an IP Address" },
-      { key: "C", text: "Posting Evaluations of a Contractor's Performance" },
-      { key: "D", text: "Using the Name or Likeness of Another" },
-      { key: "E", text: "Publication of Private Facts" }
-    ],
-    correctKeys: ["D", "E"]
-  },
-  {
-    id: "lv3-gm1-13",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 13,
-    type: "yes_no",
-    text: "You have just graduated with a degree in Information Technology and hired as a member of an IT Department within a large corporation. How can you keep your digital knowledge current? Select Yes if the action will help keep your digital knowledge current or No if it will not.",
-    statements: [
-      { text: "Volunteer to sit on the advisory board of a non-profit organization.", correct: "False" },
-      { text: "Read weekly technology newsfeeds related to your field.", correct: "True" },
-      { text: "Talk to experienced colleagues about new technologies.", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-gm1-14",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 14,
-    type: "matching",
-    text: "You want to be a good digital citizen by responsibly reporting dangerous, illegal, or harmful behavior. Match each type of illegal online activity to an example of its behavior. To answer, move each illegal activity from the list on the left to an example of its behavior on the right.",
-    pairs: [
-      { left: "Internet Fraud", right: "The seller of a car online claims they are in the military, but will ship the car to you after you pay for it." },
-      { left: "Phishing", right: "You receive an email claiming your bank account has been compromised and instructing you to click a link in the email to login and prove it is your account." },
-      { left: "Spoofing", right: "You receive a duplicate friend request on Facebook from someone who is already your friend." }
-    ]
-  },
-  {
-    id: "lv3-gm1-15",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 15,
-    type: "matching",
-    text: "You must search for the source of a variety of information types. Match each type of search to the search engine to use. To answer, move the search engine from the list on the left to the type of search on the right.",
-    pairs: [
-      { left: "Shazam", right: "Identifies music, movies, advertising, and television shows, based on a short sample played and using the microphone on the device." },
-      { left: "TinEye", right: "Reports the first appearance, and subsequent appearances, of an image online." },
-      { left: "Google", right: "Lists website locations matching keywords." }
-    ]
-  },
-  {
-    id: "lv3-gm1-16",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 16,
-    type: "yes_no",
-    text: "You are conducting online research using Boolean searches. Select Yes if the Boolean search will achieve the desired result, or No if it will not.",
-    statements: [
-      { text: "To narrow results, combine search terms using the AND operator.", correct: "True" },
-      { text: "To broaden results, exclude words using the NOT operator.", correct: "False" },
-      { text: "To broaden search results, combine alternative search terms using the OR operator.", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-gm1-17",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 17,
-    type: "yes_no",
-    text: "You have been given an assignment to validate the perspective of search results and digital artifacts. For each statement about validating perspective, organize it by True or False.",
-    statements: [
-      { text: "A left-wing bias favors social equality, liberalism, and revolutionary ideas.", correct: "True" },
-      { text: "A right-wing bias favors free enterprise, private ownership, and socially conservative ideas.", correct: "True" },
-      { text: "Stories published by a major media network always present both sides and an equal perspective.", correct: "False" },
-      { text: "All stories published on the Internet have a neutral perspective.", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-gm1-18",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 18,
-    type: "matching",
-    text: "Each student in your class is presenting research on a controversial topic. One of your classmates shares an article about children being locked in cages at the U.S border. The article claims it occurred last month and it includes a photo. Another student presents an article predicting the end of the world in less than 20 years due to human-caused climate change. You leave the class confused, not knowing what to believe and what not to believe. How can you assess the accuracy of a search result or digital artifact? Match each fact checking tool to its function.",
-    pairs: [
-      { left: "ClimateFeedback.org", right: "A worldwide network of scientists sorting fact from fiction in climate change media coverage. The goal is to help readers know which news to trust." },
-      { left: "Leadstories.com", right: "Hunts for trending stories, images, videos and posts that contain false information in order to fact check them as quickly as possible." },
-      { left: "Our.news", right: "Available as a mobile app called Newstrition®, it provides an interactive nutrition label attached to all news stories online." },
-      { left: "Tineye.com", right: "Searches an uploaded image and provides results showing articles and dates the image appeared." }
-    ]
-  },
-  {
-    id: "lv3-gm1-19",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 19,
-    type: "yes_no",
-    text: "You have been given an assignment to create a video presentation on the historical significance of monuments. For each statement about editing video and audio content, organize it as True or False.",
-    statements: [
-      { text: "You can use still images and some simple editing techniques to create a visually interesting video.", correct: "True" },
-      { text: "You can make a polished video using only stock footage.", correct: "True" },
-      { text: "It's generally not feasible to voiceover an older video to repurpose it.", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-gm1-20",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 20,
-    type: "multiple_choice",
-    text: "Which of these file formats is capable of holding audio, video, and other media by containing data rather than code?",
-    options: [
-      { key: "A", text: "WMA" },
-      { key: "B", text: "MP4" },
-      { key: "C", text: "MP3" },
-      { key: "D", text: "WAV" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-gm1-21",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 21,
-    type: "yes_no",
-    text: "When choosing the best way to distribute information, you should consider the audience and the communication form available. For each statement, organize them according to whether it demonstrates the best form of communication for the audience or not.",
-    statements: [
-      { text: "A marketing director chooses video to introduce users to the ease of operating a new sewing machine.", correct: "True" },
-      { text: "A meditation instructor creates an audio podcast for people who want to learn her methods.", correct: "True" },
-      { text: "The author of a weekly subscription-based newsletter about stock market picks decides to post the information to the public on social media.", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-gm1-22",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 22,
-    type: "multiple_choice",
-    text: "Which two software tools would be best for producing business graphics? (Choose two).",
-    options: [
-      { key: "A", text: "Affinity Designer" },
-      { key: "B", text: "Microsoft Excel" },
-      { key: "C", text: "Google Sheets" },
-      { key: "D", text: "Intuit QuickBooks" },
-      { key: "E", text: "Adobe Illustrator" }
-    ],
-    correctKeys: ["B", "C"]
-  },
-  {
-    id: "lv3-gm1-23",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 23,
-    type: "multiple_choice",
-    text: "Which two software tools would be best to build tables, charts, and visual representations of raw data? (Choose two).",
-    options: [
-      { key: "A", text: "Adobe Illustrator" },
-      { key: "B", text: "Intuit QuickBooks" },
-      { key: "C", text: "Microsoft Excel" },
-      { key: "D", text: "Affinity Designer" },
-      { key: "E", text: "Google Sheets" }
-    ],
-    correctKeys: ["C", "E"]
-  },
-  {
-    id: "lv3-gm1-24",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 24,
-    type: "multiple_choice",
-    text: "Which two circumstances would create a new cloud version in Google Drive? (Choose two)",
-    options: [
-      { key: "A", text: "Viewing contents of a folder." },
-      { key: "B", text: "Editing a Google Doc." },
-      { key: "C", text: "Copying a folder." },
-      { key: "D", text: "Downloading a file." },
-      { key: "E", text: "Renaming a folder." }
-    ],
-    correctKeys: ["B", "E"]
-  },
-  {
-    id: "lv3-gm1-25",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 25,
-    type: "multiple_choice",
-    text: "Which is the highest screen resolution?",
-    options: [
-      { key: "A", text: "1536×864" },
-      { key: "B", text: "1920×1080" },
-      { key: "C", text: "1440×900" },
-      { key: "D", text: "1366×768" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-gm1-26",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 26,
-    type: "multiple_choice",
-    text: "Which two adjustments will make a website more accessible to users with visual impairments? (Choose two)",
-    options: [
-      { key: "A", text: "Use color to convey information." },
-      { key: "B", text: "Use textures and patterns." },
-      { key: "C", text: "Avoid monochromatic color scheme." },
-      { key: "D", text: "Use a dark background with fonts that are navy blue, brown, or black." },
-      { key: "E", text: "Use contrasting colors." }
-    ],
-    correctKeys: ["B", "E"]
-  },
-  {
-    id: "lv3-gm1-27",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 27,
-    type: "multiple_choice",
-    text: "Which two are the most popular ways to distinguish between paragraph headings and body text on a website? (Choose two)",
-    options: [
-      { key: "A", text: "Use only serif fonts." },
-      { key: "B", text: "Use the same size font for both headings and body text." },
-      { key: "C", text: "Use a larger font for headings than body text." },
-      { key: "D", text: "Use one font for headings and a different font for body text." },
-      { key: "E", text: "Use the same font for both headings and body text." }
-    ],
-    correctKeys: ["C", "D"]
-  },
-  {
-    id: "lv3-gm1-28",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 28,
-    type: "multiple_choice",
-    text: "What is readability?",
-    options: [
-      { key: "A", text: "Font sizes too large to see clearly." },
-      { key: "B", text: "Text that overflows the page." },
-      { key: "C", text: "Quality of text being legible or decipherable." },
-      { key: "D", text: "Red colored fonts." }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-29",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 29,
-    type: "multiple_choice",
-    text: "What is alt text?",
-    options: [
-      { key: "A", text: "Changes the content on a web page." },
-      { key: "B", text: "Offers users alternate languages to view web pages." },
-      { key: "C", text: "Describes the function of an image." },
-      { key: "D", text: "Allows for alternate endings in a story." }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-30",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 30,
-    type: "yes_no",
-    text: "Fair Use copyright disputes are resolved by examining factors about the work that was illegally copied. Which factors will a judge use to determine if Fair Use was violated? For each statement, select Yes if it is a factor, or No if it is not.",
-    statements: [
-      { text: "Purpose and use of the copy.", correct: "True" },
-      { text: "Nature of the work copied.", correct: "True" },
-      { text: "Amount and substantiality of the portion taken.", correct: "True" },
-      { text: "Whether the copy was for use by a student or teacher.", correct: "False" },
-      { text: "Effect of the copy on the potential market of the original work.", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-gm1-31",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 31,
-    type: "multiple_choice",
-    text: "What is the name of human ideas, which are internationally protected by either copyright, patent, trademark, or trade secret?",
-    options: [
-      { key: "A", text: "Tangible Property" },
-      { key: "B", text: "Imaginary Property" },
-      { key: "C", text: "Real Property" },
-      { key: "D", text: "Intellectual Property" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-gm1-32",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 32,
-    type: "yes_no",
-    text: "You are developing a website that accepts online orders to be packaged and shipped by your client. You have decided to create a prototype of the website before making it live to the public. Select Yes if a prototype would achieve the stated goal, or No if it would not.",
-    statements: [
-      { text: "You want a select audience to test the navigation and ease of ordering on the website.", correct: "True" },
-      { text: "You want to collect feedback from customers about the products sold on the website.", correct: "False" },
-      { text: "You want to test the accuracy of flow from ordering to shipping.", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-gm1-33",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 33,
-    type: "multiple_choice",
-    text: "Your science class has been divided into teams. Each team is to build an online presentation for an elementary school. Your team has been assigned to build a presentation for 5 to 6 year old students. Your team needs to ensure the audience will watch and listen to your presentation. Which action will increase this audience's engagement during your presentation?",
-    options: [
-      { key: "A", text: "Put the entire script to your presentation on slides so the audience can read it." },
-      { key: "B", text: "Use only visuals in your presentation with no talking." },
-      { key: "C", text: "Place an image on each slide. Keep the narrative for each slide very brief and interesting." },
-      { key: "D", text: "Ask the students what they want to learn, then do an impromptu presentation." }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-34",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 34,
-    type: "yes_no",
-    text: "You've been assigned to lead a customer service team for a specific product within your company. Your team members are located in various time zones. Your goal is to identify and understand issues with the product so you can recommend solutions to the company. For each statement, select Yes if it will achieve success in a virtual team, or No if it will not.",
-    statements: [
-      { text: "Insist that all team communication use live video, even if it requires some members to participate late at night.", correct: "False" },
-      { text: "Establish a shared storage location so team members can access and collaborate on files.", correct: "True" },
-      { text: "Require that each team member identify travel funds to meet together monthly so they can form a closer relationship.", correct: "False" },
-      { text: "As much as possible, use only asynchronous forms of communication.", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-gm1-35",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 35,
-    type: "yes_no",
-    text: "You work at a call center. Your job is to resolve customer issues and retain their business. For each statement, select Yes if it builds customer confidence towards resolving issues, or No if it does not.",
-    statements: [
-      { text: "After the customer presents the problem, paraphrase what the customer said.", correct: "True" },
-      { text: "Tell the customer how much the company values their business.", correct: "True" },
-      { text: "If the customer sounds angry or frustrated, suggest they take their business elsewhere.", correct: "False" },
-      { text: "Respond with the same language the customer uses to show that you can relate to them, even if the language is vulgar.", correct: "False" },
-      { text: "Reassure the customer that you will resolve the issue.", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-gm1-36",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 36,
-    type: "multiple_choice",
-    text: "You are designing security for a website. Which should you pair with a password to create multifactor authentication?",
-    options: [
-      { key: "A", text: "User ID" },
-      { key: "B", text: "Phone number" },
-      { key: "C", text: "Mother's maiden name" },
-      { key: "D", text: "Fingerprint" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-gm1-37",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 37,
-    type: "multiple_choice",
-    text: "Which skill is being lost in society because of reliance on technology?",
-    options: [
-      { key: "A", text: "Organization" },
-      { key: "B", text: "Depth perception" },
-      { key: "C", text: "Map navigation" },
-      { key: "D", text: "Dexterity" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-38",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 38,
-    type: "multiple_choice",
-    text: "What is the fastest growing form of waste worldwide?",
-    options: [
-      { key: "A", text: "Artificial Intelligence" },
-      { key: "B", text: "Unused software licenses" },
-      { key: "C", text: "E-waste" },
-      { key: "D", text: "Recycled precious metals" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-gm1-39",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 39,
-    type: "matching",
-    text: "Identify the appropriate visual format to express the described data set. Complete the sentences by selecting the correct option from each drop-down list.",
-    pairs: [
-      { left: "A [___] would be best to illustrate simple part-to-whole relationships within a small data set.", right: "Pie Chart" },
-      { left: "To show how one or more data series change over time, you should use a [___].", right: "Line Graph" },
-      { left: "Displaying sales volumes of various products is best illustrated with a [___].", right: "Column Chart" }
-    ]
-  },
-  {
-    id: "lv3-gm1-40",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "GM1",
-    questionNumber: 40,
-    type: "matching",
-    text: "You are composing a flowchart to accompany a set of instructions. Refer to the image below and complete the sentences by selecting the correct option from each drop-down list. (Shapes: A = Rounded Rectangle/Terminator, B = Diamond/Decision, C = Parallelogram/Input-Output, D = Rectangle/Process)",
-    pairs: [
-      { left: "When composing a flowchart, a decision such as Yes vs. No or True vs. False is represented by [___].", right: "B (Diamond)" },
-      { left: "[___] can be used to represent either Input or Output in a flowchart.", right: "C (Parallelogram)" },
-      { left: "[___] marks the beginning and end of a flowchart.", right: "A (Terminator)" }
-    ]
-  },
-
-  // Dữ liệu câu hỏi Level 3 — LV3_OT1 (id: "lv3-ot1-01-en" -> "lv3-ot1-40-en", language: "en", levelId: "level-3", subsetId: "OT1")
-
-  {
-    id: "lv3-ot1-01-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 1,
-    type: "multiple_choice",
-    text: "In the following image, which information is System information used to identify the Model number of the PC?",
-    image: "/images/lv3-ot1-1.png",
-    options: [
-      { key: "A", text: "81Y6" },
-      { key: "B", text: "UEFI" },
-      { key: "C", text: "10.0.18363 Build 18363" },
-      { key: "D", text: "x64-based PC" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot1-02-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 2,
-    type: "multiple_choice",
-    text: "Why is it important for a user to know the OS and OS version? (Choose two)",
-    options: [
-      { key: "A", text: "Tasks differ between operating systems" },
-      { key: "B", text: "Version updates are available" },
-      { key: "C", text: "Software is expensive" },
-      { key: "D", text: "Many apps are free" }
-    ],
-    correctKeys: ["A", "B"]
-  },
-  {
-    id: "lv3-ot1-03-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 3,
-    type: "matching",
-    text: "Place the steps for using the Start Menu to uninstall Outlook on a PC in the correct order.",
-    pairs: [
-      { left: "Select the Start Menu icon", right: "Step 1" },
-      { left: "Select and hold (or right-click) Outlook", right: "Step 2" },
-      { left: "Select Uninstall", right: "Step 3" }
-    ]
-  },
-  {
-    id: "lv3-ot1-04-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 4,
-    type: "multiple_choice",
-    text: "Select the appropriate word to complete the following statement: \"A Computer Model Number is a personalized number assigned to a computer by its __________ manufacturer.\"",
-    options: [
-      { key: "A", text: "Software" },
-      { key: "B", text: "Model" },
-      { key: "C", text: "OS" },
-      { key: "D", text: "Hardware" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot1-05-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 5,
-    type: "multiple_choice",
-    text: "You need to find drivers for a Windows 10 laptop computer. Device Manager displays \"unknown device\" for a few device components. What should you do?",
-    options: [
-      { key: "A", text: "Restart the computer and use the repair tool for Windows 10" },
-      { key: "B", text: "From Device Manager, scan for hardware changes" },
-      { key: "C", text: "Use the computer's Model Number to find drivers on the laptop manufacturer's website" },
-      { key: "D", text: "Buy driver installation software from the store that sold the computer" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot1-06-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 6,
-    type: "multiple_choice",
-    text: "For an application to work, what must a computer's hardware and software have in common?",
-    options: [
-      { key: "A", text: "Special Program" },
-      { key: "B", text: "Binary Language" },
-      { key: "C", text: "Supplemental Code" },
-      { key: "D", text: "Network" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-07-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 7,
-    type: "matching",
-    text: "Place the steps for using the Apple Menu to check for updates on a Mac in the correct order.",
-    pairs: [
-      { left: "Select the Apple Menu icon", right: "Step 1" },
-      { left: "Select System Preferences", right: "Step 2" },
-      { left: "Select Software Update", right: "Step 3" }
-    ]
-  },
-  {
-    id: "lv3-ot1-08-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 8,
-    type: "yes_no",
-    text: "You post a video to your company's website. Users complain that the video takes too long to load. You need to reduce video loading time. For each action, select Yes if the action helps load the video faster, or No if it does not.",
-    statements: [
-      { text: "Increase the video bit rate", correct: "False" },
-      { text: "Convert the video to HTML5", correct: "True" },
-      { text: "Decrease the video resolution", correct: "True" },
-      { text: "Replace the video with an uncompressed version", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-ot1-09-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 9,
-    type: "multiple_choice",
-    text: "What is the effect of increasing image resolution before taking a photo?",
-    options: [
-      { key: "A", text: "The image becomes pixelated" },
-      { key: "B", text: "Image quality is improved" },
-      { key: "C", text: "Image dimensions are smaller" },
-      { key: "D", text: "File size is reduced" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-10-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 10,
-    type: "multiple_choice",
-    text: "A user presses the power button, but the computer does not start. Which actions can the user take to troubleshoot the problem? (Choose three)",
-    options: [
-      { key: "A", text: "Check if a circuit breaker tripped" },
-      { key: "B", text: "Switch to a new computer" },
-      { key: "C", text: "Make sure the outlet is working" },
-      { key: "D", text: "Wait 24 hours before trying to turn the computer back on" },
-      { key: "E", text: "Make sure the power cable is plugged in" }
-    ],
-    correctKeys: ["A", "C", "E"]
-  },
-  {
-    id: "lv3-ot1-11-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 11,
-    type: "multiple_choice",
-    text: "Software communicates with and provides ________________ for hardware.",
-    options: [
-      { key: "A", text: "Suggestions" },
-      { key: "B", text: "Instructions" },
-      { key: "C", text: "Assistance" },
-      { key: "D", text: "Malware" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-12-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 12,
-    type: "multiple_choice",
-    text: "Which program can be used to close a frozen application?",
-    options: [
-      { key: "A", text: "Windows Update" },
-      { key: "B", text: "Settings" },
-      { key: "C", text: "Finder" },
-      { key: "D", text: "Task Manager" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot1-13-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 13,
-    type: "multiple_choice",
-    text: "__________________ involves machines programmed to think and perform actions like humans.",
-    options: [
-      { key: "A", text: "SCADA systems" },
-      { key: "B", text: "RNGs" },
-      { key: "C", text: "iRobot" },
-      { key: "D", text: "Artificial Intelligence" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot1-14-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 14,
-    type: "multiple_choice",
-    text: "Which action helps remove personal data from a device?",
-    options: [
-      { key: "A", text: "Software update" },
-      { key: "B", text: "Quick scan" },
-      { key: "C", text: "Turn off the device" },
-      { key: "D", text: "Factory reset" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot1-15-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 15,
-    type: "multiple_choice",
-    text: "Which type of software is unlicensed and not protected by copyright?",
-    options: [
-      { key: "A", text: "Permissive" },
-      { key: "B", text: "Freeware" },
-      { key: "C", text: "Public Domain" },
-      { key: "D", text: "Copyleft" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot1-16-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 16,
-    type: "multiple_choice",
-    text: "Which option is assigned to each software version?",
-    options: [
-      { key: "A", text: "Unchangeable settings" },
-      { key: "B", text: "Different encryption" },
-      { key: "C", text: "Unique version name" },
-      { key: "D", text: "Topical guide" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot1-17-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 17,
-    type: "multiple_choice",
-    text: "How do cloud data centers negatively impact the environment? (Choose two)",
-    options: [
-      { key: "A", text: "They use chemical coolants, often made from hazardous materials" },
-      { key: "B", text: "They are built in cold climates, harming the habitats of polar bears and other wildlife" },
-      { key: "C", text: "They use significant amounts of electricity drawn from non-renewable energy sources" },
-      { key: "D", text: "They dump waste heat into nearby water sources, raising temperatures beyond what aquatic life can survive" }
-    ],
-    correctKeys: ["A", "C"]
-  },
-  {
-    id: "lv3-ot1-18-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 18,
-    type: "multiple_choice",
-    text: "Which type of software does not allow sharing or modifying source code?",
-    options: [
-      { key: "A", text: "Shareware" },
-      { key: "B", text: "Closed Source" },
-      { key: "C", text: "Freeware" },
-      { key: "D", text: "Public Domain" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-19-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 19,
-    type: "yes_no",
-    text: "For each statement about automation technology, select True or False.",
-    statements: [
-      { text: "Automation will replace some existing job roles", correct: "True" },
-      { text: "Automation will create new job roles", correct: "True" },
-      { text: "Activities requiring social interaction are more likely to be automated than others", correct: "False" },
-      { text: "Activities requiring physical manipulation in the environment are predicted to be more likely to be automated than others", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot1-20-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 20,
-    type: "multiple_choice",
-    text: "Which keyboard shortcuts are commonly used across software applications? (Choose two)",
-    options: [
-      { key: "A", text: "Ctrl+C" },
-      { key: "B", text: "Shift+P" },
-      { key: "C", text: "Shift+S" },
-      { key: "D", text: "Ctrl+D" },
-      { key: "E", text: "Ctrl+P" }
-    ],
-    correctKeys: ["A", "E"]
-  },
-  {
-    id: "lv3-ot1-21-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 21,
-    type: "multiple_choice",
-    text: "Nowadays, devices can become obsolete very quickly. What should users do with a device they want to dispose of?",
-    options: [
-      { key: "A", text: "Use it for an art project" },
-      { key: "B", text: "Recycle it" },
-      { key: "C", text: "Store it for future generations" },
-      { key: "D", text: "Throw it away" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-22-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 22,
-    type: "multiple_choice",
-    text: "What is the most common video file format used for posting to social media?",
-    options: [
-      { key: "A", text: "MP4" },
-      { key: "B", text: "SAV" },
-      { key: "C", text: "PRO" },
-      { key: "D", text: "JPEG" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot1-23-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 23,
-    type: "multiple_choice",
-    text: "Which statements are true about a high-resolution file compared to a low-resolution file? (Choose three)",
-    options: [
-      { key: "A", text: "Longer download time" },
-      { key: "B", text: "Greater sharpness and clarity" },
-      { key: "C", text: "Shorter download time" },
-      { key: "D", text: "Reduced pixel count" },
-      { key: "E", text: "Larger file size" }
-    ],
-    correctKeys: ["A", "B", "E"]
-  },
-  {
-    id: "lv3-ot1-24-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 24,
-    type: "multiple_choice",
-    text: "Which keyboard shortcut can you use to save a document?",
-    options: [
-      { key: "A", text: "Ctrl+S" },
-      { key: "B", text: "Ctrl+P" },
-      { key: "C", text: "Ctrl+D" },
-      { key: "D", text: "Ctrl+C" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot1-25-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 25,
-    type: "multiple_choice",
-    text: "For which media types is the WAV file format commonly used? (Choose three)",
-    options: [
-      { key: "A", text: "TV" },
-      { key: "B", text: "CDs" },
-      { key: "C", text: "Social Media Posts" },
-      { key: "D", text: "DVDs" },
-      { key: "E", text: "Web Pages" },
-      { key: "F", text: "Web Videos" }
-    ],
-    correctKeys: ["A", "B", "D"]
-  },
-  {
-    id: "lv3-ot1-26-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 26,
-    type: "multiple_choice",
-    text: "Is the following statement True or False: \"One benefit of cloud versioning is that users can store multiple versions of a file.\"",
-    options: [
-      { key: "A", text: "True" },
-      { key: "B", text: "False" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot1-27-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 27,
-    type: "multiple_choice",
-    text: "Is the following statement True or False: \"Older devices can play HD content just as well as newer devices, so exporting in 1080p is always a good idea.\"",
-    options: [
-      { key: "A", text: "True" },
-      { key: "B", text: "False" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-28-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 28,
-    type: "multiple_choice",
-    text: "Is the following statement True or False: \"Users can do whatever they want after installing their software. They are not required to read the software license.\"",
-    options: [
-      { key: "A", text: "True" },
-      { key: "B", text: "False" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-29-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 29,
-    type: "multiple_choice",
-    text: "You need to find out which version of Windows your computer is running. In which area of the Settings window should you do this?",
-    options: [
-      { key: "A", text: "System" },
-      { key: "B", text: "Devices" },
-      { key: "C", text: "Personalization" },
-      { key: "D", text: "Update & Security" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot1-30-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 30,
-    type: "multiple_choice",
-    text: "Experts are concerned that society will lose certain skills due to reliance on technology. Which skills may be used less because of technology? (Choose three)",
-    options: [
-      { key: "A", text: "Mental math" },
-      { key: "B", text: "Organization" },
-      { key: "C", text: "Dexterity" },
-      { key: "D", text: "Hand-eye coordination" },
-      { key: "E", text: "Map navigation" },
-      { key: "F", text: "Memorization" }
-    ],
-    correctKeys: ["A", "E", "F"]
-  },
-  {
-    id: "lv3-ot1-31-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 31,
-    type: "multiple_choice",
-    text: "You plan to sell your computer. You delete personal files on the hard drive and then empty the Recycle Bin or Trash. What data remains on your hard drive?",
-    options: [
-      { key: "A", text: "References to the files on the hard drive are deleted. File data still remains" },
-      { key: "B", text: "Nothing remains. References to the files on the hard drive and file data are completely deleted" },
-      { key: "C", text: "Everything remains. References to the files on the hard drive still remain. File data still remains" },
-      { key: "D", text: "References to the files on the hard drive still remain. File data is deleted" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot1-32-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 32,
-    type: "multiple_choice",
-    text: "Which options are examples of AI? (Choose two)",
-    options: [
-      { key: "A", text: "Predicting fraudulent banking transactions" },
-      { key: "B", text: "Recording music" },
-      { key: "C", text: "Converting speech to text" },
-      { key: "D", text: "Using GPS" }
-    ],
-    correctKeys: ["A", "C"]
-  },
-  {
-    id: "lv3-ot1-33-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 33,
-    type: "multiple_choice",
-    text: "You save and edit files on Google Drive with Cloud Versioning enabled. You delete the live version of a file without specifying a Generation Number. Which statement is true about the result?",
-    options: [
-      { key: "A", text: "The Live Version is permanently deleted" },
-      { key: "B", text: "The Live Version becomes a Noncurrent Version and retains its Generation Number" },
-      { key: "C", text: "A copy of a Noncurrent Version replaces the Live Version and receives a new Generation Number" },
-      { key: "D", text: "The Noncurrent Version is permanently deleted" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-34-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 34,
-    type: "multiple_choice",
-    text: "What happens when you enlarge a small bitmap image downloaded from a website?",
-    options: [
-      { key: "A", text: "Image file size decreases" },
-      { key: "B", text: "Image resolution decreases" },
-      { key: "C", text: "The image becomes pixelated" },
-      { key: "D", text: "The image becomes sharper" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot1-35-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 35,
-    type: "multiple_choice",
-    text: "Your computer runs Windows 10 with Microsoft Edge, Microsoft Internet Explorer, and Google Chrome installed. Whenever you click a web link in your email, it opens in Microsoft Edge, but you want it to open in Google Chrome. Which setting should you customize on your computer?",
-    options: [
-      { key: "A", text: "Notifications" },
-      { key: "B", text: "Task Manager" },
-      { key: "C", text: "Email Privacy Settings" },
-      { key: "D", text: "Default Apps" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot1-36-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 36,
-    type: "multiple_choice",
-    text: "Which types of data are deleted when an Android mobile device is factory reset? (Choose three)",
-    options: [
-      { key: "A", text: "Preloaded screensavers" },
-      { key: "B", text: "Text messaging app" },
-      { key: "C", text: "Photos" },
-      { key: "D", text: "User's Google account information" },
-      { key: "E", text: "Downloaded apps" }
-    ],
-    correctKeys: ["C", "D", "E"]
-  },
-  {
-    id: "lv3-ot1-37-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 37,
-    type: "multiple_choice",
-    text: "Which file size is the largest?",
-    options: [
-      { key: "A", text: "2 terabyte (TB)" },
-      { key: "B", text: "16 gigabyte (GB)" },
-      { key: "C", text: "1.44 megabyte (MB)" },
-      { key: "D", text: "3 petabyte (PB)" },
-      { key: "E", text: "640 kilobyte (KB)" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot1-38-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 38,
-    type: "matching",
-    text: "Match each troubleshooting action on the left to the corresponding problem on the right.",
-    pairs: [
-      { left: "Check resource usage in Task Manager", right: "The computer screen freezes while you are working on a project file" },
-      { left: "Check the network connection", right: "Web pages load slowly while you are searching for information on the Internet" },
-      { left: "Check for hard drive read/write head wear", right: "When you start the computer, you hear a rhythmic clicking sound inside the case" },
-      { left: "Check app permissions", right: "Your smartphone camera shutter makes a sound, but you are not currently taking a photo" }
-    ]
-  },
-  {
-    id: "lv3-ot1-39-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 39,
-    type: "multiple_choice",
-    text: "Images and text on your laptop screen appear distorted. You need to resolve this issue. What is the first thing you should do?",
-    options: [
-      { key: "A", text: "Download the computer's user manual" },
-      { key: "B", text: "Check display settings" },
-      { key: "C", text: "Attach an external monitor" },
-      { key: "D", text: "Call technical support" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot1-40-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT1",
-    questionNumber: 40,
-    type: "multiple_choice",
-    text: "You purchased a software program for your project. After finishing the project, a friend asks to borrow the software program, and you do not know if lending it is allowed. Where is the appropriate place to find this information?",
-    options: [
-      { key: "A", text: "Access Control List (ACL)" },
-      { key: "B", text: "Content Management System (CMS)" },
-      { key: "C", text: "Entertainment Software Rating Board (ESRB)" },
-      { key: "D", text: "End User License Agreement (EULA)" }
-    ],
-    correctKeys: ["D"]
-  },
-
+  
   // Dữ liệu câu hỏi Level 3 — LV3_OT1 (id: "lv3-ot1-01" -> "lv3-ot1-40", language: "vi", levelId: "level-3", subsetId: "OT1")
 
   {
@@ -1926,642 +658,7 @@ export const GS6_LEVEL3: IC3Question[] = [
     correctKeys: ["D"]
   },
 
-  // Dữ liệu câu hỏi Level 3 — LV3_OT2 (id: "lv3-ot2-01-en" -> "lv3-ot2-40-en", language: "en", levelId: "level-3", subsetId: "OT2")
 
-  {
-    id: "lv3-ot2-01-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 1,
-    type: "multiple_choice",
-    text: "Before resetting a Mac, the user must first sign out of all used or licensed applications on the computer. Which option can the user select to initiate this process?",
-    options: [
-      { key: "A", text: "Settings" },
-      { key: "B", text: "Finder" },
-      { key: "C", text: "System Preferences" },
-      { key: "D", text: "Disk Utility" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot2-02-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 2,
-    type: "multiple_choice",
-    text: "You customized your Google Chrome settings and are dissatisfied with some of the changes. You need to restore Google Chrome to its default state using a single command on the Settings menu as shown in the image. Which command should you select?",
-    image: "/images/lv3-ot2-2.png",
-    options: [
-      { key: "A", text: "Appearance" },
-      { key: "B", text: "You and Google" },
-      { key: "C", text: "Reset and clean up" },
-      { key: "D", text: "On startup" },
-      { key: "E", text: "Default browser" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot2-03-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 3,
-    type: "multiple_choice",
-    text: "Which common interface features can users find in Adobe software? (Choose three)",
-    options: [
-      { key: "A", text: "Option Bar" },
-      { key: "B", text: "Menu Bar" },
-      { key: "C", text: "Dialog Box" },
-      { key: "D", text: "Task Ribbon" },
-      { key: "E", text: "Toolbox" }
-    ],
-    correctKeys: ["A", "B", "E"]
-  },
-  {
-    id: "lv3-ot2-04-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 4,
-    type: "multiple_choice",
-    text: "Which type of software can be used online as well as on iOS and Android devices?",
-    options: [
-      { key: "A", text: "Microsoft 365" },
-      { key: "B", text: "Windows 11" },
-      { key: "C", text: "macOS" },
-      { key: "D", text: "Chrome OS" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot2-05-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 5,
-    type: "multiple_choice",
-    text: "Jackson works at a computer store. A customer calls to inquire about a malfunctioning laptop that is an older model, while newer, updated versions are available for purchase at the store. What is the best first step Jackson should take to understand the issue?",
-    options: [
-      { key: "A", text: "Ask the customer about any error messages" },
-      { key: "B", text: "Explain to the customer that the laptop may be too old to repair" },
-      { key: "C", text: "Suggest that the customer buy a new laptop" },
-      { key: "D", text: "Ask the customer to come to the store immediately for a refund" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot2-06-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 6,
-    type: "multiple_choice",
-    text: "What is the purpose of the Health Insurance Portability and Accountability Act (HIPAA)?",
-    options: [
-      { key: "A", text: "To legally bind healthcare professionals to a life of secrecy and skepticism" },
-      { key: "B", text: "To legally protect an individual's health information by restricting access to the individuals themselves or trusted guardians" },
-      { key: "C", text: "To help individuals better understand their health information" },
-      { key: "D", text: "To ensure health information is shared with all requesting family members" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot2-07-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 7,
-    type: "matching",
-    text: "Complete the following statements by selecting the correct option for each authentication factor category.",
-    pairs: [
-      { left: "Biometric", right: "Fingerprints and facial recognition are examples of authentication factors" },
-      { left: "Physical", right: "Smartphones and employee access badges are examples of authentication factors" },
-      { left: "Logical", right: "Passwords and personal identification numbers (PINs) are examples of authentication factors" }
-    ]
-  },
-  {
-    id: "lv3-ot2-08-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 8,
-    type: "multiple_choice",
-    text: "You are conducting online research and find a series of videos that appear to support your hypothesis. You need to determine whether the videos were edited to alter the original message. Which two audio editing methods indicate that a video was modified to change its message? (Choose two)",
-    options: [
-      { key: "A", text: "Subtitles were added to the original audio" },
-      { key: "B", text: "Words were rearranged or added" },
-      { key: "C", text: "The original audio was replaced with background music" },
-      { key: "D", text: "A voiceover crediting the videographer was added at the end of the video" }
-    ],
-    correctKeys: ["B", "C"]
-  },
-  {
-    id: "lv3-ot2-09-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 9,
-    type: "matching",
-    text: "A friend of yours is being bullied and needs to report the bullying. Match each appropriate authority or entity to the corresponding bullying incident.",
-    pairs: [
-      { left: "School department", right: "A bully writes insults from a social media post onto the other friend's physical education locker" },
-      { left: "Law enforcement", right: "A bully threatens physical harm to your friend" },
-      { left: "Social media provider", right: "A bully posts a flood of insults targeting your friend from a compromised social media account" }
-    ]
-  },
-  {
-    id: "lv3-ot2-10-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 10,
-    type: "yes_no",
-    text: "You are conducting online research during a class. For each search query, select Yes if Boolean search operators should be used to locate relevant results faster, or No if they are not needed.",
-    statements: [
-      { text: "Zoos outside of Africa", correct: "True" },
-      { text: "General information about zebras", correct: "False" },
-      { text: "A specific quote by an author", correct: "True" },
-      { text: "Elephants in the Southern Hemisphere", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot2-11-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 11,
-    type: "matching",
-    text: "Arrange the steps to configure Facebook account privacy settings using Privacy Shortcuts to review key settings and check who can see what you share.",
-    pairs: [
-      { left: "Select the Account drop-down arrow", right: "Step 1" },
-      { left: "Select Settings", right: "Step 2" },
-      { left: "Select Privacy", right: "Step 3" },
-      { left: "Select Check a few important settings", right: "Step 4" },
-      { left: "Select Who can see what you share", right: "Step 5" },
-      { left: "Select Continue", right: "Step 6" }
-    ]
-  },
-  {
-    id: "lv3-ot2-12-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 12,
-    type: "multiple_choice",
-    text: "You copy a 30-second video clip from the Internet and do not know who created it. Which scenario is an unlawful use of the video clip?",
-    options: [
-      { key: "A", text: "You use the video clip in a news report" },
-      { key: "B", text: "You use the video clip for teaching" },
-      { key: "C", text: "You create a political advertisement using the video clip" },
-      { key: "D", text: "You create a parody using the video clip" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot2-13-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 13,
-    type: "yes_no",
-    text: "For each statement below, select True (Protect) if it helps protect your intellectual property, or False (Risk) if it poses a risk to your intellectual property.",
-    statements: [
-      { text: "Registering copyrights, trademarks, and patents", correct: "True" },
-      { text: "Requiring each employee to sign a non-disclosure agreement", correct: "True" },
-      { text: "Granting unrestricted access to your products to third parties", correct: "False" },
-      { text: "Discussing your ideas with many people to gauge interest", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-ot2-14-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 14,
-    type: "yes_no",
-    text: "You are conducting online research. When should you use Boolean search operators? Match each blank (1)–(6) with the corresponding option: To _(1)_ search results using the _(2)_ method with the AND operator; To _(3)_ search results using the _(4)_ method with the OR operator; To _(5)_ search results using the _(6)_ method with the NOT operator.",
-    statements: [
-      {text: "(1)", correct: "Narrow"},
-      {text: "(2)", correct: "Combine terms"},
-      {text: "(3)", correct: "Broaden"},
-      {text: "(4)", correct: "Include search choices"},
-      {text: "(5)", correct: "Narrow"},
-      {text: "(6)", correct: "Exclude"},
-    ],
-    columnLabels: ["Narrow","Broaden","Combine terms","Include search choices","Exclude"],
-  },
-  { 
-    id: "lv3-ot2-15-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 15,
-    type: "multiple_choice",
-    text: "Which Facebook privacy option allows users to share information with all of their friends except for specific individuals?",
-    options: [
-      { key: "A", text: "Friends" },
-      { key: "B", text: "Friends except" },
-      { key: "C", text: "Specific friends" },
-      { key: "D", text: "Only me" },
-      { key: "E", text: "Public" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot2-16-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 16,
-    type: "yes_no",
-    text: "You need to properly protect your Personally Identifiable Information (PII). For each statement below, select True or False.",
-    statements: [
-      { text: "Personally Identifiable Information (PII) collected by websites can be used for identity theft", correct: "True" },
-      { text: "Using multi-factor authentication increases the risk of others accessing your PII", correct: "False" },
-      { text: "Permanently closing an online account deletes your PII from the website's hosting servers", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-ot2-17-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 17,
-    type: "multiple_choice",
-    text: "Is the following statement True or False: \"If an individual witnesses dangerous, illegal, or harmful behavior, the appropriate action is to report it to the authorities.\"",
-    options: [
-      { key: "A", text: "True" },
-      { key: "B", text: "False" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot2-18-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 18,
-    type: "multiple_choice",
-    text: "Fill in the blank to complete the statement: \"_______________ occurs when someone uses harmful words or images online to threaten, hurt, embarrass, or intentionally cause negative effects to another person.\"",
-    options: [
-      { key: "A", text: "Tweeting" },
-      { key: "B", text: "Policing" },
-      { key: "C", text: "Challenging" },
-      { key: "D", text: "Cyberbullying" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot2-19-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 19,
-    type: "yes_no",
-    text: "E-waste refers to discarded, donated, or recycled electronic devices. For each statement about e-waste, select True or False.",
-    statements: [
-      { text: "More than 60% of e-waste is recycled", correct: "False" },
-      { text: "E-waste is the slowest-growing waste stream worldwide", correct: "False" },
-      { text: "E-waste contains precious metals such as gold and silver that can be recovered and reused", correct: "True" },
-      { text: "E-waste contains toxic metals such as lead and mercury that can cause human illness if they leach into groundwater", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot2-20-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 20,
-    type: "multiple_choice",
-    text: "Select the appropriate word to complete the statement: \"Users should make every effort to keep their information and their supervisor's information confidential. ________________ should not be written down and left where others might accidentally see them.\"",
-    options: [
-      { key: "A", text: "Phone numbers" },
-      { key: "B", text: "Passwords" },
-      { key: "C", text: "Work hours" },
-      { key: "D", text: "Email addresses" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot2-21-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 21,
-    type: "multiple_choice",
-    text: "If someone chooses to share their account information with a close friend, what should that friend do with the information?",
-    options: [
-      { key: "A", text: "Impersonate the friend as a joke" },
-      { key: "B", text: "Steal and share personally identifiable information" },
-      { key: "C", text: "Keep the information secure" },
-      { key: "D", text: "Use the information to make purchases" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot2-22-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 22,
-    type: "yes_no",
-    text: "You must keep your digital citizenship knowledge up to date. For each item below, select Yes if you need to review it regularly, or No if you do not.",
-    statements: [
-      { text: "Copyright laws", correct: "True" },
-      { text: "Digital etiquette", correct: "True" },
-      { text: "Social media privacy settings", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot2-23-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 23,
-    type: "multiple_choice",
-    text: "You plan to seek a job in the information technology industry and need to stay current with the latest digital technologies. What should you do?",
-    options: [
-      { key: "A", text: "Refresh your knowledge of digital technology by taking a new course once every three years" },
-      { key: "B", text: "Write a monthly blog post about a new technology that interests you" },
-      { key: "C", text: "Volunteer to create a monthly newsletter for a local school" },
-      { key: "D", text: "Subscribe to and read updates from reputable technology websites" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot2-24-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 24,
-    type: "multiple_choice",
-    text: "What is one of the best ways to keep account credentials and passwords confidential?",
-    options: [
-      { key: "A", text: "Pay a friend to keep the information safe" },
-      { key: "B", text: "Use a screen protector" },
-      { key: "C", text: "Share the information with family and friends" },
-      { key: "D", text: "Avoid sharing the information with others" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot2-25-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 25,
-    type: "multiple_choice",
-    text: "Which environmentally sound technology practices can users adopt? (Choose three)",
-    options: [
-      { key: "A", text: "Dispose of old devices in regular trash" },
-      { key: "B", text: "Recycle old devices" },
-      { key: "C", text: "Use paperless billing and payments" },
-      { key: "D", text: "Use apps that help track fuel and water consumption" },
-      { key: "E", text: "Print all desired documents" }
-    ],
-    correctKeys: ["B", "C", "D"]
-  },
-  {
-    id: "lv3-ot2-26-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 26,
-    type: "yes_no",
-    text: "You work at an architectural design firm during the day and attend design classes at a community college in the evening. You have company-issued and school-issued email accounts, and use a personal Gmail account for personal matters. You need to send an email containing private information and do not want the company or school to know about it. For each scenario, select Yes if the company or school could access/know the email contents, or No otherwise.",
-    statements: [
-      { text: "Sending the email from a smartphone using the company-issued email account", correct: "True" },
-      { text: "Sending the email from a workplace computer using the company-issued email account", correct: "True" },
-      { text: "Sending the email from a personal computer using the school-issued email account", correct: "True" },
-      { text: "Sending the email from a school computer using your personal email account", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-ot2-27-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 27,
-    type: "multiple_choice",
-    text: "You are an assistant coach for an adult soccer league and collect registration details from each player. You decide to create a team contact list. Which player information must you NOT share without the player's consent?",
-    options: [
-      { key: "A", text: "Player name and team position" },
-      { key: "B", text: "City where the player resides" },
-      { key: "C", text: "Player allergies" },
-      { key: "D", text: "Player full name" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot2-28-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 28,
-    type: "multiple_choice",
-    text: "If an Internet challenge poses health risks and involves illegal activity, to whom should it be reported? (Choose two)",
-    options: [
-      { key: "A", text: "Grandparents" },
-      { key: "B", text: "The social media platform where the post appears" },
-      { key: "C", text: "Law enforcement / Police" },
-      { key: "D", text: "A group chat" },
-      { key: "E", text: "A friend" }
-    ],
-    correctKeys: ["B", "C"]
-  },
-  {
-    id: "lv3-ot2-29-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 29,
-    type: "multiple_choice",
-    text: "Digital users should maintain current knowledge about which topics? (Choose two)",
-    options: [
-      { key: "A", text: "Data breaches" },
-      { key: "B", text: "The Deep Web" },
-      { key: "C", text: "Early computer history" },
-      { key: "D", text: "Emerging technologies" }
-    ],
-    correctKeys: ["A", "D"]
-  },
-  {
-    id: "lv3-ot2-30-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 30,
-    type: "multiple_choice",
-    text: "Which action best demonstrates an understanding of intellectual property principles when reusing someone else's work?",
-    options: [
-      { key: "A", text: "Providing attribution after adhering to fair use guidelines" },
-      { key: "B", text: "Listing the source in a bibliography instead of using in-text citations or direct quotes" },
-      { key: "C", text: "Using a small portion of the work under the assumption that it qualifies as fair use" },
-      { key: "D", text: "Slightly modifying the original work and presenting it as your own" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot2-31-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 31,
-    type: "yes_no",
-    text: "You work for a company with strict security policies, and a coworker shares their password with you. For each statement, select True or False.",
-    statements: [
-      { text: "If you use someone else's password, your company may restrict your future access to the company network", correct: "True" },
-      { text: "Using a coworker's password to log into the company network because they are running late is a security/policy violation", correct: "True" },
-      { text: "If multiple people know a coworker's password and a security breach occurs, all of them may be held accountable", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot2-32-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 32,
-    type: "multiple_choice",
-    text: "Which qualities should users look for in their online search results? (Choose two)",
-    options: [
-      { key: "A", text: "Bias" },
-      { key: "B", text: "Currency" },
-      { key: "C", text: "Importance" },
-      { key: "D", text: "Irrelevance" },
-      { key: "E", text: "Objectivity" }
-    ],
-    correctKeys: ["B", "E"]
-  },
-  {
-    id: "lv3-ot2-33-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 33,
-    type: "multiple_choice",
-    text: "Which scenario is a permissible use of a commercial movie? (Note: You do not own rights to the movie.)",
-    options: [
-      { key: "A", text: "You include three still frames from the movie in an online review on a site that generates ad revenue for you" },
-      { key: "B", text: "You make a copy of the movie and give it to a friend who agrees to delete it after watching" },
-      { key: "C", text: "You upload the movie to your website and charge viewers per watch" },
-      { key: "D", text: "You screen the movie outdoors next to your house and invite neighbors to watch for free" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot2-34-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 34,
-    type: "multiple_choice",
-    text: "Which search operator can be used to retrieve results containing multiple keywords?",
-    options: [
-      { key: "A", text: "BUT" },
-      { key: "B", text: "EXCERT" },
-      { key: "C", text: "OR" },
-      { key: "D", text: "AND" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot2-35-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 35,
-    type: "multiple_choice",
-    text: "Which URL prefix indicates a secure connection that users can trust when transmitting credit card information?",
-    options: [
-      { key: "A", text: "https://" },
-      { key: "B", text: ".com" },
-      { key: "C", text: "www." },
-      { key: "D", text: "http://" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot2-36-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 36,
-    type: "matching",
-    text: "You need to perform several searches. Match each search type on the left to the corresponding search goal on the right.",
-    pairs: [
-      { left: "Transactional", right: "Third-party options when purchasing software" },
-      { left: "Navigational", right: "A specific website or page" },
-      { left: "Informational", right: "Population statistics" }
-    ]
-  },
-  {
-    id: "lv3-ot2-37-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 37,
-    type: "multiple_choice",
-    text: "A post about a college exam study guide appears on your social media news feed, stating that a recent study of 1,000 students showed a 25% score improvement and quoting a prominent professor saying: \"If students do not use this study guide, they may not achieve the scores needed for college admission.\" You notice the post contains two common logical fallacies and may be inaccurate or biased. Which two logical fallacies are present? (Choose two)",
-    options: [
-      { key: "A", text: "Appeal to Tradition, overlooking past problems and assuming past practices are better than present ones" },
-      { key: "B", text: "Appeal to Authority, relying on the credibility of a named or unnamed expert to support an argument" },
-      { key: "C", text: "False Dilemma, limiting available options to avoid considering alternatives and making hasty generalizations" },
-      { key: "D", text: "Ad hominem, attacking a person's character rather than addressing the issue" }
-    ],
-    correctKeys: ["B", "C"]
-  },
-  {
-    id: "lv3-ot2-38-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 38,
-    type: "multiple_choice",
-    text: "What should users look for to determine an author's credibility? (Choose three)",
-    options: [
-      { key: "A", text: "Social media comments discussing the author's data" },
-      { key: "B", text: "Other articles on the same topic" },
-      { key: "C", text: "The author's educational background" },
-      { key: "D", text: "Details about the author's family life" },
-      { key: "E", text: "The author's lived experience" }
-    ],
-    correctKeys: ["B", "C", "E"]
-  },
-  {
-    id: "lv3-ot2-39-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 39,
-    type: "multiple_choice",
-    text: "Which search filter provides users with results for items they can purchase?",
-    options: [
-      { key: "A", text: "Videos" },
-      { key: "B", text: "Maps" },
-      { key: "C", text: "Images" },
-      { key: "D", text: "Shopping" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot2-40-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT2",
-    questionNumber: 40,
-    type: "multiple_choice",
-    text: "Which factors play the strongest role in shaping a person's perspective or point of view? (Choose three)",
-    options: [
-      { key: "A", text: "Favorite sports team" },
-      { key: "B", text: "Age" },
-      { key: "C", text: "Education level" },
-      { key: "D", text: "Socioeconomic status" },
-      { key: "E", text: "Favorite food" }
-    ],
-    correctKeys: ["B", "C", "D"]
-  },
 
   // Dữ liệu câu hỏi Level 3 — LV3_OT2 (id: "lv3-ot2-01" -> "lv3-ot2-40", language: "vi", levelId: "level-3", subsetId: "OT2")
 
@@ -3198,650 +1295,7 @@ export const GS6_LEVEL3: IC3Question[] = [
     ],
     correctKeys: ["B", "C", "D"]
   },
-  // Dữ liệu câu hỏi Level 3 — LV3_OT3 (id: "lv3-ot3-01-en" -> "lv3-ot3-40-en", language: "en", levelId: "level-3", subsetId: "OT3")
-
-  {
-    id: "lv3-ot3-01-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 1,
-    type: "multiple_choice",
-    text: "Which icon do some web browsers display to the left of the web address field to indicate that a website is secure?",
-    options: [
-      { key: "A", text: "Key" },
-      { key: "B", text: "Lock" },
-      { key: "C", text: "Lightbulb" },
-      { key: "D", text: "Bell" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-02-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 2,
-    type: "multiple_choice",
-    text: "When creating a business promotional flyer, Natasha found this image on creativecommons.org. Why is she not permitted to use the image for her project?",
-    image: "/images/lv3-ot3-2.png",
-    options: [
-      { key: "A", text: "The image lists the ShareAlike condition" },
-      { key: "B", text: "The image lists the NonCommercial condition" },
-      { key: "C", text: "The image lists no Creative Commons conditions" },
-      { key: "D", text: "The image requires Attribution" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-03-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 3,
-    type: "multiple_choice",
-    text: "Which of the following are reasons why an author might publish biased information? (Choose two)",
-    options: [
-      { key: "A", text: "They enjoy distorting the truth" },
-      { key: "B", text: "They are liars" },
-      { key: "C", text: "They may gain financial or status benefits" },
-      { key: "D", text: "The information best aligns with their beliefs" }
-    ],
-    correctKeys: ["C", "D"]
-  },
-  {
-    id: "lv3-ot3-04-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 4,
-    type: "multiple_choice",
-    text: "When searching for reliable and accurate information online, users should be cautious about which of the following? (Choose two)",
-    options: [
-      { key: "A", text: "Social media posts that do not cite their sources" },
-      { key: "B", text: "Websites that cite the sources of their information" },
-      { key: "C", text: "Scientific articles with clear information about the authors and their credentials" },
-      { key: "D", text: "Web articles that have been reviewed by credible scholars" },
-      { key: "E", text: "Opinions of friends and family members presented as the basis of an argument" }
-    ],
-    correctKeys: ["A", "E"]
-  },
-  {
-    id: "lv3-ot3-05-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 5,
-    type: "multiple_choice",
-    text: "Which reason is most likely to cause some .edu top-level domains to display inaccurate or misleading information?",
-    options: [
-      { key: "A", text: "Their educators are unreliable" },
-      { key: "B", text: "They intend to misinform the public" },
-      { key: "C", text: "The institution prioritizes maximizing profit for shareholders" },
-      { key: "D", text: "They prefer misrepresenting their students" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot3-06-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 6,
-    type: "multiple_choice",
-    text: "Which option is used to protect an invention from being copied?",
-    options: [
-      { key: "A", text: "Cloud Storage" },
-      { key: "B", text: "Patent" },
-      { key: "C", text: "Copyright" },
-      { key: "D", text: "Trademark" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-07-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 7,
-    type: "multiple_choice",
-    text: "Which option is an example of personal property?",
-    options: [
-      { key: "A", text: "A blog written for a business" },
-      { key: "B", text: "A technical document written on company equipment" },
-      { key: "C", text: "Photos from a road trip" },
-      { key: "D", text: "A video recorded using a company camera" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot3-08-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 8,
-    type: "multiple_choice",
-    text: "Which resource is best for a person to use when writing a report about the planets?",
-    options: [
-      { key: "A", text: "A social media post" },
-      { key: "B", text: "A scientific journal" },
-      { key: "C", text: "A blog page" },
-      { key: "D", text: "A fictional novel" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-09-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 9,
-    type: "multiple_choice",
-    text: "What elements does a website citation typically include? (Choose three)",
-    options: [
-      { key: "A", text: "Publisher" },
-      { key: "B", text: "Publication Date" },
-      { key: "C", text: "Website Name" },
-      { key: "D", text: "Book Title" },
-      { key: "E", text: "URL" }
-    ],
-    correctKeys: ["B", "C", "E"]
-  },
-  {
-    id: "lv3-ot3-10-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 10,
-    type: "multiple_choice",
-    text: "Which type of release allows a user to use an individual's likeness or image?",
-    options: [
-      { key: "A", text: "Location Release" },
-      { key: "B", text: "Model Release" },
-      { key: "C", text: "Marketing Release" },
-      { key: "D", text: "Media Release" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-11-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 11,
-    type: "multiple_choice",
-    text: "What should business owners consider doing to best protect their company's assets? (Choose two)",
-    options: [
-      { key: "A", text: "Business degree" },
-      { key: "B", text: "Registering their business name, domain name, and products" },
-      { key: "C", text: "A non-disclosure agreement for employees and partners to sign" },
-      { key: "D", text: "A unscrupulous lawyer" },
-      { key: "E", text: "CPA knowledge" }
-    ],
-    correctKeys: ["B", "C"]
-  },
-  {
-    id: "lv3-ot3-12-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 12,
-    type: "multiple_choice",
-    text: "Which Creative Commons condition allows copying, distributing, displaying, or performing the original work, but does not allow modifications without the owner's permission?",
-    options: [
-      { key: "A", text: "NoDerivatives" },
-      { key: "B", text: "Attribution" },
-      { key: "C", text: "NonCommercial" },
-      { key: "D", text: "ShareAlike" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot3-13-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 13,
-    type: "multiple_choice",
-    text: "To avoid co-ownership of intellectual property, what should a user do?",
-    options: [
-      { key: "A", text: "Designate only one person as the owner and draw up formal legal agreements with a lawyer" },
-      { key: "B", text: "Hire an IT professional to protect asset information" },
-      { key: "C", text: "Encrypt the data so a co-owner loses access" },
-      { key: "D", text: "Set strong passwords on all computers storing the content" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot3-14-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 14,
-    type: "multiple_choice",
-    text: "You are searching the Internet for facts and information for a research project, but the results are not giving you the answers you expected. Which action should you take?",
-    options: [
-      { key: "A", text: "Rephrase your search terms to be more specific" },
-      { key: "B", text: "Clear the browser cache and search again" },
-      { key: "C", text: "Reload the page and search again" },
-      { key: "D", text: "Use fewer words in your search query" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot3-15-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 15,
-    type: "yes_no",
-    text: "You are searching the Internet for information about apples. For each research topic, select Yes if a Boolean search helps locate relevant results faster, or No if it does not.",
-    statements: [
-      { text: "Types of apples", correct: "False" },
-      { text: "History of the apple farming industry", correct: "False" },
-      { text: "Apple pie or pastry recipes", correct: "True" },
-      { text: "Macintosh apples, but not Macintosh computers", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot3-16-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 16,
-    type: "yes_no",
-    text: "For each statement, select True or False.",
-    statements: [
-      { text: "Websites are more reliable if they provide source citations for their content", correct: "True" },
-      { text: "You know a source is reliable simply because the website address ends with a trusted domain", correct: "False" },
-      { text: "Cross-referencing multiple sources is a good way to verify a website's accuracy", correct: "True" },
-      { text: "Search engines distinguish between good and bad websites; the first result is usually the most reliable", correct: "False" }
-    ]
-  },
-  {
-    id: "lv3-ot3-17-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 17,
-    type: "matching",
-    text: "You are composing a diagram to accompany a set of instructions. Refer to the image below and match each flowchart shape on the left to its function on the right.",
-    pairs: [
-      { left: "Parallelogram", right: "Used to represent Input or Output", leftImage: "/images/lv3-ot3-data.png" },
-      { left: "Rounded Rectangle (Terminator)", right: "Marks the beginning and end of a diagram",leftImage: "/images/lv3-ot3-end.png" },
-      { left: "Rectangle (Process)", right: "Processes in a diagram",leftImage: "/images/lv3-ot3-process.png" },
-      { left: "Diamond (Decision)", right: "A decision such as \"Yes\" vs. \"No\" or \"True\" vs. \"False\"",leftImage: "/images/lv3-ot3-decision.png" }
-    ]
-  },
-  {
-    id: "lv3-ot3-18-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 18,
-    type: "multiple_choice",
-    text: "On which page of the Word Options dialog box can users find formatting and printing options?",
-    options: [
-      { key: "A", text: "Display" },
-      { key: "B", text: "Language" },
-      { key: "C", text: "General" },
-      { key: "D", text: "Proofing" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot3-19-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 19,
-    type: "multiple_choice",
-    text: "On the Home tab in Word, which group allows users to set default line spacing?",
-    options: [
-      { key: "A", text: "Styles" },
-      { key: "B", text: "Font" },
-      { key: "C", text: "Paragraph" },
-      { key: "D", text: "Layout" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot3-20-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 20,
-    type: "multiple_choice",
-    text: "Which software application allows users to perform advanced edits and modifications on images?",
-    options: [
-      { key: "A", text: "Photoshop" },
-      { key: "B", text: "Text-to-speech" },
-      { key: "C", text: "Grammarly" },
-      { key: "D", text: "Screencast" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot3-21-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 21,
-    type: "multiple_choice",
-    text: "Which assistive software feature benefits users who have reading difficulties or visual impairments?",
-    options: [
-      { key: "A", text: "PowerPoint" },
-      { key: "B", text: "Text-to-speech" },
-      { key: "C", text: "Photoshop" },
-      { key: "D", text: "Audacity" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-22-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 22,
-    type: "multiple_choice",
-    text: "You are the digital design team lead creating a poster for a local fundraising event. After sending a draft to the client, the client requests changes that you and your team believe will make the poster less appealing and less effective. You need to communicate effectively with the client regarding the design changes. Which three actions should you take? (Choose three)",
-    options: [
-      { key: "A", text: "Ask the client to explain the reason for the changes and their impact on the poster" },
-      { key: "B", text: "Keep the discussion focused on design choices rather than reacting emotionally to the client's changes" },
-      { key: "C", text: "Tell the client that their ideas are unwelcome" },
-      { key: "D", text: "Remind the client of your team's knowledge and experience in designing an effective final poster" },
-      { key: "E", text: "Create a poster mockup incorporating the client's changes and send it to them" },
-      { key: "F", text: "Tell the client that you do not want to make the changes" }
-    ],
-    correctKeys: ["A", "B", "D"]
-  },
-  {
-    id: "lv3-ot3-23-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 23,
-    type: "multiple_choice",
-    text: "You are preparing a presentation about population growth in your city over several years and need to show how the population increases over time effectively. Which visual formats are most effective? (Choose two)",
-    options: [
-      { key: "A", text: "Line chart" },
-      { key: "B", text: "Diagram" },
-      { key: "C", text: "Pie chart" },
-      { key: "D", text: "Bar chart" }
-    ],
-    correctKeys: ["A", "D"]
-  },
-  {
-    id: "lv3-ot3-24-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 24,
-    type: "multiple_choice",
-    text: "You are using a new program for the first time and need to save your work. Based on standard software conventions, on which menu should you find the Save feature?",
-    options: [
-      { key: "A", text: "Help File" },
-      { key: "B", text: "Share" },
-      { key: "C", text: "View" },
-      { key: "D", text: "Edit" },
-      { key: "E", text: "File" }
-    ],
-    correctKeys: ["E"]
-  },
-  {
-    id: "lv3-ot3-25-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 25,
-    type: "multiple_choice",
-    text: "When considering accessibility for users with visual impairments, which options should be taken into account? (Choose three)",
-    options: [
-      { key: "A", text: "Using textured fonts or charts is very difficult to read" },
-      { key: "B", text: "Traditional white backgrounds with black text or black backgrounds with white text are typically easiest to read" },
-      { key: "C", text: "Both very high and very low contrast colors can be difficult to read" },
-      { key: "D", text: "Large text is easiest to read" },
-      { key: "E", text: "Bright neon colors are easier to read" }
-    ],
-    correctKeys: ["B", "C", "D"]
-  },
-  {
-    id: "lv3-ot3-26-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 26,
-    type: "multiple_choice",
-    text: "You need to present a series of images and handwritten notes for a history class. Which application should you use?",
-    options: [
-      { key: "A", text: "Quicken" },
-      { key: "B", text: "Microsoft Excel" },
-      { key: "C", text: "Audacity" },
-      { key: "D", text: "Google Slides" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot3-27-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 27,
-    type: "multiple_choice",
-    text: "What is the name of the computer process that converts images or footage into their final output form?",
-    options: [
-      { key: "A", text: "Initializing" },
-      { key: "B", text: "Rendering" },
-      { key: "C", text: "Rasterizing" },
-      { key: "D", text: "Computing" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-28-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 28,
-    type: "multiple_choice",
-    text: "You are using Microsoft Word on a Windows 10 computer to write about your company. The company name, ABusiness, starts with two capital letters, and each time you type it, the software corrects the capitalization. Where can you change this autocorrect option?",
-    options: [
-      { key: "A", text: "In the computer's operating system options" },
-      { key: "B", text: "In Grammar & Refinements settings" },
-      { key: "C", text: "In AutoCorrect Options" },
-      { key: "D", text: "In Office Language Preferences" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot3-29-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 29,
-    type: "multiple_choice",
-    text: "Which type of chart or graph is used to observe correlation and distribution in data?",
-    options: [
-      { key: "A", text: "Table Chart" },
-      { key: "B", text: "Line Graph" },
-      { key: "C", text: "Scatter Plot Graph" },
-      { key: "D", text: "Pie Chart" }
-    ],
-    correctKeys: ["C"]
-  },
-  {
-    id: "lv3-ot3-30-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 30,
-    type: "matching",
-    text: "You need to choose a project demonstrating your understanding of a novel read for English class. Match each application on the left to its appropriate task on the right.",
-    pairs: [
-      { left: "Adobe Photoshop", right: "Design a poster for the novel" },
-      { left: "Grammarly", right: "Find and fix errors in an essay about the novel" },
-      { left: "Audacity", right: "Record a podcast reviewing the novel" },
-      { left: "Microsoft Teams", right: "Meet classmates online to discuss the novel" }
-    ]
-  },
-  {
-    id: "lv3-ot3-31-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 31,
-    type: "multiple_choice",
-    text: "Which font size range is most commonly used for headings?",
-    options: [
-      { key: "A", text: "18-28 pts" },
-      { key: "B", text: "8-12 pts" },
-      { key: "C", text: "30-50 pts" },
-      { key: "D", text: "10-14 pts" }
-    ],
-    correctKeys: ["A"]
-  },
-  {
-    id: "lv3-ot3-32-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 32,
-    type: "matching",
-    text: "You are creating a flowchart. Match each flowchart symbol on the left to its description on the right.",
-    pairs: [
-      { left: "Parallelogram", right: "Data: Can represent any type of data in a flowchart",leftImage: "/images/lv3-ot3-data.png" },
-      { left: "Rounded Rectangle (Terminator)", right: "Terminator: Indicates the start or end point of a process",leftImage: "/images/lv3-ot3-end.png" },
-      { left: "D-Shape (Delay)", right: "Delay: Indicates a delay in the process",leftImage: "/images/lv3-ot3-delay.png" },
-      { left: "Diamond", right: "Decision: Indicates a decision point between two or more branches",leftImage: "/images/lv3-ot3-decision.png" }
-    ]
-  },
-  {
-    id: "lv3-ot3-33-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 33,
-    type: "multiple_choice",
-    text: "Which software delivery mode allows users to access an application over the Internet?",
-    options: [
-      { key: "A", text: "Diagnostic" },
-      { key: "B", text: "Online" },
-      { key: "C", text: "Local" },
-      { key: "D", text: "Wi-Fi" }
-    ],
-    correctKeys: ["B"]
-  },
-  {
-    id: "lv3-ot3-34-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 34,
-    type: "multiple_choice",
-    text: "You are tasked with designing a website to: (1) make it easy for students to submit absence requests, (2) allow students to state the reason for their absence, (3) support access for students with slow Internet connections, and (4) be completed within two weeks. Which two criteria are design constraints? (Choose two)",
-    options: [
-      { key: "A", text: "The website must perform well over slow Internet connections" },
-      { key: "B", text: "The website must provide a way for students to state their reason for absence" },
-      { key: "C", text: "You must complete the website within two weeks" },
-      { key: "D", text: "The website must be easy to use" }
-    ],
-    correctKeys: ["A", "C"]
-  },
-  {
-    id: "lv3-ot3-35-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 35,
-    type: "yes_no",
-    text: "You are adding Alt Text to images on your website. For each type of information below, select Yes if it should be included in the Alt Text, or No if it should not.",
-    statements: [
-      { text: "Image copyright information", correct: "False" },
-      { text: "Brief description of the image", correct: "True" },
-      { text: "Context and details relevant to the image's purpose", correct: "True" }
-    ]
-  },
-  {
-    id: "lv3-ot3-36-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 36,
-    type: "multiple_choice",
-    text: "If a user has large amounts of structured data to organize or display, which applications are most appropriate to use? (Choose two)",
-    options: [
-      { key: "A", text: "Excel" },
-      { key: "B", text: "Teams" },
-      { key: "C", text: "Access" },
-      { key: "D", text: "Google Docs" },
-      { key: "E", text: "PowerPoint" }
-    ],
-    correctKeys: ["A", "C"]
-  },
-  {
-    id: "lv3-ot3-37-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 37,
-    type: "multiple_choice",
-    text: "Which of the following are known for using serif fonts? (Choose two)",
-    options: [
-      { key: "A", text: "Social Media" },
-      { key: "B", text: "Newspaper" },
-      { key: "C", text: "Heading and Title" },
-      { key: "D", text: "Book" }
-    ],
-    correctKeys: ["B", "D"]
-  },
-  {
-    id: "lv3-ot3-38-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 38,
-    type: "multiple_choice",
-    text: "You designed a website for your school to track student club participation and conduct a usability test to see how easily students use it. Which two actions should you take to ensure quality test data? (Choose two)",
-    options: [
-      { key: "A", text: "Instruct students on how to use the website" },
-      { key: "B", text: "Tell students why the school asked you to build the website" },
-      { key: "C", text: "Listen to students and record any questions they have about using the website" },
-      { key: "D", text: "Observe students using the website and note any issues they encounter" }
-    ],
-    correctKeys: ["C", "D"]
-  },
-  {
-    id: "lv3-ot3-39-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 39,
-    type: "multiple_choice",
-    text: "Which group of users primarily relies on Alternative Text (Alt Text)?",
-    options: [
-      { key: "A", text: "Users who are deaf or hard of hearing" },
-      { key: "B", text: "Users with speech impairments" },
-      { key: "C", text: "Users who cannot read" },
-      { key: "D", text: "Users with visual impairments" }
-    ],
-    correctKeys: ["D"]
-  },
-  {
-    id: "lv3-ot3-40-en",
-    language: "en",
-    levelId: "level-3",
-    subsetId: "OT3",
-    questionNumber: 40,
-    type: "multiple_choice",
-    text: "Using _____________ can help users with color blindness distinguish between different chart elements.",
-    options: [
-      { key: "A", text: "Bright Colors" },
-      { key: "B", text: "Textures" },
-      { key: "C", text: "Small Text" },
-      { key: "D", text: "Numbers" }
-    ],
-    correctKeys: ["B"]
-  },
+  
   // Dữ liệu câu hỏi Level 3 — LV3_OT3 (id: "lv3-ot3-01" -> "lv3-ot3-40", language: "vi", levelId: "level-3", subsetId: "OT3")
 
   {
@@ -4485,7 +1939,1135 @@ export const GS6_LEVEL3: IC3Question[] = [
       { key: "D", text: "Numbers" }
     ],
     correctKeys: ["B"]
-  }
+  },
 
+  // Dữ liệu câu hỏi Level 3 — LV3_OT4 (id: "lv3-ot4-01" -> "lv3-ot4-40", language: "vi", levelId: "level-3", subsetId: "OT3")
+
+  {
+    id: "lv3-ot4-01",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 1,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây giúp chỉnh sửa video trên iPhone? (Chọn 3)",
+    options: [
+      { key: "A", text: "Thêm bộ lọc (Adding Filters)" },
+      { key: "B", text: "Viền (Edging)" },
+      { key: "C", text: "Điều chỉnh độ sáng (Adjusting Brightness)" },
+      { key: "D", text: "Cắt (Trimming)" },
+      { key: "E", text: "Điêu khắc (Sculpting)" }
+    ],
+    correctKeys: ["A", "C", "D"]
+  },
+  {
+    id: "lv3-ot4-02",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 2,
+    type: "multiple_choice",
+    text: "Câu hỏi nào tốt nhất để một người đặt ra khi xác định mục đích của dự án của họ?",
+    options: [
+      { key: "A", text: "Bạn muốn người khác biết hoặc đạt được điều gì từ thông tin bạn chia sẻ?" },
+      { key: "B", text: "Các số liệu và thông tin nhân khẩu học (Demographics) của khán giả như thế nào?" },
+      { key: "C", text: "Bạn nên sử dụng cài đặt trước nào?" },
+      { key: "D", text: "Khách hàng phải trả bao nhiêu cho dự án?" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot4-03",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 3,
+    type: "matching",
+    text: "Bạn cần tạo nội dung cho một trang web. Bạn cần tuân thủ các tiêu chuẩn về khả năng tiếp cận. Hoàn thành các câu dưới đây bằng cách lựa chọn tùy chọn đúng từ mỗi danh sách thả xuống.",
+    pairs: [
+      { left: "Kiểu phông chữ ưa chuộng là ________", right: "Sans-serif" },
+      { left: "Bạn cần duy trì ____________ giữa màu chữ và màu nền", right: "độ tương phản cao" },
+      { left: "Kích thước phông chữ được khuyến nghị tối thiểu cho văn bản nội dung của trang web là __________________", right: "12 point/16 pixel" }
+    ]
+  },
+  {
+    id: "lv3-ot4-04",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 4,
+    type: "multiple_choice",
+    text: "Trong tiết khoa học, bạn cần phân tích các bảng số liệu. Bạn nên sử dụng ứng dụng phần mềm nào sau đây?",
+    options: [
+      { key: "A", text: "Adobe InDesign" },
+      { key: "B", text: "Intuit QuickBooks" },
+      { key: "C", text: "Microsoft PowerPoint" },
+      { key: "D", text: "Google Sheets" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot4-05",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 5,
+    type: "matching",
+    text: "Bạn hãy nối mỗi ứng dụng được liệt kê trong danh sách ở cột bên phải với loại nội dung tương ứng của nó ở cột bên trái.",
+    pairs: [
+      { left: "Microsoft PowerPoint", right: "Bản trình chiếu trực quan, sinh động tự động chuyển tiếp từ chủ đề này sang chủ đề khác trên máy tính mà không cần bất cứ người nào điều khiển" },
+      { left: "Microsoft Word", right: "Bản đề xuất dự án bao gồm nhiều trang với mục lục và các chỉ mục được tạo tự động" },
+      { left: "Microsoft Excel", right: "Bạn thực hiện các thao tác trên một tập hợp dữ liệu lớn bằng cách sử dụng các công thức" }
+    ]
+  },
+  {
+    id: "lv3-ot4-06",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 6,
+    type: "multiple_choice",
+    text: "Bạn đã chụp bức ảnh sân trước của mình và có một con sóc cáu kỉnh đang ngồi trên bãi cỏ mà bạn muốn loại bỏ. Công cụ nào sau đây có thể giúp tự động loại bỏ con sóc và thay thế nhiều cỏ hơn trong bức ảnh?",
+    options: [
+      { key: "A", text: "Layer > New Fill Layer" },
+      { key: "B", text: "Sử dụng Spot Healing Brush" },
+      { key: "C", text: "Sử dụng Magic Wand" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot4-07",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 7,
+    type: "multiple_choice",
+    text: "Bạn đang chuẩn bị một bài thuyết trình về quá trình tăng dân số ở thành phố của bạn qua nhiều năm. Bạn cần trình bày hiệu quả sự gia tăng dân số theo thời gian. Hình thức hiển thị trực quan nào sau đây là hiệu quả nhất? (Chọn 2)",
+    options: [
+      { key: "A", text: "Biểu đồ dạng bản đồ (Map)" },
+      { key: "B", text: "Biểu đồ thanh (Bar Chart)" },
+      { key: "C", text: "Biểu đồ tròn (Pie Chart)" },
+      { key: "D", text: "Biểu đồ đường (Line Chart)" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-ot4-08",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 8,
+    type: "matching",
+    text: "Nối từng loại phương tiện kỹ thuật số trong danh sách ở cột bên phải tương ứng với mục tiêu giao tiếp kỹ thuật số trong danh sách ở cột bên trái.",
+    pairs: [
+      { left: "Video", right: "Trình diễn vũ đạo mới cho đội múa của trường" },
+      { left: "Mạng xã hội", right: "Công khai xác nhận chất lượng sản phẩm yêu thích của bạn" },
+      { left: "Âm thanh", right: "Tạo một khóa học để mọi người có thể nghe trong lúc họ di chuyển" }
+    ]
+  },
+  {
+    id: "lv3-ot4-09",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 9,
+    type: "yes_no",
+    text: "Bạn đang tạo một trang Web dễ dàng tiếp cận. Bạn cần xác định các tiêu chuẩn thực tiễn tốt nhất giúp người khiếm thị có thể truy cập trang web. Với mỗi hành động thiết kế sau đây, hãy chọn Có nếu đó là một tiêu chuẩn thực tiễn tốt nhất. Ngược lại, hãy chọn Không.",
+    statements: [
+      { text: "Sử dụng màu sắc tương phản", correct: "True" },
+      { text: "Sử dụng họa tiết (Texture) để thể hiện độ tương phản", correct: "True" },
+      { text: "Sử dụng màu sắc để truyền tải thông tin", correct: "False" },
+      { text: "Sử dụng bảng màu đơn sắc", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot4-10",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 10,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây là cách chỉnh sửa video được sử dụng để biến đổi video với mục đích thay đổi ý nghĩa gốc của nội dung? (Chọn 2)",
+    options: [
+      { key: "A", text: "Ghi công cho những người xuất hiện trong video và người quay phim trong phần cuối của video" },
+      { key: "B", text: "Chỉnh sửa bằng cách ghép nhiều phần nhỏ của các video khác nhau lại với nhau" },
+      { key: "C", text: "Ở cuối video, hiển thị các siêu liên kết đến các nguồn đáng tin cậy để ủng hộ, tăng thêm độ tin cậy cho thông điệp của video" },
+      { key: "D", text: "Hiển thị một đoạn clip tóm tắt của một đoạn video dài hơn" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-ot4-11",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 11,
+    type: "matching",
+    text: "Nối từng loại biểu đồ trong danh sách ở cột bên phải với mục tiêu hiển thị trực quan tương ứng của nó ở cột bên trái.",
+    pairs: [
+      { left: "Biểu đồ đường (Line Graph)", right: "Hiển thị cách một hoặc nhiều chuỗi dữ liệu (Data series) thay đổi theo thời gian" },
+      { left: "Biểu đồ tròn (Pie Chart)", right: "Minh họa các mối quan hệ từng phần (Part to whole relation) đơn giản trong một tập dữ liệu nhỏ" },
+      { left: "Biểu đồ phân tán (Scatter Plot Chart)", right: "Cho thấy mối tương quan và sự phân bổ của một lượng lớn dữ liệu" }
+    ]
+  },
+  {
+    id: "lv3-ot4-12",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 12,
+    type: "matching",
+    text: "Bạn muốn tạo một ứng dụng trò chơi trên điện thoại di động. Thứ tự các bước để tạo một ứng dụng trò chơi là gì? Đặt các hành động theo đúng thứ tự.",
+    pairs: [
+      { left: "Biến ý tưởng trò chơi của bạn thành một câu chuyện bằng cách trả lời các câu hỏi về nhân vật của bạn", right: "Bước 1" },
+      { left: "Lên kế hoạch để trò chơi trở nên hấp dẫn", right: "Bước 2" },
+      { left: "Thiết kế tác phẩm nghệ thuật tuyệt đẹp", right: "Bước 3" },
+      { left: "Tích hợp chiến lược kiếm tiền", right: "Bước 4" },
+      { left: "Chọn nền tảng ngôn ngữ lập trình để viết mã", right: "Bước 5" },
+      { left: "Chọn lập trình viên phù hợp", right: "Bước 6" }
+    ]
+  },
+  {
+    id: "lv3-ot4-13",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 13,
+    type: "multiple_choice",
+    text: "(*) Bạn đang bắt đầu mở một cửa hàng bánh tại nhà. Bạn lên kế hoạch tạo một trang Web để khách hàng có thể đặt các đơn hàng giao tận nơi và các đơn hàng đến cửa hàng để lấy. Lý do nào sau đây mà bạn nên tạo một bản mẫu (Prototype) cho biểu mẫu đặt hàng của mình? (Chọn 2)",
+    options: [
+      { key: "A", text: "Để kiểm nghiệm xem giải pháp đó có hiệu quả hay không" },
+      { key: "B", text: "Để quảng cáo về cửa hàng của mình" },
+      { key: "C", text: "Để tìm ra những sai sót trong thiết kế của bạn" },
+      { key: "D", text: "Để cho phép khách hàng đặt hàng trước khi bắt đầu ra mắt trang Web" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot4-14",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 14,
+    type: "multiple_choice",
+    text: "Các cá nhân nên làm gì để tạo ra một cộng đồng học tập và hiểu biết an toàn?",
+    options: [
+      { key: "A", text: "Gửi những thông điệp gây tổn thương cho những người không đồng ý về một chủ đề" },
+      { key: "B", text: "Lắng nghe ý kiến của người khác" },
+      { key: "C", text: "Chỉ giao tiếp với những người cùng chí hướng" },
+      { key: "D", text: "Bỏ qua các ý kiến khác nhau" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot4-15",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 15,
+    type: "multiple_choice",
+    text: "Những cách nào sau đây để một công ty có thể chuyển tiếp thông tin kỹ thuật số đến khách hàng của họ? (Chọn 3)",
+    options: [
+      { key: "A", text: "Phone Calls" },
+      { key: "B", text: "Instant Messaging" },
+      { key: "C", text: "Video Conferencing" },
+      { key: "D", text: "Emails" },
+      { key: "E", text: "Mails" }
+    ],
+    correctKeys: ["B", "C", "D"]
+  },
+  {
+    id: "lv3-ot4-16",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 16,
+    type: "multiple_choice",
+    text: "Điều nào nên tránh trong giao tiếp chuyên nghiệp? (Chọn 3)",
+    options: [
+      { key: "A", text: "Sử dụng phần mềm chuyển lời nói thành văn bản" },
+      { key: "B", text: "Các từ viết tắt" },
+      { key: "C", text: "Đúng chính tả" },
+      { key: "D", text: "Đúng ngữ pháp" },
+      { key: "E", text: "Biểu tượng cảm xúc" }
+    ],
+    correctKeys: ["B", "E"]
+  },
+  {
+    id: "lv3-ot4-17",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 17,
+    type: "multiple_choice",
+    text: "Bạn là thành viên của một nhóm sinh viên đang tạo một trang web cho một tổ chức tình nguyện địa phương. Sau cuộc gặp lần gần đây nhất của bạn với khách hàng, khách hàng đã nói với giáo viên của bạn rằng nhóm của bạn cần cải thiện kỹ năng giao tiếp. Tùy chọn nào sau đây là hành động mà bạn có thể thực hiện để cải thiện kỹ năng giao tiếp của mình? (Chọn 2)",
+    options: [
+      { key: "A", text: "Khi khách hàng đặt câu hỏi, hãy tóm tắt lại câu hỏi trước khi bạn trả lời" },
+      { key: "B", text: "Khi nói chuyện với khách hàng, hãy nói với giọng điệu tích cực, tôn trọng" },
+      { key: "C", text: "Để một thành viên khác trong nhóm tiếp quản việc giao tiếp trong cuộc họp tiếp theo" },
+      { key: "D", text: "Nhắn tin cho khách hàng để xin lỗi vì kỹ năng giao tiếp kém" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-ot4-18",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 18,
+    type: "multiple_choice",
+    text: "Một Resort trong rừng đã được đặt hết phòng cho kì nghỉ mùa thu, nhưng một tuần trước một vụ cháy rừng đã xảy ra trong khu vực, làm hư hại và đóng cửa con đường dẫn đến Resort. Cách nào sau đây là tốt nhất để Resort chuyển tin tức về thiệt hại do hỏa hoạn cho khách hàng?",
+    options: [
+      { key: "A", text: "Gửi một Email chi tiết" },
+      { key: "B", text: "Tổ chức hội nghị truyền hình" },
+      { key: "C", text: "Gửi một lá thư" },
+      { key: "D", text: "Gửi tin nhắn văn bản ngắn gọn" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot4-19",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 19,
+    type: "multiple_choice",
+    text: "Em hãy cho biết, tùy chọn nào sau đây là ví dụ về phần mềm năng suất? (Chọn 2)",
+    options: [
+      { key: "A", text: "Microsoft Office" },
+      { key: "B", text: "Google Workspace" },
+      { key: "C", text: "Apple Store" },
+      { key: "D", text: "Google Play" },
+      { key: "E", text: "iHome" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-ot4-20",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Người dùng nên tự hỏi điều gì về tin nhắn của họ trước khi nó được gửi đi?",
+    options: [
+      { key: "A", text: "Người nhận có thể hiểu sai thông điệp không?" },
+      { key: "B", text: "Tin nhắn có hài hước không?" },
+      { key: "C", text: "Người nhận sẽ nhận thấy những từ sai chính tả?" },
+      { key: "D", text: "Có bao nhiêu biểu tượng cảm xúc trong tin nhắn?" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot4-21",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 21,
+    type: "yes_no",
+    text: "Bạn được yêu cầu xử lý những đánh giá không hài lòng và tức giận từ khách hàng trực tuyến. Bạn cần xác định cách tùy chỉnh tin nhắn để gửi đến những khách hàng này. Với mỗi tuỳ chỉnh sau đây, hãy chọn Đúng nếu bạn nên thực hiện tuỳ chỉnh này, ngược lại hãy chọn Sai.",
+    statements: [
+      { text: "Đưa ra giải pháp cho các vấn đề mà khách hàng nêu lên", correct: "True" },
+      { text: "Chỉ xin lỗi nếu khách hàng khiếu nại đúng", correct: "False" },
+      { text: "Nói với những khách hàng không hài lòng rằng nhiều khách hàng khác đã đánh giá tích cực về công ty của bạn", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot4-22",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 22,
+    type: "multiple_choice",
+    text: "Gần đây, lớp của bạn đã hoàn thành các dự án nhóm. Bạn đang chuẩn bị một bài thuyết trình về dự án của nhóm mình. Nhóm của bạn sẽ trình bày trực tiếp bài thuyết trình và sẽ được phát trực tiếp cho những người xem trực tuyến. Bạn cần đảm bảo rằng khán giả trực tuyến có thể xem và nghe được bài thuyết trình của bạn. Tùy chọn nào sau đây là hành động làm tăng mức độ tương tác của khán giả trong buổi thuyết trình? (Chọn 2)",
+    options: [
+      { key: "A", text: "Đọc to, rõ ràng nội dung của từng trang chiếu trong bài thuyết trình" },
+      { key: "B", text: "Nói với giọng đều đều nhẹ nhàng" },
+      { key: "C", text: "Để các thành viên trong nhóm lần lượt trình bày thông tin" },
+      { key: "D", text: "Khuyến khích tham gia bằng các cuộc thăm dò ý kiến hoặc các câu hỏi yêu cầu những người tham gia cần sử dụng tính năng giơ tay ảo" }
+    ],
+    correctKeys: ["C", "D"]
+  },
+  {
+    id: "lv3-ot4-23",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Trường học của bạn chuẩn bị tổ chức một hội chợ khoa học ảo. Bạn là đại sứ sinh viên hỗ trợ điều phối hội chợ khoa học này. Bạn muốn đảm bảo rằng những người học tiếng Anh tham dự hội chợ khoa học cảm thấy được chào đón và sẽ được thông báo đầy đủ về chương trình khoa học của trường. Tùy chọn nào sau đây là hành động mà bạn có thể thực hiện để đảm bảo những người tham dự hội chợ khoa học ảo sẽ cảm thấy được chào đón và được thông báo đầy đủ thông tin? (Chọn 2)",
+    options: [
+      { key: "A", text: "Ngoài việc sử dụng ngôn ngữ, bạn nên sử dụng cử chỉ và thành phần đồ họa trực quan để trình bày các dự án hội chợ khoa học, giúp những người xem hiểu thông điệp mà không phụ thuộc vào ngôn ngữ" },
+      { key: "B", text: "Trước tiên, trình bày các dự án hội chợ khoa học bằng tiếng Anh, sau đó trình bày dưới dạng văn bản sử dụng ngôn ngữ được sử dụng nhiều nhất" },
+      { key: "C", text: "Sử dụng phần mềm để tạo và hiển thị phụ đề mở bằng ngôn ngữ của khán giả" },
+      { key: "D", text: "Yêu cầu các thành viên trong gia đình phiên dịch tại nhà trong khi các dự án được trình bày" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot4-24",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Khi trình bày trong môi trường ảo với khán giả, người dùng nên làm gì?",
+    options: [
+      { key: "A", text: "Sử dụng GIF, biểu tượng cảm xúc và từ viết tắt trong bản trình chiếu" },
+      { key: "B", text: "Khuyến khích tương tác từ khán giả" },
+      { key: "C", text: "Đọc to từng trang trình chiếu" },
+      { key: "D", text: "Bao gồm âm nhạc lớn trong bản trình chiếu" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot4-25",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Người ta có thể làm gì để hiểu rõ nhất và thu hút đối tượng mục tiêu của họ? (Chọn 2)",
+    options: [
+      { key: "A", text: "Tìm hiểu về nhân khẩu học của họ" },
+      { key: "B", text: "Nghiên cứu các đối tượng khác" },
+      { key: "C", text: "Xác định giá trị của họ" },
+      { key: "D", text: "Tìm hiểu về sở thích của họ" },
+      { key: "E", text: "Bán thông tin của họ cho người mua bên thứ ba" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-ot4-26",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "Những cách nào để xử lý các đánh giá tiêu cực trên trang web của công ty hoặc trang truyền thông xã hội? (Chọn 2)",
+    options: [
+      { key: "A", text: "Đề nghị rằng tình huống tiêu cực là lỗi của họ" },
+      { key: "B", text: "Cung cấp cho họ thông tin liên hệ của công ty" },
+      { key: "C", text: "Nói với họ rằng họ có thể đưa doanh nghiệp của mình đi nơi khác" },
+      { key: "D", text: "Thừa nhận và xin lỗi về mối quan ngại được nêu trong bài đánh giá" },
+      { key: "E", text: "Công khai tố cáo họ với tư cách là khách hàng" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-ot4-27",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Khi có điều gì đó không mong muốn phát sinh trong một công ty, tùy chọn nào nên được thực hiện trước khi liên hệ với các khách hàng bị ảnh hưởng?",
+    options: [
+      { key: "A", text: "Không có gì; khách hàng có quyền biết nếu có vấn đề ngay lập tức" },
+      { key: "B", text: "Công ty sẽ mất nhiều tháng để xác định giải pháp tốt nhất" },
+      { key: "C", text: "Công ty nên hiểu vấn đề và xác định giải pháp cho vấn đề" },
+      { key: "D", text: "Công ty nên quyết định chỉ nhắn tin hoặc gọi điện cho khách hàng" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot4-28",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 28,
+    type: "yes_no",
+    text: "Với từng phát biểu về giao tiếp kỹ thuật số với khách hàng và đồng nghiệp, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Tránh đề cập trực tiếp mục đích của tin nhắn", correct: "False" },
+      { text: "Sử dụng các biểu tượng đánh dấu đầu dòng hoặc đánh số đầu dòng cho danh sách để sắp xếp chỉ tiết trong nội dung thư điện tử", correct: "True" },
+      { text: "Sử dụng các từ viết tắt và chữ viết tắt trong tất cả các thư để đảm bảo ngắn gọn", correct: "False" },
+      { text: "Khi bạn cần khách hàng lựa chọn, hãy cung cấp nhiều lựa chọn để giảm thiểu việc trao đổi qua lại", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot4-29",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Tùy chọn nào sau đây có thể gây ra sự mơ hồ trong giao tiếp bằng văn bản? (Chọn 3)",
+    options: [
+      { key: "A", text: "Chính tả kém" },
+      { key: "B", text: "Hướng dẫn rõ ràng" },
+      { key: "C", text: "Dấu câu kém" },
+      { key: "D", text: "Những tín hiệu phi ngôn ngữ không thể phủ nhận" },
+      { key: "E", text: "Ngữ pháp kém" }
+    ],
+    correctKeys: ["A", "C", "E"]
+  },
+  {
+    id: "lv3-ot4-30",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Để mở rộng sự hiểu biết và học hỏi lẫn nhau, mọi người tham gia vào một cuộc trò chuyện phải đồng ý về một chủ đề.",
+    options: [
+      { key: "A", text: "Đúng" },
+      { key: "B", text: "Sai" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot4-31",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "Đối tượng nào sau đây có thể hiểu rõ nhất về chữ viết tắt của Textspeak và GIF?",
+    options: [
+      { key: "A", text: "Cá nhân không có điện thoại thông minh" },
+      { key: "B", text: "Thế hệ người cao tuổi" },
+      { key: "C", text: "Thanh niên hiểu biết về công nghệ" },
+      { key: "D", text: "Trẻ nhỏ" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot4-32",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 32,
+    type: "multiple_choice",
+    text: "Dây an toàn của người đàn ông bị hỏng khi anh ta đang đu dây qua một khu rừng. Anh ấy bị thương nặng và công ty vận động viên trượt ván cần thông báo cho người thân trong liên hệ khẩn cấp (Emergency Contact) của anh ta. Làm thế nào để đại diện công ty truyền đạt thông tin cho người liên hệ khẩn cấp của người đàn ông?",
+    options: [
+      { key: "A", text: "Gọi điện thoại (Phone Calls)" },
+      { key: "B", text: "Gửi tin nhắn văn bản (Text Messages)" },
+      { key: "C", text: "Gửi thư điện tử (Emails)" },
+      { key: "D", text: "Đăng bài lên mạng xã hội (Social Media Posts)" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot4-33",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 33,
+    type: "yes_no",
+    text: "(*) Phân tích các phát biểu sau về việc làm và cách thức việc làm liên quan đến việc sử dụng và quyền riêng tư trên mạng xã hội. Với mỗi phát biểu, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Các công ty được phép giám sát các bài đăng trên mạng xã hội của bạn", correct: "True" },
+      { text: "Bạn có thể bị sa thải vì những thông điệp đăng trên mạng xã hội vào thời gian rảnh", correct: "True" },
+      { text: "Công ty có thể hạn chế những gì bạn đăng tải trên các tài khoản mạng xã hội cá nhân của mình", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot4-34",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 34,
+    type: "multiple_choice",
+    text: "Một nhân viên viết một thông điệp chính thức với định dạng chuyên nghiệp. Tin nhắn có nhiều khả năng sẽ được gửi cho ai nhất?",
+    options: [
+      { key: "A", text: "Giám đốc điều hành (CEO)" },
+      { key: "B", text: "Một đồng nghiệp" },
+      { key: "C", text: "Một người bạn" },
+      { key: "D", text: "Cha mẹ" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot4-35",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 35,
+    type: "multiple_choice",
+    text: "Người đại diện của công ty nên hành động như thế nào khi thông báo tin xấu cho khách hàng? (Chọn 3)",
+    options: [
+      { key: "A", text: "Cảm thông" },
+      { key: "B", text: "Không tức giận" },
+      { key: "C", text: "Nói lớn tiếng" },
+      { key: "D", text: "Trung thực" }
+    ],
+    correctKeys: ["A", "B", "D"]
+  },
+  {
+    id: "lv3-ot4-36",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 36,
+    type: "multiple_choice",
+    text: "Bạn Không thể gửi tập tin nào sau đây thông qua một nhà cung cấp email tiêu chuẩn như Gmail hay Yahoo?",
+    options: [
+      { key: "A", text: "Video dài 1 phút có độ phân giải 8K, định dạng AVI" },
+      { key: "B", text: "Hình GIF động có độ phân giải 1080p với 30 khung hình" },
+      { key: "C", text: "Tập tin văn bản thuần dài 400 trang" },
+      { key: "D", text: "Podcast dài 5 phút có định dạng MP3" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot4-37",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 37,
+    type: "yes_no",
+    text: "Bạn thấy bạn cùng lớp đăng một số nội dung đáng ngờ trên một trang mạng xã hội. Với mỗi loại nội dung, hãy chọn Có nếu bạn cần báo cáo cho cơ quan hành pháp hoặc Không nếu không cần.",
+    statements: [
+      { text: "Bản sao của bài kiểm tra lịch sử ngày mai", correct: "False" },
+      { text: "Khiếu nại về một giáo viên cụ thể", correct: "False" },
+      { text: "De dọa bạo lực đối với các thành viên trong câu lạc bộ của trường", correct: "True" },
+      { text: "Một hình ảnh đáng xấu hổ của bạn cùng lớp", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot4-38",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 38,
+    type: "multiple_choice",
+    text: "Lợi ích của việc sử dụng quy trình thiết kế tuần hoàn để tạo ra các sản phẩm kỹ thuật số là gì?",
+    options: [
+      { key: "A", text: "Cho phép bạn tuân theo một lịch trình nghiêm ngặt với thời hạn kết thúc rõ ràng" },
+      { key: "B", text: "Cho phép bạn cung cấp sản phẩm cuối cùng nhanh nhất có thể với ít thay đổi" },
+      { key: "C", text: "Cho phép bạn liên tục kiểm tra và cải tiến sản phẩm để đạt được kết quả tốt nhất có thể" },
+      { key: "D", text: "Cho phép bạn làm việc độc lập mà không cần sự cộng tác" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot4-39",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 39,
+    type: "matching",
+    text: "Bạn cần lập kế hoạch cho một dự án sử dụng quy trình thiết kế tuần hoàn. Bạn nên hoàn thành các nhiệm vụ của dự án theo thứ tự.",
+    pairs: [
+      { left: "Xác định các yêu cầu của dự án", right: "Bước 1" },
+      { left: "Tạo ra ý tưởng", right: "Bước 2" },
+      { left: "Phát triển bản mẫu", right: "Bước 3" },
+      { left: "Tinh chỉnh bản mẫu", right: "Bước 4" }
+    ]
+  },
+  {
+    id: "lv3-ot4-40",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT4",
+    questionNumber: 40,
+    type: "multiple_choice",
+    text: "Emma cần gửi nhắc nhở nhanh về bài tập về nhà cho nhóm học tập của mình. Phương pháp nào là phù hợp nhất?",
+    options: [
+      { key: "A", text: "Gọi điện cho từng người và nhắc nhở họ" },
+      { key: "B", text: "Gửi tin nhắn ngắn cho nhóm để nhắc nhở về bài tập về nhà" },
+      { key: "C", text: "Đăng lên trang Instagram của trường" },
+      { key: "D", text: "Yêu cầu giáo viên gửi email nhắc nhở tới nhóm học tập của cô ấy" }
+    ],
+    correctKeys: ["B"]
+  },
+
+  {
+    id: "lv3-ot5-01",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 1,
+    type: "yes_no",
+    text: "Bạn là thành viên của một nhóm sinh viên họp trực tuyến vào mỗi buổi sáng. Một trong những thành viên trong nhóm luôn im lặng khi họp trực tuyến. Thành viên trầm lặng thực hiện tốt với kỹ năng công nghệ xuất sắc. Với từng phát biểu về cách thức tương tác với những thành viên nhút nhát hoặc hướng nội, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Đưa email và tin nhắn vào kế hoạch công cụ liên lạc trong nhóm", correct: "True" },
+      { text: "Tìm hiểu ý tưởng của người im lặng đó và đề nghị chia sẻ ý tưởng đó với cả nhóm", correct: "True" },
+      { text: "Trong các cuộc họp trực tuyến, yêu cầu mọi người tắt tiếng, trừ người đang phát biểu", correct: "True" },
+      { text: "Tránh nói về công việc của thành viên im lặng đó vì điều này gây sự chú ý không mong muốn", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot5-02",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 2,
+    type: "multiple_choice",
+    text: "Ứng dụng nào có khả năng chia sẻ màn hình? (Chọn 3)",
+    options: [
+      { key: "A", text: "Skype" },
+      { key: "B", text: "Outlook" },
+      { key: "C", text: "Microsoft Teams" },
+      { key: "D", text: "TeamViewer" },
+      { key: "E", text: "Skyview" }
+    ],
+    correctKeys: ["A", "C", "D"]
+  },
+  {
+    id: "lv3-ot5-03",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 3,
+    type: "multiple_choice",
+    text: "Khi cộng tác trong một dự án, một nhóm có thể cần tạo dòng thời gian và theo dõi các nhiệm vụ được giao. Công cụ nào có tính năng quản lý lịch và công việc?",
+    options: [
+      { key: "A", text: "PowerPoint" },
+      { key: "B", text: "Outlook" },
+      { key: "C", text: "Word" },
+      { key: "D", text: "Excel" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot5-04",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 4,
+    type: "multiple_choice",
+    text: "Đặc điểm của một thành viên nhóm có tinh thần xây dựng là gì? (Chọn 2)",
+    options: [
+      { key: "A", text: "Cứng rắn" },
+      { key: "B", text: "Ngoan cố" },
+      { key: "C", text: "Tự tin" },
+      { key: "D", text: "Ham hiểu biết" }
+    ],
+    correctKeys: ["C", "D"]
+  },
+  {
+    id: "lv3-ot5-05",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 5,
+    type: "multiple_choice",
+    text: "Bạn quản lý một nhóm dự án trong lớp thiết kế kỹ thuật số của mình. Bạn và các thành viên sẽ thực hiện dự án thiết kế cho một doanh nghiệp địa phương. Bạn sắp xếp một cuộc họp trực tuyến với chủ doanh nghiệp để thảo luận về dự án. Bạn cần đảm bảo rằng sau cuộc họp, chủ doanh nghiệp sẽ tự tin rằng nhóm của bạn có thể hoàn thành dự án thành công. Bạn nên thực hiện hành động nào sau đây? (Chọn 3)",
+    options: [
+      { key: "A", text: "Nói với khách hàng rằng bạn sẽ gửi email một bản đề xuất phác thảo bao gồm các thời hạn cuối cùng" },
+      { key: "B", text: "Nói theo cách bình thường, thân mật đặt khách hàng vào một cuộc thảo luận mang tính thoải mái và khích lệ" },
+      { key: "C", text: "Cùng khách hàng quyết định những hình thức giao tiếp kỹ thuật nào sẽ sử dụng trong suốt quá trình thực hiện dự án" },
+      { key: "D", text: "Sau khi khách hàng trình bày ý tưởng, hãy diễn giải lại những gì họ đã nói" },
+      { key: "E", text: "Thảo luận về mục tiêu nghề nghiệp của bạn trong lĩnh vực thiết kế kỹ thuật số" },
+      { key: "F", text: "Có một cuộc thảo luận dài về các ứng dụng thiết kế mà bạn sẽ sử dụng" }
+    ],
+    correctKeys: ["A", "C", "D"]
+  },
+  {
+    id: "lv3-ot5-06",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 6,
+    type: "multiple_choice",
+    text: "Những cách mà công ty có thể đảm bảo rằng tất cả các thành viên trong nhóm đều đóng góp vào một cuộc họp hoặc dự án? (Chọn 3)",
+    options: [
+      { key: "A", text: "Chỉ lắng nghe ý kiến của một số ít thành viên trong nhóm" },
+      { key: "B", text: "Tạo một môi trường an toàn" },
+      { key: "C", text: "Thúc đẩy sự tôn trọng đối với tất cả các thành viên trong nhóm" },
+      { key: "D", text: "Đe dọa sa thải tất cả những người không đáp ứng thời hạn của họ" },
+      { key: "E", text: "Giao tiếp và đáp ứng các mục tiêu và thời hạn của dự án" }
+    ],
+    correctKeys: ["B", "C", "E"]
+  },
+  {
+    id: "lv3-ot5-07",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 7,
+    type: "matching",
+    text: "Ghép các bước trong chu trình quản lý dự án với mô tả của nó.",
+    pairs: [
+      { left: "Lập kế hoạch (Planning)", right: "Người quản lý dự án xác định chi phí, phạm vi và khung thời gian của một dự án" },
+      { left: "Đóng (Close)", right: "Nhóm giao thành phẩm cho khách hàng và đánh giá dự án" },
+      { left: "Thực hiện (Execution)", right: "Các chi tiết của một dự án được thực hiện để tạo ra các sản phẩm dự án" },
+      { left: "Khởi tạo (Initiation)", right: "Người quản lý dự án quyết định có theo đuổi một dự án hay không" },
+      { left: "Giám sát (Monitoring)", right: "Người quản lý dự án xác định bất kì vấn đề hoặc rủi ro nào xuất hiện trong quá trình đăng kí thực thi" }
+    ]
+  },
+  {
+    id: "lv3-ot5-08",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 8,
+    type: "multiple_choice",
+    text: "Có bao nhiêu bước trong chu trình quản lý dự án?",
+    options: [
+      { key: "A", text: "4" },
+      { key: "B", text: "5" },
+      { key: "C", text: "8" },
+      { key: "D", text: "7" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot5-09",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 9,
+    type: "matching",
+    text: "Một công ty đang làm việc cùng nhau để giải quyết một vấn đề không mong muốn ảnh hưởng đến nhiều khách hàng của mình. Họ đang sử dụng các công cụ kỹ thuật số để luôn có tổ chức và giao tiếp. Ghép công cụ hoặc phần mềm kỹ thuật số với cách sử dụng tốt nhất có thể của nó trong quá trình cộng tác.",
+    pairs: [
+      { left: "Outlook", right: "Tạo dòng thời gian bằng cách sử dụng lịch và phân công và theo dõi nhiệm vụ" },
+      { left: "Dropbox", right: "Lưu trữ tập tin ảnh và video để sử dụng trên phương tiện truyền thông xã hội" },
+      { left: "Bảng tính Excel được đồng ủy quyền", right: "Liệt kê thông tin liên hệ của khách hàng ngày liên hệ và thông tin hoàn tiền" },
+      { left: "OneNote", right: "Lưu trữ các bản cập nhật dự án và ghi chú cuộc họp" }
+    ]
+  },
+  {
+    id: "lv3-ot5-10",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 10,
+    type: "multiple_choice",
+    text: "Bạn đang cùng với các bạn học thực hiện một dự án nhóm. Chỉ còn ba ngày nữa là đến hạn phải hoàn thành cho phần công việc mà bạn phụ trách trong dự án. Bạn nhận thấy rằng, bạn cần thêm thời gian để hoàn thành phần công việc đó. Bạn có một cuộc họp trực tuyến với các bạn học vào ngày mai. Bạn nên làm gì?",
+    options: [
+      { key: "A", text: "Mô tả những phần việc bạn đã hoàn thành và yêu cầu các bạn khác hỗ trợ mình cho phần việc còn lại" },
+      { key: "B", text: "Nói với cả nhóm rằng bạn đã phải đảm nhận quá nhiều việc" },
+      { key: "C", text: "Giải thích tại sao bạn không đạt đúng tiến độ công việc" },
+      { key: "D", text: "Chờ cho đến khi nào bạn đã hoàn thành phần việc của mình thì mới liên lạc với nhóm" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot5-11",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 11,
+    type: "multiple_choice",
+    text: "Các công ty nên tạo một hoặc nhiều quy trình ___________ được sử dụng để quản lý việc hoàn thành các dự án.",
+    options: [
+      { key: "A", text: "Theo chu kỳ (Cyclical)" },
+      { key: "B", text: "Vô nghĩa (Nonsensical)" },
+      { key: "C", text: "Có hạn (Finite)" },
+      { key: "D", text: "U mê (Obtuse)" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-ot5-12",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 12,
+    type: "multiple_choice",
+    text: "Bạn là một trưởng nhóm. Nhóm của bạn đang làm việc trên môi trường ảo. Bạn cần xây dựng niềm tin và cách thức giao tiếp giữa các thành viên trong khi tham gia họp trực tuyến. Bạn nên thực hiện hành động nào? (Chọn 2)",
+    options: [
+      { key: "A", text: "Bắt đầu mỗi cuộc họp bằng cách điểm danh từng thành viên trong nhóm" },
+      { key: "B", text: "Cố làm người khác tôn trọng mình bằng cách che giấu các điểm yếu hoặc việc thiếu kiến thức của bản thân" },
+      { key: "C", text: "Không tuân thủ chương trình họp, để nhóm có thể thảo luận tự phát" },
+      { key: "D", text: "Yêu cầu các thành viên khác trong nhóm điều phối từng phân đoạn của cuộc họp" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-ot5-13",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 13,
+    type: "yes_no",
+    text: "Bạn là thành viên của một nhóm dự án. Bạn cần đóng góp ý kiến mang tính xây dựng cho cả nhóm. Với từng phát biểu sau đây, hãy chọn Đúng nếu điều này giúp đóng góp ý kiến mang tính xây dựng hoặc chọn Sai nếu không phải.",
+    statements: [
+      { text: "Hiểu mục tiêu cuối cùng của dự án và các bước để đạt được mục tiêu đó", correct: "True" },
+      { text: "Hiểu rằng công việc, quyết định cũng như nỗ lực của bạn không ảnh hưởng đến nhóm", correct: "False" },
+      { text: "Hiểu rõ vai trò của bạn và cách bạn có thể đóng góp tốt nhất vào thành công của cả nhóm", correct: "True" },
+      { text: "Hiểu rằng bạn phải ngay lập tức lên tiếng và ngắt lời người đang trình bày ý kiến khi bạn không đồng ý với ý kiến đó", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot5-14",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 14,
+    type: "multiple_choice",
+    text: "Bạn bắt đầu kinh doanh nhỏ. Bạn và nhân viên của mình sẽ sử dụng bộ phần mềm cơ bản Microsoft Office để tăng năng suất làm việc. Bạn cần quyết định xem nên cài đặt các ứng dụng trên máy tính hay sử dụng phiên bản trực tuyến. Lợi ích của việc sử dụng ứng dụng trên máy tính so với sử dụng ứng dụng trên nền tảng điện toán đám mây là gì?",
+    options: [
+      { key: "A", text: "Phần mềm được cập nhật thường xuyên hơn" },
+      { key: "B", text: "Chi phí trả trước thấp hơn" },
+      { key: "C", text: "Phần mềm sử dụng ít dung lượng lưu trữ của ổ đĩa cứng hơn" },
+      { key: "D", text: "Phần mềm không phụ thuộc vào kết nối Internet" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot5-15",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 15,
+    type: "yes_no",
+    text: "Nhóm của bạn đang phối hợp thực hiện một dự án nhóm trên môi trường ảo. Bạn muốn nhóm của mình và dự án thành công. Với từng phát biểu về các chiến lược để đạt được thành công cho nhóm làm việc trên môi trường ảo, hãy chọn Đúng hoặc Sai.",
+    statements: [
+      { text: "Yêu cầu các thành viên trong nhóm thu thập thông tin trong sổ ghi chép OneNote", correct: "True" },
+      { text: "Tăng hiệu quả bằng cách chỉ sử dụng giao tiếp không đồng bộ", correct: "False" },
+      { text: "Tạo bảng thảo luận nhóm dành cho các cuộc trò chuyện liên quan đến dự án", correct: "True" },
+      { text: "Có một vị trí lưu trữ tập tin trung tâm mà tất cả các thành viên trong nhóm đều có thể truy cập", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-ot5-16",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 16,
+    type: "multiple_choice",
+    text: "Bạn là thành viên của một nhóm làm việc cùng nhau trong một dự án đầy thách thức. Nhóm họp trực tuyến một tuần/lần. Trong cuộc họp thứ hai, bạn thấy rằng hai trong số các thành viên của nhóm không quen sử dụng các tính năng của ứng dụng họp ảo. Tùy chọn nào sau đây là hành động hỗ trợ các thành viên trong nhóm của mình? (Chọn 2)",
+    options: [
+      { key: "A", text: "Gửi liên kết đến video đào tạo về các tính năng cho các thành viên trong nhóm" },
+      { key: "B", text: "Khuyến khích mỗi thành viên trong nhóm tự luyện tập trước cuộc họp tiếp theo" },
+      { key: "C", text: "Gửi email hướng dẫn từng bước sử dụng các tính năng của ứng dụng" },
+      { key: "D", text: "Nhắc nhở các thành viên trong nhóm rằng họ phải học cách sử dụng các tính năng" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot5-17",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 17,
+    type: "multiple_choice",
+    text: "Trường của bạn yêu cầu bạn thiết kế một trang Web để theo dõi việc tham gia vào các câu lạc bộ của sinh viên. Bạn tập hợp các thành viên trong nhóm của mình để đưa ra các ý tưởng để giải quyết vấn đề trên. Hành động nào sau đây sẽ có ích cho quá trình hình thành ý tưởng? (Chọn 2)",
+    options: [
+      { key: "A", text: "Đặt giới hạn mỗi thành viên trong nhóm chỉ đưa ra một hoặc hai ý tưởng" },
+      { key: "B", text: "Khuyến khích các ý tưởng táo bạo" },
+      { key: "C", text: "Chỉ chia sẻ những ý tưởng mà bạn cảm thấy rất tự tin" },
+      { key: "D", text: "Không chỉ trích các ý tưởng của những thành viên khác trong nhóm" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-ot5-18",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 18,
+    type: "multiple_choice",
+    text: "Nhóm của bạn vừa hoàn thành đánh giá khách hàng và khách hàng không hài lòng với sản phẩm. Họ đã yêu cầu nhiều thay đổi đối với sản phẩm để giải quyết các vấn đề, và họ cần sản phẩm được khắc phục càng sớm càng tốt. Bạn nên hoàn thành việc sửa đổi của họ như thế nào cho hiệu quả?",
+    options: [
+      { key: "A", text: "Phân công mọi nhiệm vụ cho toàn bộ nhóm để mọi người có thể cùng nhau thực hiện các nhiệm vụ còn lại" },
+      { key: "B", text: "Phân công trách nhiệm để công việc được phân bổ đều cho các thành viên trong nhóm" },
+      { key: "C", text: "Giao cùng một nhiệm vụ cho nhiều thành viên trong nhóm để tránh bỏ sót bất kỳ nhiệm vụ nào còn lại" },
+      { key: "D", text: "Giao toàn bộ công việc cho thành viên có nhiều kinh nghiệm nhất trong nhóm để những thành viên còn lại có thể làm việc cho các dự án khác" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot5-19",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 19,
+    type: "multiple_choice",
+    text: "Nhóm của Sophia đang làm một dự án lớp học, nhưng các em không biết bắt đầu như thế nào. Cách tiếp cận tốt nhất để Sophia giúp nhóm xác định vấn đề là gì?",
+    options: [
+      { key: "A", text: "Hãy để một người quyết định cho nhóm" },
+      { key: "B", text: "Yêu cầu mỗi người trong nhóm đưa ra ý kiến về cách bắt đầu" },
+      { key: "C", text: "Bắt đầu làm việc độc lập cho đến khi nhóm quyết định phải làm gì" },
+      { key: "D", text: "Đợi đến ngày hôm sau để xem có ai đưa ra ý tưởng nào không" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-ot5-20",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Những dấu hiệu tiềm ẩn của Virus là gì? (Chọn 3)",
+    options: [
+      { key: "A", text: "Có phần mềm không mong muốn được cài đặt trên máy tính" },
+      { key: "B", text: "Ứng dụng thường xuyên gặp sự cố" },
+      { key: "C", text: "Máy tính hoạt động bình thường" },
+      { key: "D", text: "Máy tính bắt đầu hoạt động rất chậm" },
+      { key: "E", text: "Các trang Web mong muốn tải lên nhanh chóng" }
+    ],
+    correctKeys: ["A", "B", "D"]
+  },
+  {
+    id: "lv3-ot5-21",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 21,
+    type: "multiple_choice",
+    text: "Bạn nên quét Virus vì lý do nào? (Chọn 2)",
+    options: [
+      { key: "A", text: "Một chương trình bạn không khởi động mà tự vận hành" },
+      { key: "B", text: "Quảng cáo bật lên xuất hiện trên một trang web" },
+      { key: "C", text: "Bạn nhận được một email từ một cửa hàng trực tuyến sau khi đặt hàng ở đó" },
+      { key: "D", text: "Máy tính của bạn bắt đầu chạy chậm hơn bình thường" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-ot5-22",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 22,
+    type: "yes_no",
+    text: "Bạn cần tối đa hoá quyền riêng tư trực tuyến của mình. Đối với mỗi hành động sau đây, bạn hãy chọn Có nếu hành động giúp tăng quyền riêng tư trực tuyến, ngược lại, hãy chọn Không.",
+    statements: [
+      { text: "Duy trì đăng nhập vào các trang web", correct: "False" },
+      { text: "Xoá Cookie sau khi sử dụng trình duyệt web", correct: "True" },
+      { text: "Sử dụng cùng một thông tin đăng nhập cho nhiều tài khoản khác nhau", correct: "False" },
+      { text: "Mở tất cả các email để đảm bảo chúng không chứa phần mềm độc hại", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot5-23",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 23,
+    type: "yes_no",
+    text: "Với mỗi phương thức xác thực, hãy chọn Có nếu đó là một phần của phương thức xác thực đa yếu tố hoặc chọn Không nếu không phải.",
+    statements: [
+      { text: "Các dữ liệu sinh trắc học như dấu vân tay của bạn", correct: "True" },
+      { text: "Mã bảo mật ở mặt sau thẻ tín dụng", correct: "True" },
+      { text: "Mã PIN được khởi tạo qua SMS mà bạn nhận được bằng tin nhắn văn bản", correct: "True" },
+      { text: "Thông báo CAPTCHA kiểm tra xem người dùng là người thật hay Robot", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-ot5-24",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Hậu quả của việc đăng vị trí hiện tại của một người khi đang đi nghỉ dưỡng là gì? (Chọn 2)",
+    options: [
+      { key: "A", text: "Những người khác sẽ biết vị trí của người đăng bài" },
+      { key: "B", text: "Những người khác sẽ nghĩ rằng người đăng bài đang ở nhà" },
+      { key: "C", text: "Những người khác sẽ biết rằng nhà của người đăng bài đang bỏ trống" },
+      { key: "D", text: "Những người khác sẽ đi nghỉ dưỡng" }
+    ],
+    correctKeys: ["A", "C"]
+  },
+  {
+    id: "lv3-ot5-25",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Nếu một người dùng thường xuyên sử dụng Internet, họ nên quét Virus trên máy tính của mình bao lâu một lần?",
+    options: [
+      { key: "A", text: "Ít khi" },
+      { key: "B", text: "Mỗi ngày" },
+      { key: "C", text: "Hai đến ba lần mỗi tuần" },
+      { key: "D", text: "Mỗi tháng một lần" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-ot5-26",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 26,
+    type: "matching",
+    text: "Ghép các tùy chọn quét Virus trên máy tính sử dụng hệ điều hành Windows 10 với các chức năng tương ứng:",
+    pairs: [
+      { left: "Quét toàn bộ (Full Scan)", right: "Quét kỹ toàn bộ để kiểm tra tất cả các tập tin và chương trình đang chạy trên đĩa cứng" },
+      { left: "Quét tùy chỉnh (Custom Scan)", right: "Tùy chọn quét mà người dùng có thể chỉ định những tập tin và những vị trí mà họ muốn quét" },
+      { left: "Quét nhanh (Quick scan)", right: "Quét nhanh để kiểm tra các thư mục nơi mà các virus thường ẩn nấp" },
+      { left: "Quét ngoại tuyến của Windows Defender (Windows Defender Offline Scan)", right: "Tùy chọn quét được thiết kế để loại bỏ virus và phần mềm độc hại khó bị phát hiện" }
+    ]
+  },
+  {
+    id: "lv3-ot5-27",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Xác thực đa yếu tố (MFA) giúp cung cấp bảo mật bổ sung cho tài khoản bằng cách yêu cầu nhập hai hoặc nhiều thông tin đăng nhập khi đăng nhập. Đó là thông tin đăng nhập phổ biến nào? (Chọn 3)",
+    options: [
+      { key: "A", text: "Tên người dùng (Username)" },
+      { key: "B", text: "Ngày (Date)" },
+      { key: "C", text: "Mã PIN" },
+      { key: "D", text: "Dấu vân tay (Fingerprint)" },
+      { key: "E", text: "Mật khẩu (Password)" }
+    ],
+    correctKeys: ["C", "D", "E"]
+  },
+  {
+    id: "lv3-ot5-28",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Một số tác động tâm lý và thể chất của việc sử dụng công nghệ kỹ thuật số là gì? (Chọn 3)",
+    options: [
+      { key: "A", text: "Trầm cảm" },
+      { key: "B", text: "Ngủ không ngon" },
+      { key: "C", text: "Sai tư thế" },
+      { key: "D", text: "Cải thiện thính giác" },
+      { key: "E", text: "Cải thiện tầm nhìn" }
+    ],
+    correctKeys: ["A", "B", "C"]
+  },
+  {
+    id: "lv3-ot5-29",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Tùy chọn nào được đề xuất để hỗ trợ bạn tạo mật khẩu an toàn mà bạn có thể nhớ?",
+    options: [
+      { key: "A", text: "Sử dụng màu sắc và con vật yêu thích của bạn" },
+      { key: "B", text: "Sử dụng tên hồ sơ mạng xã hội của bạn" },
+      { key: "C", text: "Sử dụng tên có số ở cuối" },
+      { key: "D", text: "Sử dụng một phần của cụm từ ngẫu nhiên" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot5-30",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Ứng dụng ngân hàng trực tuyến của Issac yêu cầu nhập mã từ điện thoại bên cạnh mật khẩu. Đây là ví dụ cho?",
+    options: [
+      { key: "A", text: "Nỗ lực lừa đảo" },
+      { key: "B", text: "Lời nhắc đặt lại mật khẩu" },
+      { key: "C", text: "Cookie của trang web" },
+      { key: "D", text: "Xác thực đa nhân tố" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-ot5-31",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "OT5",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "Hai lựa chọn nào giúp bảo mật dữ liệu tại nơi làm việc? (Chọn 2 đáp án)",
+    options: [
+      { key: "A", text: "Sử dụng mật khẩu mạnh" },
+      { key: "B", text: "Cho phép nhân viên chia sẻ máy tính" },
+      { key: "C", text: "Báo cáo email đáng ngờ" },
+      { key: "D", text: "Tắt máy tính vào ban đêm" }
+    ],
+    correctKeys: ["A", "C"]
+  }
 
 ];

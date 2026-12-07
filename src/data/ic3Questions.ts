@@ -87,9 +87,11 @@ export function normalizeMCQOptions(
 import { GS6_LEVEL1 } from "./gs6_lv1";
 import { GS6_LEVEL2 } from "./gs6_lv2";
 import { GS6_LEVEL3 } from "./gs6_lv3";
+import { GS6_LEVEL3_EN } from "./gs6_lv3_en";
 import { SPARK_LEVEL1 } from "./spark_lv1";
 import { SPARK_LEVEL2 } from "./spark_lv2";
 import { SPARK_LEVEL3 } from "./spark_lv3";
+
 
 const withDefaultLanguage = (questions: IC3Question[], fallback: "vi" | "en" = "vi"): IC3Question[] =>
   questions.map((q) => (q.language ? q : { ...q, language: fallback }));
@@ -124,6 +126,7 @@ export const IC3_QUESTIONS: IC3Question[] = deduplicateQuestionIds([
   ...withDefaultLanguage(SPARK_LEVEL1, "vi"),
   ...withDefaultLanguage(SPARK_LEVEL2, "vi"),
   ...withDefaultLanguage(SPARK_LEVEL3, "vi"),
+  ...GS6_LEVEL3_EN,
 
   // ==========================================
   // LEVEL 1: MÁY TÍNH CƠ BẢN (level-1)
