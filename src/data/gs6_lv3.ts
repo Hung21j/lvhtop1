@@ -1843,7 +1843,7 @@ export const GS6_LEVEL3: IC3Question[] = [
       { key: "C", text: "Bạn cần phải hoàn thành trang web này trong hai tuần nữa" },
       { key: "D", text: "Trang web phải dễ sử dụng" }
     ],
-    correctKeys: ["A", "C"]
+    correctKeys: ["B", "D"]
   },
   {
     id: "lv3-ot3-35",
@@ -2191,7 +2191,7 @@ export const GS6_LEVEL3: IC3Question[] = [
       { key: "D", text: "Đúng ngữ pháp" },
       { key: "E", text: "Biểu tượng cảm xúc" }
     ],
-    correctKeys: ["B", "E"]
+    correctKeys: ["B", "E", "A"]
   },
   {
     id: "lv3-ot4-17",
