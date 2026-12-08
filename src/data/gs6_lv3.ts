@@ -470,6 +470,7 @@ export const GS6_LEVEL3: IC3Question[] = [
     questionNumber: 29,
     type: "multiple_choice",
     text: "Bạn cần tìm ra phiên bản Windows mà máy tính của bạn đang chạy. Bạn nên thực hiện hành động này ở khu vực nào của cửa sổ Cài đặt (Setting)? (Để trả lời, hãy nhấp chuột vào biểu tượng phù hợp trong hình sau đây)",
+    image: "/images/lv3-ot1-29.png",
     options: [
       { key: "A", text: "Hệ thống" },
       { key: "B", text: "Thiết bị" },
@@ -686,6 +687,7 @@ export const GS6_LEVEL3: IC3Question[] = [
     questionNumber: 2,
     type: "multiple_choice",
     text: "Bạn tuỳ chỉnh phần cài đặt Google Chrome của mình. Bạn không hài lòng với một số thay đổi. Bạn cần trả Google Chrome về trạng thái mặc định bằng cách chỉ sử dụng một lệnh trên menu Settings như hiển thị trong hình. Bạn nên chọn lệnh nào?",
+    image: "/images/lv3-ot2-2.png",
     options: [
       { key: "A", text: "Appearance (hình thức hiển thị)" },
       { key: "B", text: "You and Google (bạn và Google)" },
@@ -861,11 +863,12 @@ export const GS6_LEVEL3: IC3Question[] = [
     type: "yes_no",
     text: "Với từng phát biểu sau đây, hãy chọn Bảo vệ nếu là phát biểu giúp bảo vệ tài sản trí tuệ của bạn hoặc chọn Rủi ro nếu là phát biểu mang lại Rủi ro cho tài sản trí tuệ của bạn.",
     statements: [
-      { text: "Đăng ký bản quyền, nhãn hiệu và bằng sáng chế", correct: "True" },
-      { text: "Yêu cầu từng nhân viên ký thỏa thuận không tiết lộ", correct: "True" },
-      { text: "Cấp quyền truy cập không giới hạn các sản phẩm của bạn cho bên thứ ba", correct: "False" },
-      { text: "Thảo luận ý tưởng của bạn với thật nhiều người để đánh giá sự quan tâm", correct: "False" }
-    ]
+      { text: "Đăng ký bản quyền, nhãn hiệu và bằng sáng chế", correct: "Bảo vệ" },
+      { text: "Yêu cầu từng nhân viên ký thỏa thuận không tiết lộ", correct: "Bảo vệ" },
+      { text: "Cấp quyền truy cập không giới hạn các sản phẩm của bạn cho bên thứ ba", correct: "Rủi ro" },
+      { text: "Thảo luận ý tưởng của bạn với thật nhiều người để đánh giá sự quan tâm", correct: "Rủi ro" }
+    ],
+    columnLabels: ["Bảo vệ", "Rủi ro"]
   },
   {
     id: "lv3-ot2-14",
@@ -969,6 +972,7 @@ export const GS6_LEVEL3: IC3Question[] = [
     questionNumber: 20,
     type: "multiple_choice",
     text: "Hãy chọn từ thích hợp điền vào chỗ trống để hoàn thành phát biểu sau đây: \"Người dùng nên cố gắng hết sức để giữ bí mật thông tin của họ và thông tin của cấp trên của họ. ________________ không nên được viết ra và để lại bất cứ nơi nào mà người khác có thể tình cờ nhìn thấy chúng.\"",
+    
     options: [
       { key: "A", text: "Phone numbers" },
       { key: "B", text: "Passwords" },

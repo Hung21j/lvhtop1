@@ -2118,11 +2118,12 @@ export const GS6_LEVEL3_EN: IC3Question[] = [
     type: "yes_no",
     text: "For each statement below, select True (Protect) if it helps protect your intellectual property, or False (Risk) if it poses a risk to your intellectual property.",
     statements: [
-      { text: "Registering copyrights, trademarks, and patents", correct: "True" },
-      { text: "Requiring each employee to sign a non-disclosure agreement", correct: "True" },
-      { text: "Granting unrestricted access to your products to third parties", correct: "False" },
-      { text: "Discussing your ideas with many people to gauge interest", correct: "False" }
-    ]
+      { text: "Registering copyrights, trademarks, and patents", correct: "Protect" },
+      { text: "Requiring each employee to sign a non-disclosure agreement", correct: "Protect" },
+      { text: "Granting unrestricted access to your products to third parties", correct: "Risk" },
+      { text: "Discussing your ideas with many people to gauge interest", correct: "Risk" }
+    ],
+    columnLabels: ["Protect", "Risk"],
   },
   {
     id: "lv3-ot2-14-en",
