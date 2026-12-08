@@ -288,14 +288,24 @@ export default function IC3QuestionBank({
           ? question.columnLabels
           : [question.trueColumnLabel || "Đúng", question.falseColumnLabel || "Sai"];
 
+        const trueSynonyms = new Set(
+          ["true", "yes", "đúng", (question.trueColumnLabel || "").trim().toLowerCase(), (cols[0] || "").trim().toLowerCase()].filter(Boolean)
+        );
+        const falseSynonyms = new Set(
+          ["false", "no", "sai", (question.falseColumnLabel || "").trim().toLowerCase(), (cols[1] || "").trim().toLowerCase()].filter(Boolean)
+        );
+
         return statementsList.every((statement, index) => {
           const userVal = parsed[String(index)];
           const target = statement.correct;
           if (!userVal) return false;
-          if (userVal === target) return true;
-          if (userVal.toLowerCase() === target.toLowerCase()) return true;
-          if (userVal === "True" && (target === "True" || target === cols[0])) return true;
-          if (userVal === "False" && (target === "False" || target === cols[1])) return true;
+          const u = userVal.trim().toLowerCase();
+          const t = target.trim().toLowerCase();
+          if (u === t) return true;
+          if (!question.columnLabels?.length) {
+            if (trueSynonyms.has(u) && trueSynonyms.has(t)) return true;
+            if (falseSynonyms.has(u) && falseSynonyms.has(t)) return true;
+          }
           return false;
         });
       } catch {
@@ -2412,29 +2422,180 @@ export default function IC3QuestionBank({
                         )}
 
                         {/* Yes No answers breakdown */}
-                        {q.type === "yes_no" && (
-                          <div className="grid grid-cols-2 gap-2.5 pt-1">
-                            {["True", "False"].map((cellVal) => {
-                              const cellText = cellVal === "True" ? "ĐÚNG (True)" : "SAI (False)";
-                              const isThisAnswerCorrect = q.correctKeys?.includes(cellVal);
-                              const isThisAnswerUserChoice = ans === cellVal;
+                        {q.type === "yes_no" && (() => {
+                          const statementsList = (q.statements && q.statements.length > 0)
+                            ? q.statements
+                            : [
+                                {
+                                  text: q.text,
+                                  correct: (q.correctKeys?.[0] === "False" ? "False" : "True") as "True" | "False"
+                                }
+                              ];
 
-                              let cellStyle = "border border-white/12 text-slate-200 bg-white/[0.03]";
-                              if (isThisAnswerCorrect) {
-                                cellStyle = "border-2 border-emerald-400/70 bg-emerald-500/15 text-emerald-100 font-bold";
-                              } else if (isThisAnswerUserChoice && !isThisAnswerCorrect) {
-                                cellStyle = "border-2 border-rose-400/70 bg-rose-500/15 text-rose-100 font-semibold";
+                          const defaultYesLabel = selectedLanguage === "en"
+                            ? (/\byes\b/i.test(q.text) ? "Yes" : "True")
+                            : "Đúng";
+                          const defaultNoLabel = selectedLanguage === "en"
+                            ? (/\byes\b/i.test(q.text) ? "No" : "False")
+                            : "Sai";
+                          const columns: string[] = (q.columnLabels && q.columnLabels.length > 0)
+                            ? q.columnLabels
+                            : [q.trueColumnLabel || defaultYesLabel, q.falseColumnLabel || defaultNoLabel];
+
+                          let parsedAnswer: Record<string, string> = {};
+                          if (ans) {
+                            try {
+                              const parsed = JSON.parse(ans);
+                              if (parsed && typeof parsed === "object") {
+                                parsedAnswer = parsed;
+                              } else {
+                                parsedAnswer = { "0": String(ans) };
                               }
+                            } catch {
+                              parsedAnswer = { "0": ans };
+                            }
+                          }
 
-                              return (
-                                <div key={cellVal} className={`p-3 rounded-xl text-xs md:text-sm font-semibold text-center uppercase tracking-wide flex items-center justify-center gap-2 ${cellStyle}`}>
-                                  <span className={`w-2.5 h-2.5 rounded-full shrink-0 ${isThisAnswerCorrect ? "bg-emerald-400" : isThisAnswerUserChoice ? "bg-rose-400" : "bg-slate-500"}`} />
-                                  <span>{cellText}</span>
+                          const matchesCol = (val: string | undefined, colName: string, cIdx: number): boolean => {
+                            if (!val) return false;
+                            const normalized = val.trim().toLowerCase();
+                            if (normalized === colName.trim().toLowerCase()) return true;
+                            if (columns.length === 2 && !q.columnLabels?.length) {
+                              if (cIdx === 0 && (normalized === "true" || normalized === "yes" || normalized === "đúng" || normalized === (q.trueColumnLabel || "").trim().toLowerCase())) {
+                                return true;
+                              }
+                              if (cIdx === 1 && (normalized === "false" || normalized === "no" || normalized === "sai" || normalized === (q.falseColumnLabel || "").trim().toLowerCase())) {
+                                return true;
+                              }
+                            }
+                            return false;
+                          };
+
+                          const numCols = columns.length;
+                          const colWidth = numCols > 3 ? "80px" : numCols === 3 ? "105px" : "120px";
+                          const gridStyle = {
+                            gridTemplateColumns: `minmax(180px, 1fr) repeat(${numCols}, minmax(68px, ${colWidth}))`
+                          };
+
+                          return (
+                            <div className="space-y-2.5 pt-1">
+                              <div className="overflow-x-auto rounded-xl border border-white/15 bg-white/[0.03]">
+                                <div className="min-w-[420px]">
+                                  {/* HEADER */}
+                                  <div style={gridStyle} className="grid bg-white/[0.07] border-b border-white/15 items-center">
+                                    <div className="p-3 font-black text-xs uppercase font-mono text-slate-200">
+                                      Danh sách phát biểu
+                                    </div>
+                                    {columns.map((colName, cIdx) => {
+                                      const colColor = cIdx === 0
+                                        ? "text-emerald-300"
+                                        : cIdx === 1
+                                          ? (numCols === 2 ? "text-rose-300" : "text-sky-300")
+                                          : cIdx === 2
+                                            ? "text-purple-300"
+                                            : "text-amber-300";
+                                      return (
+                                        <div key={cIdx} className={`p-2 sm:p-3 text-center font-black text-xs uppercase font-mono ${colColor} border-l border-white/15 leading-tight`}>
+                                          {colName}
+                                        </div>
+                                      );
+                                    })}
+                                  </div>
+
+                                  {/* STATEMENTS */}
+                                  {statementsList.map((statement, index) => {
+                                    const selectedValue = parsedAnswer[String(index)];
+                                    const isRowCorrect = columns.some((colName, cIdx) =>
+                                      matchesCol(selectedValue, colName, cIdx) && matchesCol(statement.correct, colName, cIdx)
+                                    );
+                                    const targetColLabel = columns.find((colName, cIdx) =>
+                                      matchesCol(statement.correct, colName, cIdx)
+                                    ) || statement.correct;
+                                    const selectedColLabel = selectedValue
+                                      ? (columns.find((colName, cIdx) => matchesCol(selectedValue, colName, cIdx)) || selectedValue)
+                                      : null;
+
+                                    return (
+                                      <div
+                                        key={index}
+                                        style={gridStyle}
+                                        className={`grid border-b border-white/10 last:border-b-0 ${
+                                          isRowCorrect
+                                            ? "bg-emerald-500/12"
+                                            : selectedValue
+                                              ? "bg-rose-500/12"
+                                              : "bg-white/[0.02]"
+                                        }`}
+                                      >
+                                        <div className="p-3 sm:p-3.5 flex items-start gap-2.5 min-w-0">
+                                          <span className="mt-0.5 w-6 h-6 rounded-lg bg-white/10 border border-white/15 text-slate-200 flex items-center justify-center text-xs font-black font-mono shrink-0">
+                                            {index + 1}
+                                          </span>
+                                          <div className="flex-1 min-w-0 space-y-1">
+                                            <span className="text-xs sm:text-sm font-semibold leading-relaxed text-slate-100 break-words block">
+                                              {statement.text}
+                                            </span>
+                                            {!isRowCorrect && (
+                                              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] font-mono">
+                                                {selectedColLabel ? (
+                                                  <span className="text-rose-300 font-bold">
+                                                    Bạn chọn: {selectedColLabel}
+                                                  </span>
+                                                ) : (
+                                                  <span className="text-slate-400 italic">
+                                                    Chưa chọn
+                                                  </span>
+                                                )}
+                                                <span className="text-emerald-300 font-bold">
+                                                  Đáp án đúng: {targetColLabel}
+                                                </span>
+                                              </div>
+                                            )}
+                                          </div>
+                                        </div>
+
+                                        {columns.map((colName, cIdx) => {
+                                          const isSelected = matchesCol(selectedValue, colName, cIdx);
+                                          const isTarget = matchesCol(statement.correct, colName, cIdx);
+
+                                          let cellStyle = "bg-white/5 border-white/10 text-transparent opacity-35";
+                                          if (isTarget) {
+                                            cellStyle = isSelected
+                                              ? "bg-emerald-500 border-emerald-400 text-white shadow-xs"
+                                              : "bg-emerald-500/25 border-emerald-400 text-emerald-300 ring-2 ring-emerald-400/40";
+                                          } else if (isSelected) {
+                                            cellStyle = "bg-rose-500 border-rose-400 text-white";
+                                          }
+
+                                          return (
+                                            <div key={cIdx} className="border-l border-white/10 flex items-center justify-center p-2.5 sm:p-3">
+                                              <div
+                                                className={`w-7 h-7 sm:w-8 sm:h-8 rounded-md border-2 flex items-center justify-center ${cellStyle}`}
+                                                title={
+                                                  isTarget
+                                                    ? `Đáp án đúng: ${colName}`
+                                                    : isSelected
+                                                      ? `Bạn chọn: ${colName}`
+                                                      : colName
+                                                }
+                                              >
+                                                {isTarget ? (
+                                                  <Check className="w-4 h-4 sm:w-5 sm:h-5" />
+                                                ) : isSelected ? (
+                                                  <X className="w-4 h-4 sm:w-5 sm:h-5" />
+                                                ) : null}
+                                              </div>
+                                            </div>
+                                          );
+                                        })}
+                                      </div>
+                                    );
+                                  })}
                                 </div>
-                              );
-                            })}
-                          </div>
-                        )}
+                              </div>
+                            </div>
+                          );
+                        })()}
 
                         {/* Matching answers breakdown */}
                         {q.type === "matching" && q.pairs && (

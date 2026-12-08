@@ -1625,7 +1625,7 @@ export const GS6_LEVEL3_EN: IC3Question[] = [
       { key: "E", text: "Create a poster mockup incorporating the client's changes and send it to them" },
       { key: "F", text: "Tell the client that you do not want to make the changes" }
     ],
-    correctKeys: ["A", "B", "D"]
+    correctKeys: ["A", "B", "E"]
   },
   {
     id: "lv3-ot3-23-en",

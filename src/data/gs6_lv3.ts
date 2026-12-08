@@ -1651,7 +1651,7 @@ export const GS6_LEVEL3: IC3Question[] = [
       { key: "E", text: "Tạo mẫu áp phích theo những thay đổi của khách hàng và gửi cho họ" },
       { key: "F", text: "Nói với khách hàng rằng bạn không muốn thực hiện các thay đổi đó" }
     ],
-    correctKeys: ["A", "B", "D"]
+    correctKeys: ["A", "B", "E"]
   },
   {
     id: "lv3-ot3-23",
