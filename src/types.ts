@@ -103,6 +103,8 @@ export interface ExamHistoryItem {
   studentName: string;
   className: string;
   school: string;
+  program?: 'gs6' | 'spark';
+  language?: 'vi' | 'en';
   level: string;
   subset: string;
   mode: 'training' | 'testing';

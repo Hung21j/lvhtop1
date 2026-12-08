@@ -739,16 +739,30 @@ export const apiService = {
     return getLocalSessions();
   },
 
-  // Admin: Get Exam History (Real-time Cloud Results from all students)
+  // Admin & Leaderboard: Get Exam History (Real-time Cloud Results merged with local cache)
   async getExamHistory(): Promise<ExamHistoryItem[]> {
+    const localHist = getLocalExamHistory();
     try {
       const cloudHistory = await firestoreService.getCloudExamHistory();
-      saveLocalExamHistory(cloudHistory);
-      return cloudHistory;
+      if (cloudHistory.length === 0 && localHist.length > 0) {
+        return localHist;
+      }
+      const mergedMap = new Map<string, ExamHistoryItem>();
+      cloudHistory.forEach((item) => mergedMap.set(item.id, item));
+      localHist.forEach((item) => {
+        if (!mergedMap.has(item.id)) {
+          mergedMap.set(item.id, item);
+        }
+      });
+      const merged = Array.from(mergedMap.values()).sort(
+        (a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime()
+      );
+      saveLocalExamHistory(merged);
+      return merged;
     } catch (e) {
       console.warn("Cloud exam history fallback:", e);
     }
-    return getLocalExamHistory();
+    return localHist;
   },
 
   // Record completed Exam result for student (Saved to Cloud Firestore)
@@ -758,6 +772,8 @@ export const apiService = {
     studentName: string;
     className: string;
     school: string;
+    program?: "gs6" | "spark";
+    language?: "vi" | "en";
     level: string;
     subset: string;
     mode: "training" | "testing";

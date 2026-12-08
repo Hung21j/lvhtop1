@@ -290,10 +290,10 @@ export const firestoreService = {
   async getCloudExamHistory(): Promise<ExamHistoryItem[]> {
     try {
       const qRef = collection(db, EXAM_HISTORY_COLLECTION);
-      const q = query(qRef, orderBy("timestamp", "desc"), limit(200));
+      const q = query(qRef, orderBy("timestamp", "desc"), limit(500));
       const snap = await getDocs(q).catch(async () => {
         // Fallback without orderBy in case index is pending
-        return await getDocs(qRef);
+        return await getDocs(query(qRef, limit(500)));
       });
 
       const items: ExamHistoryItem[] = [];

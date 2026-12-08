@@ -22,6 +22,7 @@ import QuestionInputForm from "./components/QuestionInputForm";
 import QuestionResultView from "./components/QuestionResultView";
 import SolvedHistoryList from "./components/SolvedHistoryList";
 import IC3QuestionBank from "./components/IC3QuestionBank";
+import LeaderboardPage from "./components/LeaderboardPage";
 import ProgramSelectMenu from "./components/ProgramSelectMenu";
 import LanguageSelectMenu, { StudyLanguage } from "./components/LanguageSelectMenu";
 import AuthPage from "./components/AuthPage";
@@ -169,6 +170,8 @@ export default function App() {
   const [selectedProgram, setSelectedProgram] = useState<"gs6" | "spark" | null>(null);
   const [selectedLanguage, setSelectedLanguage] = useState<StudyLanguage | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<string | null>(null);
+  const [showLeaderboard, setShowLeaderboard] = useState(false);
+  const [leaderboardInitialSubset, setLeaderboardInitialSubset] = useState<string | null>(null);
   const [showUserChangePassword, setShowUserChangePassword] = useState(false);
   const [userToast, setUserToast] = useState<string | null>(null);
   const [lampColor, setLampColor] = useState<LampColor>(() => getStoredLampColor());
@@ -211,6 +214,8 @@ export default function App() {
     setSelectedProgram(null);
     setSelectedLanguage(null);
     setSelectedLevel(null);
+    setShowLeaderboard(false);
+    setLeaderboardInitialSubset(null);
     localStorage.removeItem("student_program_ic3");
     localStorage.removeItem("student_language_ic3");
     localStorage.removeItem("student_level_ic3");
@@ -222,6 +227,8 @@ export default function App() {
     setSelectedLanguage(null);
     localStorage.removeItem("student_language_ic3");
     setSelectedLevel(null);
+    setShowLeaderboard(false);
+    setLeaderboardInitialSubset(null);
     localStorage.removeItem("student_level_ic3");
   };
 
@@ -229,6 +236,8 @@ export default function App() {
     setSelectedLanguage(language);
     localStorage.setItem("student_language_ic3", language);
     setSelectedLevel(null);
+    setShowLeaderboard(false);
+    setLeaderboardInitialSubset(null);
     localStorage.removeItem("student_level_ic3");
   };
 
@@ -238,6 +247,8 @@ export default function App() {
     setSelectedLanguage(null);
     localStorage.removeItem("student_language_ic3");
     setSelectedLevel(null);
+    setShowLeaderboard(false);
+    setLeaderboardInitialSubset(null);
     localStorage.removeItem("student_level_ic3");
   };
 
@@ -245,6 +256,8 @@ export default function App() {
     setSelectedLanguage(null);
     localStorage.removeItem("student_language_ic3");
     setSelectedLevel(null);
+    setShowLeaderboard(false);
+    setLeaderboardInitialSubset(null);
     localStorage.removeItem("student_level_ic3");
   };
 
@@ -254,6 +267,8 @@ export default function App() {
     setSelectedProgram(null);
     setSelectedLanguage(null);
     setSelectedLevel(null);
+    setShowLeaderboard(false);
+    setLeaderboardInitialSubset(null);
     localStorage.removeItem("student_program_ic3");
     localStorage.removeItem("student_language_ic3");
     localStorage.removeItem("student_level_ic3");
@@ -749,7 +764,13 @@ export default function App() {
             onSwitchLanguage={handleSwitchLanguage}
             onSwitchLevel={() => {
               setSelectedLevel(null);
+              setShowLeaderboard(false);
+              setLeaderboardInitialSubset(null);
               localStorage.removeItem("student_level_ic3");
+            }}
+            onOpenLeaderboard={() => {
+              setLeaderboardInitialSubset(null);
+              setShowLeaderboard(true);
             }}
             onChangePassword={() => setShowUserChangePassword(true)}
             onOpenAdmin={currentUser.role === "admin" ? () => setCurrentView("admin") : undefined}
@@ -762,32 +783,52 @@ export default function App() {
       <main className="app-main inner-foreground flex-1 overflow-y-auto py-6 px-4 md:px-8">
         <div className="max-w-7xl mx-auto w-full space-y-6">
           
-          {/* 1. Main Focused Question Bank Display - Expanded */}
+          {/* 1. Main Focused Question Bank or Leaderboard Display */}
           {selectedLevel && (
             <div className="shadow-[0_26px_65px_rgba(0,0,0,0.55)] rounded-2xl overflow-hidden bg-[#12161c]/75 backdrop-blur-2xl border border-white/12">
-              <IC3QuestionBank 
-                selectedLevel={selectedLevel}
-                selectedProgram={selectedProgram || "gs6"}
-                selectedLanguage={selectedLanguage}
-                currentUser={currentUser}
-                customQuestions={customQuestions}
-                onOpenAdminDashboard={currentUser.role === "admin" ? () => setCurrentView("admin") : undefined}
-                onSwitchProgram={handleSwitchProgram}
-                onSwitchLanguage={handleSwitchLanguage}
-                onSwitchLevel={() => {
-                  setSelectedLevel(null);
-                  localStorage.removeItem("student_level_ic3");
-                }}
-                onSelectQuestionToSolve={(data) => {
-                  handleSolve({
-                    questionText: data.questionText || data.question || "",
-                    questionType: data.questionType,
-                    image: data.image,
-                    options: (data.options || []).map((o) => (typeof o === "string" ? o : `${o.key}. ${o.text}`))
-                  });
-                }}
-                isLoading={isLoading}
-              />
+              {showLeaderboard ? (
+                <LeaderboardPage
+                  currentUser={currentUser}
+                  selectedProgram={selectedProgram || "gs6"}
+                  selectedLanguage={selectedLanguage}
+                  selectedLevel={selectedLevel}
+                  initialSubset={leaderboardInitialSubset}
+                  onBack={() => {
+                    setShowLeaderboard(false);
+                    setLeaderboardInitialSubset(null);
+                  }}
+                />
+              ) : (
+                <IC3QuestionBank 
+                  selectedLevel={selectedLevel}
+                  selectedProgram={selectedProgram || "gs6"}
+                  selectedLanguage={selectedLanguage}
+                  currentUser={currentUser}
+                  customQuestions={customQuestions}
+                  onOpenAdminDashboard={currentUser.role === "admin" ? () => setCurrentView("admin") : undefined}
+                  onSwitchProgram={handleSwitchProgram}
+                  onSwitchLanguage={handleSwitchLanguage}
+                  onSwitchLevel={() => {
+                    setSelectedLevel(null);
+                    setShowLeaderboard(false);
+                    setLeaderboardInitialSubset(null);
+                    localStorage.removeItem("student_level_ic3");
+                  }}
+                  onOpenLeaderboard={(subset) => {
+                    setLeaderboardInitialSubset(subset || null);
+                    setShowLeaderboard(true);
+                  }}
+                  onSelectQuestionToSolve={(data) => {
+                    handleSolve({
+                      questionText: data.questionText || data.question || "",
+                      questionType: data.questionType,
+                      image: data.image,
+                      options: (data.options || []).map((o) => (typeof o === "string" ? o : `${o.key}. ${o.text}`))
+                    });
+                  }}
+                  isLoading={isLoading}
+                />
+              )}
             </div>
           )}
 

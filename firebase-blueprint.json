@@ -47,6 +47,8 @@
         "studentName": { "type": "string" },
         "className": { "type": "string" },
         "school": { "type": "string" },
+        "program": { "type": "string" },
+        "language": { "type": "string" },
         "level": { "type": "string" },
         "subset": { "type": "string" },
         "mode": { "type": "string" },

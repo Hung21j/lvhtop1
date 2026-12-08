@@ -28,7 +28,8 @@ import {
   ChevronDown,
   LayoutGrid,
   ZoomIn,
-  Image as ImageIcon
+  Image as ImageIcon,
+  Trophy
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
@@ -50,6 +51,7 @@ interface IC3QuestionBankProps {
   onSwitchProgram?: () => void;
   onSwitchLanguage?: () => void;
   onSwitchLevel?: () => void;
+  onOpenLeaderboard?: (initialSubset?: string | null) => void;
 }
 
 interface SubsetConfig {
@@ -88,7 +90,8 @@ export default function IC3QuestionBank({
   onOpenAdminDashboard,
   onSwitchProgram,
   onSwitchLanguage,
-  onSwitchLevel
+  onSwitchLevel,
+  onOpenLeaderboard
 }: IC3QuestionBankProps) {
   // Determine if this session is IC3 Spark or IC3 GS6
   const isSpark = selectedProgram === "spark" || selectedLevel.toLowerCase().includes("spark");
@@ -812,6 +815,8 @@ export default function IC3QuestionBank({
         studentName: currentUser.name,
         className: currentUser.className,
         school: currentUser.school,
+        program: isSpark ? "spark" : "gs6",
+        language: selectedLanguage,
         level: selectedLevel,
         subset: selectedSubSet === "exam" ? "Thi thử" : (selectedSubSet || "ALL"),
         mode: "training",
@@ -866,6 +871,8 @@ export default function IC3QuestionBank({
         studentName: currentUser.name,
         className: currentUser.className,
         school: currentUser.school,
+        program: isSpark ? "spark" : "gs6",
+        language: selectedLanguage,
         level: selectedLevel,
         subset: selectedSubSet === "exam" ? "Thi thử" : (selectedSubSet || "ALL"),
         mode: "testing",
@@ -941,6 +948,17 @@ export default function IC3QuestionBank({
           
           {/* Dynamic state widgets */}
           <div className="flex items-center gap-2 flex-wrap">
+            {appMode === "menu" && onOpenLeaderboard && (
+              <button
+                type="button"
+                onClick={() => onOpenLeaderboard(null)}
+                className="flex items-center gap-2 px-3.5 py-2 rounded-xl border border-[var(--lamp-accent)]/45 bg-[var(--lamp-focus-glow)] hover:bg-[var(--lamp-accent)]/25 text-[var(--lamp-glow)] hover:text-white text-xs font-black uppercase font-mono transition active:scale-95 cursor-pointer shadow-xs min-h-[40px]"
+                title="Xem bảng xếp hạng theo từng subset"
+              >
+                <Trophy className="w-4 h-4 text-[var(--lamp-accent)] shrink-0" />
+                <span>Bảng xếp hạng</span>
+              </button>
+            )}
 
             {/* Running timer stopwatch */}
             {isTimerActive && (
@@ -2322,6 +2340,17 @@ export default function IC3QuestionBank({
                     <RefreshCw className="w-4 h-4 animate-spin-slow" />
                     Thi lại đề này
                   </button>
+
+                  {onOpenLeaderboard && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenLeaderboard(selectedSubSet)}
+                      className="text-xs md:text-sm font-black uppercase font-mono px-5 py-2.5 rounded-xl border border-amber-400/45 bg-amber-500/15 text-amber-200 hover:bg-amber-500/25 flex items-center gap-2 shadow-xs transition active:scale-95 cursor-pointer"
+                    >
+                      <Trophy className="w-4 h-4 text-amber-300" />
+                      Bảng xếp hạng
+                    </button>
+                  )}
 
                   <button
                     type="button"

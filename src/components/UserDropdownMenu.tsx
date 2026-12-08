@@ -7,7 +7,8 @@ import {
   LogOut,
   GraduationCap,
   Palette,
-  Languages
+  Languages,
+  Trophy
 } from "lucide-react";
 import { User } from "../types";
 import { LampColor, LAMP_COLOR_OPTIONS } from "../utils/lampTheme";
@@ -22,6 +23,7 @@ interface UserDropdownMenuProps {
   onSwitchProgram: () => void;
   onSwitchLanguage?: () => void;
   onSwitchLevel?: () => void;
+  onOpenLeaderboard?: () => void;
   onChangePassword: () => void;
   onOpenAdmin?: () => void;
   onLogout: () => void;
@@ -38,6 +40,7 @@ export const UserDropdownMenu: React.FC<UserDropdownMenuProps> = ({
   onSwitchProgram,
   onSwitchLanguage,
   onSwitchLevel,
+  onOpenLeaderboard,
   onChangePassword,
   onOpenAdmin,
   onLogout
@@ -262,6 +265,26 @@ export const UserDropdownMenu: React.FC<UserDropdownMenuProps> = ({
                   <div className="leading-tight">
                     <div className="font-black text-white">Đổi Level</div>
                     <div className="text-[10px] text-slate-400 font-sans">Chuyển sang Level khác</div>
+                  </div>
+                </button>
+              )}
+
+              {/* 2b. Bảng xếp hạng */}
+              {selectedLevel && onOpenLeaderboard && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsOpen(false);
+                    onOpenLeaderboard();
+                  }}
+                  className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold font-mono text-slate-200 hover:bg-white/[0.08] transition text-left cursor-pointer active:scale-98"
+                >
+                  <div className="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-300 flex items-center justify-center shrink-0 border border-amber-400/30">
+                    <Trophy className="w-4 h-4" />
+                  </div>
+                  <div className="leading-tight">
+                    <div className="font-black text-white">Bảng xếp hạng</div>
+                    <div className="text-[10px] text-slate-400 font-sans">Top làm đúng &amp; nhanh nhất mỗi đề</div>
                   </div>
                 </button>
               )}
