@@ -1082,6 +1082,7 @@ export const GS6_LEVEL3_EN: IC3Question[] = [
     questionNumber: 29,
     type: "multiple_choice",
     text: "You need to find out which version of Windows your computer is running. In which area of the Settings window should you do this?",
+    image: "/images/lv3-ot1-29.png",
     options: [
       { key: "A", text: "System" },
       { key: "B", text: "Devices" },

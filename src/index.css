@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@400..700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -1106,5 +1106,409 @@ textarea {
   transform: scale(1.18);
   border-color: #ffffff;
   box-shadow: 0 0 12px var(--dot-color);
+}
+
+/* ================= Matrix Sweeping-Grid Auth Theme (5 Colors) ================= */
+.matrix-auth-root,
+.matrix-auth-root[data-color="amber"] {
+  --matrix-accent: #ffab3d;
+  --matrix-accent-dark: #d48b28;
+  --matrix-glow: rgba(255, 171, 61, 0.36);
+  --matrix-soft-bg: rgba(255, 171, 61, 0.14);
+}
+
+.matrix-auth-root[data-color="cyan"] {
+  --matrix-accent: #00f0ff;
+  --matrix-accent-dark: #00a8b5;
+  --matrix-glow: rgba(0, 240, 255, 0.36);
+  --matrix-soft-bg: rgba(0, 240, 255, 0.14);
+}
+
+.matrix-auth-root[data-color="rose"] {
+  --matrix-accent: #ff3385;
+  --matrix-accent-dark: #c4185d;
+  --matrix-glow: rgba(255, 51, 133, 0.38);
+  --matrix-soft-bg: rgba(255, 51, 133, 0.14);
+}
+
+.matrix-auth-root[data-color="mint"] {
+  --matrix-accent: #00e676;
+  --matrix-accent-dark: #00a152;
+  --matrix-glow: rgba(0, 230, 118, 0.36);
+  --matrix-soft-bg: rgba(0, 230, 118, 0.14);
+}
+
+.matrix-auth-root[data-color="moonlight"] {
+  --matrix-accent: #d8e5ff;
+  --matrix-accent-dark: #8ca8db;
+  --matrix-glow: rgba(216, 229, 255, 0.36);
+  --matrix-soft-bg: rgba(216, 229, 255, 0.15);
+}
+
+.matrix-auth-root {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 68px 16px 32px;
+  overflow-x: hidden;
+  font-family: "Quicksand", "Plus Jakarta Sans", sans-serif;
+}
+
+.matrix-auth-root .matrix-bg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 2px;
+  flex-wrap: wrap;
+  overflow: hidden;
+  background: #000;
+  z-index: 1;
+}
+
+.matrix-auth-root .matrix-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#000, var(--matrix-accent), #000);
+  animation: matrix-sweep 5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes matrix-sweep {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .matrix-auth-root .matrix-bg::before {
+    animation: none;
+    opacity: 0.35;
+  }
+}
+
+.matrix-auth-root .matrix-tile {
+  position: relative;
+  display: block;
+  width: calc(6.25vw - 2px);
+  height: calc(6.25vw - 2px);
+  background: #181818;
+  z-index: 2;
+  transition: background-color 1.5s ease;
+}
+
+.matrix-auth-root .matrix-tile:hover {
+  background: var(--matrix-accent);
+  transition: background-color 0s;
+}
+
+@media (max-width: 900px) {
+  .matrix-auth-root .matrix-tile {
+    width: calc(10vw - 2px);
+    height: calc(10vw - 2px);
+  }
+}
+
+@media (max-width: 600px) {
+  .matrix-auth-root .matrix-tile {
+    width: calc(16.666vw - 2px);
+    height: calc(16.666vw - 2px);
+  }
+}
+
+.matrix-auth-root .matrix-color-bar {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  background: rgba(24, 24, 24, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+.matrix-auth-root .matrix-color-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.matrix-auth-root .matrix-color-dot[data-color="amber"] { background: #ffab3d; --dot-c: #ffab3d; }
+.matrix-auth-root .matrix-color-dot[data-color="cyan"] { background: #00f0ff; --dot-c: #00f0ff; }
+.matrix-auth-root .matrix-color-dot[data-color="rose"] { background: #ff3385; --dot-c: #ff3385; }
+.matrix-auth-root .matrix-color-dot[data-color="mint"] { background: #00e676; --dot-c: #00e676; }
+.matrix-auth-root .matrix-color-dot[data-color="moonlight"] { background: #d8e5ff; --dot-c: #d8e5ff; }
+
+.matrix-auth-root .matrix-color-dot:hover {
+  transform: scale(1.16);
+  box-shadow: 0 0 12px var(--dot-c);
+}
+
+.matrix-auth-root .matrix-color-dot.active {
+  transform: scale(1.16);
+  border-color: #ffffff;
+  box-shadow: 0 0 14px var(--dot-c);
+}
+
+.matrix-auth-root .matrix-signin-card {
+  position: relative;
+  z-index: 1000;
+  width: 100%;
+  max-width: 440px;
+  background: #222;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 36px 32px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.9);
+}
+
+.matrix-auth-root .matrix-title {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--matrix-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-shadow: 0 0 18px var(--matrix-glow);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.matrix-auth-root .matrix-subtitle {
+  font-size: 0.85rem;
+  color: #a3a3a3;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.matrix-auth-root .matrix-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  background: #181818;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 22px 0 20px;
+}
+
+.matrix-auth-root .matrix-tab {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #a3a3a3;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.matrix-auth-root .matrix-tab:hover {
+  color: #ffffff;
+}
+
+.matrix-auth-root .matrix-tab.active {
+  background: var(--matrix-accent);
+  color: #000000;
+  box-shadow: 0 4px 14px var(--matrix-glow);
+}
+
+.matrix-auth-root .matrix-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.matrix-auth-root .matrix-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.matrix-auth-root .matrix-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #d4d4d4;
+}
+
+.matrix-auth-root .matrix-accent-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--matrix-accent);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 2px 4px;
+  transition: opacity 0.2s ease;
+}
+
+.matrix-auth-root .matrix-accent-link:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.matrix-auth-root .matrix-accent-link:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.matrix-auth-root .matrix-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.matrix-auth-root .matrix-input-icon {
+  position: absolute;
+  left: 12px;
+  width: 16px;
+  height: 16px;
+  color: #9ca3af;
+  pointer-events: none;
+  transition: color 0.2s ease;
+}
+
+.matrix-auth-root .matrix-input-wrap:focus-within .matrix-input-icon {
+  color: var(--matrix-accent);
+}
+
+.matrix-auth-root .matrix-control {
+  width: 100%;
+  min-height: 44px;
+  background: #333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  outline: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.94rem;
+  padding: 10px 38px 10px 38px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  appearance: none;
+}
+
+.matrix-auth-root .matrix-control::placeholder {
+  color: #8f959e;
+}
+
+.matrix-auth-root .matrix-control:focus {
+  border-color: var(--matrix-accent);
+  box-shadow: 0 0 0 2px var(--matrix-soft-bg);
+  background: #3a3a3a;
+}
+
+.matrix-auth-root .matrix-control:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.matrix-auth-root .matrix-control option {
+  background: #222;
+  color: #fff;
+}
+
+.matrix-auth-root .matrix-chevron,
+.matrix-auth-root .matrix-eye-btn {
+  position: absolute;
+  right: 10px;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.matrix-auth-root .matrix-chevron {
+  pointer-events: none;
+}
+
+.matrix-auth-root .matrix-eye-btn {
+  background: transparent;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.matrix-auth-root .matrix-eye-btn:hover:not(:disabled) {
+  color: var(--matrix-accent);
+}
+
+.matrix-auth-root .matrix-submit-btn {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 6px;
+  padding: 11px 16px;
+  border-radius: 4px;
+  border: none;
+  background: var(--matrix-accent);
+  color: #000000;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease, background-color 0.25s ease;
+}
+
+.matrix-auth-root .matrix-submit-btn:hover:not(:disabled) {
+  box-shadow: 0 0 20px var(--matrix-glow);
+  filter: brightness(1.06);
+}
+
+.matrix-auth-root .matrix-submit-btn:active:not(:disabled) {
+  opacity: 0.72;
+  transform: scale(0.99);
+}
+
+.matrix-auth-root .matrix-submit-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .matrix-auth-root {
+    padding: 64px 12px 24px;
+  }
+
+  .matrix-auth-root .matrix-signin-card {
+    padding: 28px 20px;
+  }
+
+  .matrix-auth-root .matrix-title {
+    font-size: 1.4rem;
+  }
 }
 
