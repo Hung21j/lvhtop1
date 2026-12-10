@@ -2502,8 +2502,21 @@ export const SPARK_LEVEL2: IC3Question[] = [
     ],
     correctKeys: ["B", "C", "D", "F"]
   },
-
-
+  {
+    id: "spark-l2-ot5-16",
+    levelId: "spark-level-2",
+    program: "spark",
+    subsetId: "OT5",
+    questionNumber: 16,
+    type: "yes_no",
+    text: "Với mỗi câu phát biểu về việc xem màn hình lâu, chọn Đúng hoặc Sai",
+    statements: [
+      { text: "Khô mắt", correct: "True" },
+      { text: "Mỏi cổ", correct: "True" },
+      { text: "Mỏi mắt", correct: "True" },
+    ]
+  },
+  
   {
     id: "spark-l2-gm1-01",
     levelId: "spark-level-2",
