@@ -2,7 +2,649 @@ import { IC3Question } from "./ic3Questions";
 
 export const GS6_LEVEL3: IC3Question[] = [
 
+// Dữ liệu câu hỏi Level 3 — LV3_GM2 (id: "lv3-gm2-01" -> "lv3-gm2-40", language: "vi", levelId: "level-3", subsetId: "GM2")
+
+  {
+    id: "lv3-gm2-01",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 1,
+    type: "matching",
+    text: "Bạn có một lượng lớn dữ liệu thô để chia sẻ với khách hàng. Bạn quyết định tạo một bản trình bày trực quan. Hoàn thành các câu bằng cách chọn tùy chọn đúng từ mỗi danh sách thả xuống.",
+    pairs: [
+      { left: "Hiển thị một so sánh xếp hạng dữ liệu", right: "Bar chart" },
+      { left: "Tóm tắt các phép đo chính xác", right: "Table" },
+      { left: "Hiển thị các thay đổi hoặc xu hướng trong dữ liệu theo thời gian", right: "Line chart" },
+      { left: "Hiển thị mối quan hệ của các phần dữ liệu với một tổng thể", right: "Pie chart" }
+    ]
+  },
+  {
+    id: "lv3-gm2-02",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 2,
+    type: "matching",
+    text: "Khi chọn cách tốt nhất để phân phối thông tin, bạn nên xem xét đối tượng và hình thức truyền thông có sẵn. Hoàn thành các câu bằng cách chọn tùy chọn đúng từ mỗi danh sách thả xuống.",
+    pairs: [
+      { left: "Chia sẻ lý thuyết dưới dạng podcast", right: "Audio" },
+      { left: "Gửi phiếu giảm giá đợt giảm giá dịp lễ cho khách hàng thân thiết", right: "Email" },
+      { left: "Quảng bá album Giáng sinh và tiếp cận nhiều người đăng ký mới bằng cách giới thiệu một vài bài hát", right: "Social Media" },
+      { left: "Phân phát hướng dẫn bài tập thể dục kéo dài khoảng 30 phút cho khách hàng", right: "Video" }
+    ]
+  },
+  {
+    id: "lv3-gm2-03",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 3,
+    type: "yes_no",
+    text: "Xác định xem các thiết bị kỹ thuật số có đáp ứng các yêu cầu hay không. Chọn Đúng (Yes) nếu thiết bị đáp ứng các yêu cầu hoặc Sai (No) nếu không đáp ứng.",
+    statements: [
+      { text: "Điện thoại thông minh có khả năng kiểm tra email, gửi tin nhắn và nhận cuộc gọi thoại mà không cần Wi-Fi.", correct: "True" },
+      { text: "Một máy tính bảng là đủ để hợp nhất và chỉnh sửa các video lớn trên trang web của khách hàng của bạn.", correct: "False" },
+      { text: "Máy tính xách tay có thể di động để sử dụng trong lớp học, hỗ trợ truy cập vào đám mây và chạy hầu hết các ứng dụng văn phòng.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-04",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 4,
+    type: "yes_no",
+    text: "Một trách nhiệm của việc trở thành một công dân kỹ thuật số tốt là báo cáo hành vi nguy hiểm, bất hợp pháp hoặc có hại. Chọn Đúng (Yes) nếu hành vi nguy hiểm, bất hợp pháp hoặc có hại hoặc Sai (No) nếu không.",
+    statements: [
+      { text: "Sau khi lướt qua một vài trang web chơi game, một trang bật lên trên màn hình máy tính của bạn yêu cầu thanh toán để giải phóng máy tính của bạn.", correct: "True" },
+      { text: "Yêu cầu bạn phải tạo một tài khoản để truy cập các chương trình giảm giá đặc biệt trên trang web sản phẩm. Tài khoản muốn tên, địa chỉ, điện thoại và ngày sinh của bạn.", correct: "False" },
+      { text: "Tạo nhiều hồ sơ trên một trang mạng xã hội - một hồ sơ cho mục đích cá nhân của bạn và một hồ sơ cho mục đích kinh doanh.", correct: "False" },
+      { text: "Bạn nhận được một email thông báo rằng tài khoản ngân hàng của bạn đã bị xâm phạm và hướng dẫn bạn nhấp vào một liên kết trong email để đăng nhập và chứng minh đó là tài khoản của bạn.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-05",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 5,
+    type: "yes_no",
+    text: "Bạn đang cố gắng thiết kế một yêu cầu tìm kiếm hiệu quả. Bạn nhận ra rằng trước tiên bạn phải bắt đầu với công cụ tìm kiếm chính xác. Chọn Đúng (Yes) nếu công cụ tìm kiếm sẽ trả về kết quả mong muốn hoặc Sai (No) nếu trả về kết quả không mong muốn.",
+    statements: [
+      { text: "Shazam có thể xác định tên của một bài hát.", correct: "True" },
+      { text: "TinEye có thể báo cáo lần xuất hiện đầu tiên của một hình ảnh trực tuyến.", correct: "True" },
+      { text: "Google xác minh các bài đăng tin tức giả mạo hoặc gây hiểu lầm.", correct: "False" },
+      { text: "Shodan cho phép bạn tìm kiếm SmartTV, nhà máy điện, tủ lạnh bất kỳ loại thiết bị IoT nào được kết nối với Internet.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-06",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 6,
+    type: "yes_no",
+    text: "Để truyền đạt kết quả của các tập dữ liệu, sẽ hữu ích khi hiển thị chúng một cách trực quan. Xác định dạng trực quan thích hợp để thể hiện tập dữ liệu được mô tả. Chọn Đúng (Yes) nếu dạng trực quan phù hợp hoặc Sai (No) nếu không.",
+    statements: [
+      { text: "Một Bảng sẽ là tốt nhất để minh họa các mối quan hệ đơn giản giữa một phần và toàn bộ trong một tập dữ liệu nhỏ.", correct: "False" },
+      { text: "Để hiển thị các xu hướng thay đổi theo thời gian, bạn nên sử dụng Biểu đồ đường.", correct: "True" },
+      { text: "Hiển thị khối lượng bán của các sản phẩm khác nhau có thể được biểu diễn bằng Biểu đồ cột.", correct: "True" },
+      { text: "Hiển thị thứ hạng so sánh của dữ liệu, có thể được biểu diễn bằng Biểu đồ thanh.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-07",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 7,
+    type: "yes_no",
+    text: "Một nhóm sinh viên đại học đang tạo nội dung cho một trang web. Người hướng dẫn của họ đã khuyên họ, điều quan trọng là họ phải tuân theo các tiêu chuẩn trợ năng để sử dụng phông chữ. Chọn Đúng (Yes) nếu hành động được nêu tuân theo các tiêu chuẩn trợ năng hoặc Sai (No) nếu không được tuân thủ.",
+    statements: [
+      { text: "Nên sử dụng phông chữ Serif vì chúng dễ đọc nhất trên mạng.", correct: "False" },
+      { text: "Kích thước phông chữ nội dung văn bản phải từ 15-25px.", correct: "True" },
+      { text: "Độ dài tối ưu của một dòng văn bản là 45-90 ký tự. Chiều rộng lý tưởng là 66 ký tự.", correct: "True" },
+      { text: "Khoảng trắng giữa tiêu đề và nội dung văn bản phải nằm trong khoảng 15-30px.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-08",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 8,
+    type: "yes_no",
+    text: "Bạn đang chuẩn bị chạy thử nghiệm trên nguyên mẫu của một trang web mới. Mục tiêu nghiên cứu tốt để thử nghiệm với nguyên mẫu là gì? Đối với mỗi câu trả lời, hãy chọn Đúng (Yes) nếu đó là một mục tiêu/câu hỏi nghiên cứu tốt để thử nghiệm hoặc Sai (No) nếu không phải.",
+    statements: [
+      { text: "Tôi muốn kiểm tra điều hướng thông qua trang web của mình.", correct: "True" },
+      { text: "Tôi muốn thử nghiệm nguyên mẫu (prototype) của mình.", correct: "False" },
+      { text: "Tôi muốn kiểm tra xem người dùng có thể tìm thấy các sản phẩm cụ thể hay không.", correct: "True" },
+      { text: "Tôi muốn kiểm tra xem người dùng nguyên mẫu thích phiên bản nào hơn.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-09",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 9,
+    type: "yes_no",
+    text: "Giáo viên khoa học của bạn đã sắp xếp một chuyến đi thực tế kỹ thuật số để thăm một bể cá. Hướng dẫn viên tại thủy cung sẽ tổ chức một cuộc thảo luận trực tiếp với lớp học của bạn bằng cách sử dụng Zoom, Microsoft Teams hoặc một phần mềm hội nghị truyền hình tương tự. Bạn nên sử dụng những chiến lược nào để làm rõ những điểm mơ hồ trong hình thức giao tiếp này? Đối với mỗi câu trả lời, hãy chọn Đúng (Yes) nếu nó sẽ giúp làm rõ những điều không rõ ràng trong hình thức giao tiếp này hoặc Sai (No) nếu không giúp làm rõ.",
+    statements: [
+      { text: "Bật webcam của bạn và tập trung vào màn hình của bạn để người nói, bạn cùng lớp và giáo viên của bạn có thể thấy rằng bạn đang chú ý.", correct: "True" },
+      { text: "Sử dụng biểu tượng \"Raise Hand\" khi bạn cần đặt câu hỏi.", correct: "True" },
+      { text: "Bật tiếng micrô của bạn khi bạn được gọi để thảo luận.", correct: "True" },
+      { text: "Sử dụng tính năng trò chuyện riêng tư để thăm hỏi các sinh viên khác trong khi diễn giả đang trình bày.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-10",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 10,
+    type: "yes_no",
+    text: "Thông lệ phổ biến tại hầu hết các hội nghị là không đặt câu hỏi cho các diễn giả chính trong khi thuyết trình trước một khán giả có quy mô khán phòng lớn. Những diễn giả này phải dựa vào các phương pháp khác để điều chỉnh và tùy chỉnh thông điệp của họ dựa trên phản hồi của khán giả. Đối với mỗi phương pháp, hãy chọn Đúng (Yes) nếu nó sẽ giúp điều chỉnh thông điệp của người nói và Sai (No) nếu không.",
+    statements: [
+      { text: "Quan sát khán giả để biết ngôn ngữ cơ thể tích cực và tiêu cực.", correct: "True" },
+      { text: "Phân phối bản đánh giá sau bài thuyết trình cho khán giả và gửi các ghi chú làm rõ qua email cho họ vài ngày sau đó.", correct: "True" },
+      { text: "Đo lường doanh số bán sản phẩm sau mỗi lần thuyết trình.", correct: "False" },
+      { text: "Quan sát xem có bao nhiêu khán giả ở lại sau đó.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-11",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 11,
+    type: "yes_no",
+    text: "Bạn là sinh viên mới tốt nghiệp tại một trường đại học. Một trong những trách nhiệm của bạn là dạy kèm cho sinh viên đăng ký các khóa học Giao tiếp Kinh doanh năm đầu tiên. Kỳ thi giữa kỳ đang đến gần và bạn đang ôn tập các chủ đề với một nhóm 30 sinh viên. Bạn nhận thấy hầu hết các sinh viên đều nhầm lẫn về thông tin bạn đang trình bày. Bạn nhận ra rằng bạn phải tham gia với họ theo những cách để mở rộng sự hiểu biết và học hỏi lẫn nhau. Đối với mỗi lần tương tác, hãy chọn Đúng (Yes) nếu nó sẽ mở rộng sự hiểu biết và học hỏi lẫn nhau hoặc Sai (No) nếu không.",
+    statements: [
+      { text: "Phân tích các câu hỏi bài tập của học sinh.", correct: "True" },
+      { text: "Xác định khu vực nhầm lẫn và giải thích nó theo cách khác.", correct: "True" },
+      { text: "Hỏi học sinh nếu họ có bất kỳ câu hỏi nào.", correct: "True" },
+      { text: "Xem lại tất cả các chủ đề một lần nữa.", correct: "False" },
+      { text: "Cung cấp tài liệu phát các thuật ngữ và định nghĩa kinh doanh cơ bản.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-12",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 12,
+    type: "yes_no",
+    text: "Người sử dụng lao động mới của bạn đã chỉ định bạn vào một nhóm dự án. Bạn muốn tạo ấn tượng tốt bằng cách đóng góp xây dựng cho nhóm. Đối với mỗi tuyên bố, hãy chọn Đúng (Yes) nếu đó là đóng góp mang tính xây dựng hoặc Sai (No) nếu không phải là đóng góp xây dựng.",
+    statements: [
+      { text: "Yêu cầu nhóm xác minh sự hiểu biết của bạn về mục tiêu dự án và các bước để đạt được mục tiêu đó.", correct: "True" },
+      { text: "Hỏi nhà tuyển dụng của bạn xem họ muốn bạn đóng góp như thế nào vào thành công của nhóm.", correct: "True" },
+      { text: "Lập tức lên tiếng và ngắt lời bất kỳ thành viên nào trong nhóm trình bày ý tưởng mà bạn không đồng ý.", correct: "False" },
+      { text: "Giải thích với nhóm rằng công việc, quyết định và nỗ lực của bạn sẽ không ảnh hưởng đến nhóm.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-13",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 13,
+    type: "multiple_choice",
+    text: "Trình duyệt bạn sử dụng là Chrome. Bạn muốn thêm một tiện ích mở rộng sẽ tự động hiển thị các trang web tiếng Tây Ban Nha bằng tiếng Anh. Tiện ích mở rộng nào sẽ cho phép trình duyệt Chrome hiển thị các trang web tiếng Tây Ban Nha bằng tiếng Anh?",
+    options: [
+      { key: "A", text: "Read-a-Loud" },
+      { key: "B", text: "Dark Reader" },
+      { key: "C", text: "Google Translate" },
+      { key: "D", text: "Screencastify" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm2-14",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 14,
+    type: "multiple_choice",
+    text: "Bạn đang đi du lịch và điện thoại thông minh của bạn đã không nhận được tin nhắn văn bản trong vài giờ qua, nhưng một người bạn vừa gọi và nói với bạn rằng cô ấy đã gửi một số tin nhắn. Bây giờ điện thoại của bạn không thực hiện cuộc gọi đi. Bước khắc phục sự cố đầu tiên bạn nên thực hiện với điện thoại thông minh của mình là gì?",
+    options: [
+      { key: "A", text: "Tắt và bật lại điện thoại của bạn" },
+      { key: "B", text: "Thực hiện khôi phục cài đặt gốc (factory reset)" },
+      { key: "C", text: "Nếu bạn có thẻ SIM, hãy thay thế nó" },
+      { key: "D", text: "Gọi hỗ trợ kỹ thuật" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-15",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 15,
+    type: "multiple_choice",
+    text: "Những loại công việc sáng tạo nào Creative Commons không cấp phép?",
+    options: [
+      { key: "A", text: "Artwork" },
+      { key: "B", text: "Software" },
+      { key: "C", text: "Movies" },
+      { key: "D", text: "Music" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm2-16",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 16,
+    type: "multiple_choice",
+    text: "Điện thoại thông minh của bạn đã cài đặt Firefox, Google Chrome và nhãn hiệu trình duyệt của nhà sản xuất điện thoại của bạn. Hiện tại, tất cả các trang web đều mở trong trình duyệt của nhà sản xuất. Bạn muốn thay đổi cài đặt điện thoại để các trang web tự động mở trong FireFox. Trên điện thoại thông minh Android hoặc iPhone, bạn có thể thay đổi cài đặt kiểm soát trình duyệt mở tự động ở đâu?",
+    options: [
+      { key: "A", text: "Quản lý công việc (Task Manager)" },
+      { key: "B", text: "Trong cửa hàng ứng dụng trên điện thoại của bạn" },
+      { key: "C", text: "Thiết lập Email" },
+      { key: "D", text: "Trong cài đặt phần trình duyệt" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm2-17",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 17,
+    type: "multiple_choice",
+    text: "Một trong những hành động quan trọng nhất mà bạn có thể thực hiện để bảo vệ quyền riêng tư của mình sau khi duyệt Internet là gì?",
+    options: [
+      { key: "A", text: "Xóa cookie trình duyệt của bạn" },
+      { key: "B", text: "Sử dụng các trình duyệt khác nhau" },
+      { key: "C", text: "Sử dụng cùng một thông tin đăng nhập và mật khẩu cho nhiều trang web" },
+      { key: "D", text: "Hãy đăng nhập vào trang web cuối cùng bạn truy cập" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-18",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 18,
+    type: "multiple_choice",
+    text: "Cách tốt nhất để lưu trữ quyền riêng tư trực tuyến tại nơi làm việc của bạn là gì?",
+    options: [
+      { key: "A", text: "Xóa tất cả cookie sau khi thực hiện mua sắm cá nhân trên máy tính làm việc của bạn" },
+      { key: "B", text: "Đảm bảo rằng không ai nhìn thấy khi bạn lướt Internet" },
+      { key: "C", text: "Gửi email cá nhân bằng tài khoản công việc của bạn" },
+      { key: "D", text: "Không sử dụng thiết bị làm việc để làm bất cứ việc gì cá nhân" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm2-19",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 19,
+    type: "multiple_choice",
+    text: "Hai hành động nào có nhiều khả năng làm cho ai đó nhận thức được những tiến bộ công nghệ? (Chọn 2)",
+    options: [
+      { key: "A", text: "Xem phim được sản xuất bằng công nghệ" },
+      { key: "B", text: "Tham gia một số nhóm công nghệ trên mạng xã hội và đọc các bài đăng của họ" },
+      { key: "C", text: "Sử dụng thiết bị máy tính hàng ngày" },
+      { key: "D", text: "Đăng ký một nguồn cấp tin tức công nghệ" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-gm2-20",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Bạn đang tìm kiếm một trang web cơ sở dữ liệu việc làm cho các vị trí \"quản lý dự án\" làm việc với SQL. Nhưng, bạn không nói được tiếng Tây Ban Nha. Đầu tiên bạn chỉ nhập từ khóa \"người quản lý dự án\" sau đó nhận được quá nhiều kết quả không liên quan đến SQL hoặc các kỹ năng tiếng Tây Ban Nha bắt buộc. Bạn quyết định thu hẹp kết quả của mình bằng cách sử dụng tìm kiếm Boolean. Toán tử tìm kiếm Boolean nào sẽ phù hợp để trả về các vị trí quản lý dự án liên quan đến SQL, chứ không phải các kỹ năng ngôn ngữ Tây Ban Nha?",
+    options: [
+      { key: "A", text: "\"Project Manager\" AND NOT SQL AND Spanish" },
+      { key: "B", text: "\"Project Manager\" AND SQL AND Spanish" },
+      { key: "C", text: "\"Project Manager\" AND NOT (SQL OR Spanish)" },
+      { key: "D", text: "\"Project Manager\" AND SQL AND NOT Spanish" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm2-21",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 21,
+    type: "multiple_choice",
+    text: "Bộ phần mềm nào trong số những bộ phần mềm này sẽ tốt nhất để chụp và chỉnh sửa nội dung video, âm thanh và hình ảnh?",
+    options: [
+      { key: "A", text: "Adobe Creative Suite" },
+      { key: "B", text: "Microsoft Office" },
+      { key: "C", text: "Apple iWorks" },
+      { key: "D", text: "Google Docs" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-22",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 22,
+    type: "multiple_choice",
+    text: "Bạn cần tạo một loạt các sơ đồ tổ chức. Phần mềm kinh doanh nào sẽ giúp bạn nhanh chóng đưa ra các sơ đồ phân cấp?",
+    options: [
+      { key: "A", text: "Adobe Illustrator" },
+      { key: "B", text: "Intuit QuickBooks" },
+      { key: "C", text: "Microsoft PowerPoint" },
+      { key: "D", text: "Microsoft Excel" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm2-23",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Hai công cụ phần mềm nào sẽ tốt nhất để tạo sơ đồ? (Chọn hai)",
+    options: [
+      { key: "A", text: "SmartDraw" },
+      { key: "B", text: "Intuit QuickBooks" },
+      { key: "C", text: "Adobe Illustrator" },
+      { key: "D", text: "Microsoft Visio" },
+      { key: "E", text: "Affinity Designer" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-gm2-24",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Hai trường hợp nào sẽ tạo ra một phiên bản đám mây mới trong Google Docs? (Chọn 2)",
+    options: [
+      { key: "A", text: "Thêm nhận xét (comment) vào Google Doc" },
+      { key: "B", text: "Tải lên một tập tin mới" },
+      { key: "C", text: "Sao chép một thư mục" },
+      { key: "D", text: "Xem nội dung của một thư mục" },
+      { key: "E", text: "Tải xuống tập tin" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-gm2-25",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Kích thước tập tin nào yêu cầu nhiều dung lượng lưu trữ hơn?",
+    options: [
+      { key: "A", text: "128 megabytes (MB)" },
+      { key: "B", text: "4 petabytes (PB)" },
+      { key: "C", text: "32 gigabytes (GB)" },
+      { key: "D", text: "8 terabytes (TB)" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm2-26",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "Độ tương phản màu ảnh hưởng đến người khiếm thị như thế nào?",
+    options: [
+      { key: "A", text: "Cung cấp nhiều màu sắc giúp người khiếm thị tập trung dễ dàng hơn" },
+      { key: "B", text: "Độ tương phản màu không ảnh hưởng đến người khiếm thị" },
+      { key: "C", text: "Tăng độ tương phản giữa một đối tượng và nền của nó làm cho đối tượng dễ nhìn thấy hơn" },
+      { key: "D", text: "Tăng độ tương phản giữa một đối tượng và nền của nó làm cho đối tượng ít nhìn thấy hơn" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm2-27",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Ba hành động nào có thể cải thiện khả năng đọc? (Chọn ba)",
+    options: [
+      { key: "A", text: "Sử dụng nhiều màu chữ khác nhau" },
+      { key: "B", text: "Giữ độ dài dòng ngắn, khoảng 66 ký tự" },
+      { key: "C", text: "Sử dụng kích thước phông chữ từ 15-25px" },
+      { key: "D", text: "Pha trộn nhiều phông chữ màu đỏ và xanh lá cây" },
+      { key: "E", text: "Thêm hoặc xóa khoảng cách giữa các dòng" },
+      { key: "F", text: "Sử dụng các sắc thái nhẹ của văn bản" }
+    ],
+    correctKeys: ["B", "C", "E"]
+  },
+  {
+    id: "lv3-gm2-28",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Hai phần tử trang web nào thích hợp có thể yêu cầu sử dụng thuộc tính văn bản thay thế (alt text)? (Chọn hai)",
+    options: [
+      { key: "A", text: "URL dài (Lengthy URL)" },
+      { key: "B", text: "Chú thích (Caption)" },
+      { key: "C", text: "Chỉ mục (Index)" },
+      { key: "D", text: "Hình ảnh (Image)" },
+      { key: "E", text: "Mục lục (Table of Contents)" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-gm2-29",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Ba kim loại quý nào được tái chế từ rác thải điện tử? (Chọn ba)",
+    options: [
+      { key: "A", text: "Titanium" },
+      { key: "B", text: "Vàng (Gold)" },
+      { key: "C", text: "Đồng (Copper)" },
+      { key: "D", text: "Bạc (Silver)" },
+      { key: "E", text: "Sắt (Iron)" },
+      { key: "F", text: "Thiếc (Tin)" }
+    ],
+    correctKeys: ["B", "C", "D"]
+  },
+  {
+    id: "lv3-gm2-30",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Hai kỹ năng nào đang bị mất đi trong xã hội vì phụ thuộc vào công nghệ? (Chọn hai)",
+    options: [
+      { key: "A", text: "Khéo léo (Dexterity)" },
+      { key: "B", text: "Điều hướng bản đồ (Map navigation)" },
+      { key: "C", text: "Tổ chức (Organization)" },
+      { key: "D", text: "Nhận thức sâu sắc (Depth perception)" },
+      { key: "E", text: "Tính nhẩm (Mental arithmetic)" }
+    ],
+    correctKeys: ["B", "E"]
+  },
+  {
+    id: "lv3-gm2-31",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "Bạn nên thực hiện hai thao tác nào trước khi bán máy tính xách tay của mình cho người khác? (Chọn hai)",
+    options: [
+      { key: "A", text: "Cập nhật BIOS (Flash the BIOS)" },
+      { key: "B", text: "Định dạng ổ cứng của bạn" },
+      { key: "C", text: "Tháo RAM" },
+      { key: "D", text: "Xóa tất cả các thiết bị lưu trữ" },
+      { key: "E", text: "Hủy cấp quyền bất kỳ phần mềm nào" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-gm2-32",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 32,
+    type: "multiple_choice",
+    text: "Hai mục nào được ghép nối để tạo xác thực đa yếu tố? (Chọn hai)",
+    options: [
+      { key: "A", text: "Một cái gì đó bạn biết" },
+      { key: "B", text: "Một cái gì đó bạn có" },
+      { key: "C", text: "Một cái gì đó bạn tưởng tượng" },
+      { key: "D", text: "Một cái gì đó bạn thấy" },
+      { key: "E", text: "Thứ gì đó bạn ngửi thấy" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-gm2-33",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 33,
+    type: "multiple_choice",
+    text: "Khi bạn đến nơi làm việc, trưởng nhóm của bạn ngay lập tức gọi bạn vào văn phòng của cô ấy. Cô ấy có vẻ bực bội và nói như sau: \"Bạn thường đến muộn vào buổi sáng và tôi phải trả lời các cuộc gọi của bạn cho đến khi bạn đến, điều đó có nghĩa là tôi không hoàn thành công việc của mình!\" Bạn muốn đảm bảo rằng bạn hiểu lý do tại sao trưởng nhóm của bạn lại thất vọng để bạn có thể giải quyết vấn đề. Bạn nên trả lời như thế nào để làm rõ thông điệp của cô ấy?",
+    options: [
+      { key: "A", text: "Đôi khi tôi gặp khó khăn khi thức dậy sau khi chơi game trên máy tính cả đêm" },
+      { key: "B", text: "Vì vậy, bạn bực bội khi tôi đến muộn vì bạn phải trả lời các cuộc gọi của tôi?" },
+      { key: "C", text: "Tôi thực sự có thể liên quan đến những gì bạn đang nói. Tôi cũng ghét khi bạn đến muộn" },
+      { key: "D", text: "Bạn có thực sự có nhiều việc phải làm không?" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm2-34",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 34,
+    type: "multiple_choice",
+    text: "Trường cao đẳng cộng đồng mà bạn theo học đã dán tờ thông tin sau đây ở một số địa điểm xung quanh khuôn viên trường. Bạn đọc nó và muốn phản hồi một cách thích hợp. \"CHÚ Ý TẤT CẢ CÁC BẠN HỌC SINH: Bắt đầu từ ngày 15 tháng 10, hồ bơi sẽ đóng cửa để tân trang lại. Nó dự kiến sẽ đóng cửa cho đến ngày 1 tháng 6. Tất cả các hoạt động bơi lội do trường đại học tài trợ đều bị đình chỉ cho đến khi việc cải tạo hoàn tất. Các quan chức thành phố đã đề nghị cung cấp miễn phí trung tâm giải trí của thành phố cho những sinh viên xuất trình thẻ sinh viên của mình. Chúng tôi xin lỗi vì sự bất tiện này.\" Hai câu nào xác định các vấn đề được truyền đạt trong thông điệp này?",
+    options: [
+      { key: "A", text: "Trường đại học đang thay thế hồ bơi bằng một trung tâm giải trí. Hồ bơi trong khuôn viên trường sẽ đóng cửa vào ngày 15 tháng 10." },
+      { key: "B", text: "Thành phố đã đóng cửa bể bơi đại học." },
+      { key: "C", text: "Học sinh bơi miễn phí tại trung tâm giải trí của thành phố cả năm. Họ chỉ cần xuất trình thẻ sinh viên của họ." },
+      { key: "D", text: "Hồ bơi sẽ đóng cửa từ ngày 15 tháng 10 đến ngày 1 tháng 6 để tu sửa." },
+      { key: "E", text: "Tất cả các hoạt động bơi lội do trường đại học tài trợ tạm thời bị đình chỉ, nhưng học sinh có thể bơi miễn phí tại trung tâm giải trí của thành phố." }
+    ],
+    correctKeys: ["D", "E"]
+  },
+  {
+    id: "lv3-gm2-35",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 35,
+    type: "multiple_choice",
+    text: "Người giám sát của bạn đã thăng chức cho bạn làm người quản lý ban đêm tại một cửa hàng bán lẻ nhỏ. Anh ấy cung cấp cho bạn một danh sách các trách nhiệm mà chỉ bạn mới phải thực hiện. • Đóng máy tính tiền, đếm tiền và khóa trong két. • Kiểm kê bất kỳ thùng hàng nào đến ngày hôm đó. • Đặt báo thức. • Khóa cửa hàng. Câu trả lời nào phù hợp nhất để cung cấp cho người giám sát của bạn để đảm bảo rằng bạn xác định và hiểu các hướng dẫn của họ?",
+    options: [
+      { key: "A", text: "Tôi sẽ thực hiện những công việc này theo trình tự nào?" },
+      { key: "B", text: "Điều gì sẽ xảy ra nếu không có lô hàng để kiểm kê?" },
+      { key: "C", text: "Nhiệm vụ nào là quan trọng nhất?" },
+      { key: "D", text: "Điều gì sẽ xảy ra nếu tôi không có thời gian để làm tất cả những công việc này?" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-36",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 36,
+    type: "matching",
+    text: "Bạn làm việc trong một trung tâm cuộc gọi hỗ trợ hội nghị truyền hình. Bạn vừa nhận được một cuộc điện thoại từ một khách hàng đau khổ thông báo rằng cô ấy không thể kết nối với chương trình phát sóng trực tiếp của công ty cô ấy. Đặt các bước giải quyết theo đúng thứ tự.",
+    pairs: [
+      { left: "Chào hỏi khách hàng bằng một giọng điệu thân thiện và yêu cầu cô ấy mô tả vấn đề", right: "Bước 1" },
+      { left: "Đặt các câu hỏi thích hợp để xác minh xem khách hàng có phần cứng và phần mềm tối thiểu cần thiết cho hội nghị truyền hình hay không", right: "Bước 2" },
+      { left: "Nếu khách hàng không có phần cứng và phần mềm tối thiểu, hãy nhẹ nhàng thông báo cho họ biết rằng họ sẽ không thể tham gia hội nghị truyền hình và khuyến khích họ nói chuyện với người giám sát của công ty", right: "Bước 3" },
+      { left: "Nếu khách hàng có đủ phần cứng và phần mềm, hãy đặt lại kết nối của họ và hướng dẫn họ khởi động lại và đăng nhập lại", right: "Bước 4" },
+      { left: "Đảm bảo với khách hàng rằng bạn sẽ giúp họ", right: "Bước 5" },
+      { left: "Ghi lại cuộc gọi điện thoại. Bao gồm các vấn đề đã được xác định, các giải pháp khả thi và các hành động được thực hiện. Đánh dấu vấn đề là đã giải quyết hoặc báo cáo vấn đề cho thành viên nhóm thích hợp để theo dõi", right: "Bước 6" }
+    ]
+  },
+  {
+    id: "lv3-gm2-37",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 37,
+    type: "matching",
+    text: "Bạn muốn tạo một ứng dụng trò chơi trên điện thoại di động. Thứ tự các bước để tạo một ứng dụng trò chơi là gì? Đặt các hành động theo đúng thứ tự.",
+    pairs: [
+      { left: "Biến ý tưởng trò chơi của bạn thành một câu chuyện bằng cách trả lời các câu hỏi về nhân vật của bạn", right: "Bước 1" },
+      { left: "Lên kế hoạch để trò chơi gây thu hút", right: "Bước 2" },
+      { left: "Thiết kế tác phẩm nghệ thuật tuyệt đẹp", right: "Bước 3" },
+      { left: "Tích hợp chiến lược kiếm tiền", right: "Bước 4" },
+      { left: "Chọn nền tảng mã hóa (coding)", right: "Bước 5" },
+      { left: "Chọn các nhà phát triển thích hợp", right: "Bước 6" }
+    ]
+  },
+  {
+    id: "lv3-gm2-38",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 38,
+    type: "matching",
+    text: "Bạn đang nghiên cứu về bảo hộ sở hữu trí tuệ. Cụ thể, bạn đang làm việc để hiểu ý nghĩa của \"vi phạm\" hoặc \"chiếm đoạt\". Khớp từng loại sở hữu trí tuệ với mô tả vi phạm của nó.",
+    pairs: [
+      { left: "Bản quyền (Copyright)", right: "Sao chép, phân phối, trưng bày hoặc biểu diễn một tác phẩm, hoặc tạo ra các tác phẩm phái sinh mà không được phép của chủ bản quyền" },
+      { left: "Bằng sáng chế (Patent)", right: "Sử dụng hoặc bán một sáng chế mà không được phép của chủ thể quyền sở hữu trí tuệ" },
+      { left: "Bí mật thương mại (Trade Secrets)", right: "Trộm cắp hoặc chiếm đoạt cho các mục đích kinh tế hoặc để làm lợi cho các thế lực nước ngoài là một tội ác liên bang" },
+      { left: "Thương hiệu (Trademark)", right: "Sử dụng biểu trưng hoặc tên tương tự với biểu trưng được một bên khác sử dụng" }
+    ]
+  },
+  {
+    id: "lv3-gm2-39",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 39,
+    type: "matching",
+    text: "Bạn cần một bức ảnh để sử dụng trong một bài thuyết trình trong lớp học. Giáo viên của bạn đã hướng dẫn bạn tìm một bức ảnh có giấy phép Creative Commons thích hợp và thực hiện các nguyên tắc sở hữu trí tuệ để sử dụng lại tác phẩm của tác giả. Các loại giấy phép Creative Commons là gì? Khớp từng loại Creative Commons với mô tả của nó.",
+    pairs: [
+      { left: "CC BY-NC", right: "Chỉ cho phép sử dụng tác phẩm phi thương mại" },
+      { left: "CC-BY", right: "Ghi công phải được trao cho người sáng tạo" },
+      { left: "CC BY-SA", right: "Các bản điều chỉnh phải được chia sẻ theo cùng một điều khoản" },
+      { left: "CC BY-ND", right: "Không cho phép các dẫn xuất hoặc chuyển thể của tác phẩm" }
+    ]
+  },
+  {
+    id: "lv3-gm2-40",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 40,
+    type: "matching",
+    text: "Trước khi phân phối bản ghi âm bạn đã tạo, bạn muốn xác định dạng tập tin âm thanh nào sẽ mang lại chất lượng tốt nhất cho kích thước tập tin nhỏ nhất. Khớp từng định dạng âm thanh với mô tả của nó.",
+    pairs: [
+      { left: "MP4", right: "Có khả năng lưu giữ âm thanh, video và các phương tiện khác bằng cách chứa dữ liệu chứ không phải mã" },
+      { left: "WMA", right: "Là một giải pháp thay thế dựa trên Windows cho loại tệp MP3 phổ biến và thông dụng hơn" },
+      { left: "MP3", right: "Sử dụng tính năng nén giúp tiết kiệm không gian quý giá trong khi vẫn duy trì chất lượng gần như hoàn hảo của nguồn âm thanh gốc" },
+      { left: "WAV", right: "Thường được sử dụng trên hệ thống Windows" }
+    ]
+  },
+
   // Dữ liệu câu hỏi Level 3 — GM1 - Vietnam
+
   {
     id: "lv3-gm1-01",
     language: "vi",
@@ -10,11 +652,625 @@ export const GS6_LEVEL3: IC3Question[] = [
     subsetId: "GM1",
     questionNumber: 1,
     type: "matching",
-    text: "Nối các thuật ngữ sau.",
+    text: "Phù hợp với yêu cầu cụ thể với thiết bị kỹ thuật số thích hợp nhất. Để trả lời, hãy chuyển từng nhu cầu từ danh sách ở bên trái sang thiết bị kỹ thuật số ở bên phải.",
     pairs: [
-      { left: "Desktop Computer", right: "Capable of merging and editing large videos for a client's website" },
-      { left: "Tablet", right: "Portable for classroom use, supports note taking, access to the cloud, and runs most office apps" },
-      { left: "Smartphone", right: "Capable of checking email, sending messages, and receiving voice calls without Wi-Fi" }
+      { left: "Máy tính để bàn (Desktop Computer)", right: "Có khả năng tổng hợp và chỉnh sửa các video lớn cho trang web của khách hàng." },
+      { left: "Tablet", right: "Di động để sử dụng trong lớp học, hỗ trợ ghi chú, truy cập vào đám mây và chạy hầu hết các ứng dụng văn phòng." },
+      { left: "Smartphone", right: "Có khả năng kiểm tra email, gửi tin nhắn và nhận cuộc gọi thoại mà không cần Wi-Fi." }
+    ]
+  },
+  {
+    id: "lv3-gm1-02",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 2,
+    type: "multiple_choice",
+    text: "Lớp học lịch sử của bạn đang tham gia một chuyến đi thực tế đến một viện bảo tàng. Một số bạn cùng lớp của bạn không thể tham dự. Giáo viên của bạn đã yêu cầu một tình nguyện viên phát trên web về chuyến đi thực tế. Ứng dụng phần mềm nào sẽ thích hợp để tạo webcast?",
+    options: [
+      { key: "A", text: "Google Chrome" },
+      { key: "B", text: "Microsoft PowerPoint" },
+      { key: "C", text: "Zoom" },
+      { key: "D", text: "Adobe InDesign" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-03",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 3,
+    type: "matching",
+    text: "Bạn làm việc trong phòng máy của trường học với tư cách là trợ lý cho quản trị viên mạng. Bạn đến phòng thí nghiệm sớm hơn mọi người và nhận thấy rằng bạn không thể truy cập Internet. Bạn bắt đầu khắc phục sự cố. Đặt các bước khắc phục sự cố theo đúng thứ tự.",
+    pairs: [
+      { left: "Kiểm tra phần cứng", right: "Bước 1" },
+      { left: "Sử dụng lệnh ipconfig", right: "Bước 2" },
+      { left: "Sử dụng ping hoặc tracert", right: "Bước 3" },
+      { left: "Thực hiện kiểm tra DNS", right: "Bước 4" },
+      { left: "Liên hệ với ISP của bạn", right: "Bước 5" },
+      { left: "Kiểm tra bảo vệ chống vi-rút và phần mềm độc hại", right: "Bước 6" }
+    ]
+  },
+  {
+    id: "lv3-gm1-04",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 4,
+    type: "multiple_choice",
+    text: "Bạn đang gặp sự cố với máy tính xách tay Windows của mình. Trước khi liên hệ với bộ phận hỗ trợ, bạn phải thu thập thông tin về thiết bị của mình, bộ xử lý, dung lượng RAM và phiên bản hệ điều hành. Trên máy tính Windows, bạn có thể tìm thấy thiết bị và thông tin hệ thống ở đâu?",
+    options: [
+      { key: "A", text: "Desktop > System Info" },
+      { key: "B", text: "File > Info" },
+      { key: "C", text: "Settings > About" },
+      { key: "D", text: "Settings > System Info" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-05",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 5,
+    type: "multiple_choice",
+    text: "Hai loại giấy phép kỹ thuật số nào thường cho phép sử dụng miễn phí? (Chọn hai)",
+    options: [
+      { key: "A", text: "Per-seat" },
+      { key: "B", text: "Creative Commons" },
+      { key: "C", text: "Per-user" },
+      { key: "D", text: "Site" },
+      { key: "E", text: "Public Domain" }
+    ],
+    correctKeys: ["B", "E"]
+  },
+  {
+    id: "lv3-gm1-06",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 6,
+    type: "multiple_choice",
+    text: "Hai lý do cho việc tạo phiên bản phần mềm là gì? (Chọn hai)",
+    options: [
+      { key: "A", text: "Cho phép các thiết bị máy tính sử dụng ít bộ nhớ hơn." },
+      { key: "B", text: "Cho phép lập trình viên theo dõi các thay đổi." },
+      { key: "C", text: "Cho phép các nhà bán lẻ tính thêm tiền." },
+      { key: "D", text: "Cho phép khách hàng nhận ra các phiên bản cập nhật." },
+      { key: "E", text: "Cho phép các nhà xuất bản phần mềm theo dõi doanh số bán hàng hiệu quả hơn." }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-gm1-07",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 7,
+    type: "multiple_choice",
+    text: "Máy tính xách tay Windows 10 của bạn đã được cài đặt một số ứng dụng giao tiếp kỹ thuật số (Communication App) như Mozilla Firefox và Zoom Meetings. Bạn muốn các ứng dụng sử dụng âm lượng tối đa khi phát âm thanh. Bạn có thể định cấu hình âm lượng âm thanh mặc định được sử dụng cho các ứng dụng ở đâu?",
+    options: [
+      { key: "A", text: "Advanced Sound Options" },
+      { key: "B", text: "System > Sound > Device Properties" },
+      { key: "C", text: "Apps" },
+      { key: "D", text: "Video Playback" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm1-08",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 8,
+    type: "multiple_choice",
+    text: "Microsoft Office được biết đến với việc giúp bạn dễ dàng sử dụng các tính năng phổ biến trên các ứng dụng tương tự như Word, Excel và PowerPoint. Giao diện người dùng nào giúp bạn dễ dàng sử dụng các tính năng chung trên các ứng dụng Microsoft Office tương tự?",
+    options: [
+      { key: "A", text: "the Ribbon" },
+      { key: "B", text: "Options Menu" },
+      { key: "C", text: "Task Bar" },
+      { key: "D", text: "Panels" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm1-09",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 9,
+    type: "multiple_choice",
+    text: "Ba hành động nào có thể xâm phạm quyền riêng tư trực tuyến của bạn? (Chọn ba)",
+    options: [
+      { key: "A", text: "Tải tập tin" },
+      { key: "B", text: "Mở tập tin đính kèm email" },
+      { key: "C", text: "Luôn đăng nhập vào các trang web (mà không đăng xuất)." },
+      { key: "D", text: "Cho phép và giữ cookie của trình duyệt" },
+      { key: "E", text: "Đăng trong một diễn đàn" },
+      { key: "F", text: "Sử dụng cùng một thông tin đăng nhập và mật khẩu cho nhiều tài khoản" }
+    ],
+    correctKeys: ["C", "D", "F"]
+  },
+  {
+    id: "lv3-gm1-10",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 10,
+    type: "multiple_choice",
+    text: "Ba tình huống nào sẽ làm tổn hại đến quyền riêng tư của bạn bằng cách cho phép email của bạn có sẵn cho nhà tuyển dụng hoặc ban quản lý trường học? (Chọn 3)",
+    options: [
+      { key: "A", text: "Gửi email từ máy tính làm việc bằng tài khoản làm việc." },
+      { key: "B", text: "Gửi email từ máy tính làm việc bằng tài khoản cá nhân." },
+      { key: "C", text: "Gửi email từ điện thoại thông minh bằng tài khoản làm việc." },
+      { key: "D", text: "Gửi email từ máy tính của trường bằng tài khoản cá nhân." },
+      { key: "E", text: "Gửi email từ máy tính ở cơ quan bằng tài khoản của trường." }
+    ],
+    correctKeys: ["A", "C", "E"]
+  },
+  {
+    id: "lv3-gm1-11",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 11,
+    type: "yes_no",
+    text: "Bạn thân của bạn cảm thấy bạn nên trao đổi mật khẩu với các tài khoản trực tuyến của trường. Người hướng dẫn của bạn đã hướng dẫn lớp học của bạn rằng việc cho phép người khác biết mật khẩu của bạn có những rủi ro liên quan đến nó. Chọn Đúng nếu biết mật khẩu là một rủi ro có thể chấp nhận được hoặc Sai nếu không.",
+    statements: [
+      { text: "Mẹ của bạn đang ở trong bệnh viện và yêu cầu bạn thanh toán hóa đơn điện tử. Mẹ bạn cung cấp cho bạn thông tin đăng nhập và mật khẩu của mẹ bạn để bạn thanh toán với công ty điện lực.", correct: "True" },
+      { text: "Bạn của bạn có thông tin đăng nhập và mật khẩu vào tài khoản Facebook của bạn.", correct: "False" },
+      { text: "Bạn của bạn có thông tin đăng nhập và mật khẩu vào tài khoản PayPal của bạn.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm1-12",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 12,
+    type: "multiple_choice",
+    text: "Hai loại khiếu nại pháp lý nào liên quan đến việc công bố trái phép thông tin cá nhân và riêng tư? (Chọn hai)",
+    options: [
+      { key: "A", text: "Thói quen duyệt web do Cookie thu thập" },
+      { key: "B", text: "Chia sẻ địa chỉ IP" },
+      { key: "C", text: "Đăng các đánh giá về hiệu quả hoạt động của nhà thầu" },
+      { key: "D", text: "Sử dụng tên hoặc chân dung của người khác" },
+      { key: "E", text: "Công bố thông tin cá nhân" }
+    ],
+    correctKeys: ["D", "E"]
+  },
+  {
+    id: "lv3-gm1-13",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 13,
+    type: "yes_no",
+    text: "Bạn vừa tốt nghiệp chuyên ngành Công nghệ thông tin và được thuê làm thành viên của Phòng CNTT trong một tập đoàn lớn. Làm thế nào bạn có thể cập nhật kiến thức kỹ thuật số của mình? Chọn Đúng nếu hành động sẽ giúp cập nhật kiến thức kỹ thuật số của bạn hoặc Sai nếu không.",
+    statements: [
+      { text: "Tình nguyện ngồi vào ban cố vấn của một tổ chức phi lợi nhuận.", correct: "False" },
+      { text: "Đọc nguồn cấp tin tức công nghệ hàng tuần liên quan đến lĩnh vực của bạn.", correct: "True" },
+      { text: "Nói chuyện với các đồng nghiệp có kinh nghiệm về các công nghệ mới.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm1-14",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 14,
+    type: "matching",
+    text: "Bạn muốn trở thành một công dân kỹ thuật số tốt bằng cách báo cáo hành vi nguy hiểm, bất hợp pháp hoặc có hại một cách có trách nhiệm. Đối sánh từng loại hoạt động trực tuyến bất hợp pháp với một ví dụ về hành vi của nó.",
+    pairs: [
+      { left: "Gian lận trên Internet (Internet Fraud)", right: "Người bán ô tô trực tuyến tuyên bố họ đang trong quân đội, nhưng sẽ giao xe cho bạn sau khi bạn thanh toán." },
+      { left: "Lừa đảo (Phishing)", right: "Bạn nhận được một email thông báo rằng tài khoản ngân hàng của bạn đã bị xâm phạm và hướng dẫn bạn nhấp vào một liên kết trong email để đăng nhập và chứng minh đó là tài khoản của bạn." },
+      { left: "Giả mạo (Spoofing)", right: "Bạn nhận được một yêu cầu kết bạn trùng lặp trên Facebook từ một người đã là bạn của bạn." }
+    ]
+  },
+  {
+    id: "lv3-gm1-15",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 15,
+    type: "matching",
+    text: "Bạn phải tìm kiếm nguồn của nhiều loại thông tin. Kết hợp từng loại tìm kiếm với công cụ tìm kiếm để sử dụng. Để trả lời, hãy di chuyển công cụ tìm kiếm từ danh sách ở bên trái sang loại tìm kiếm ở bên phải.",
+    pairs: [
+      { left: "Shazam", right: "Xác định nhạc, phim, quảng cáo và chương trình truyền hình, dựa trên một mẫu ngắn được phát và sử dụng micrô trên thiết bị." },
+      { left: "TinEye", right: "Báo cáo lần xuất hiện đầu tiên và lần xuất hiện tiếp theo của một hình ảnh trực tuyến." },
+      { left: "Google", right: "Liệt kê các vị trí trang web phù hợp với từ khóa." }
+    ]
+  },
+  {
+    id: "lv3-gm1-16",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 16,
+    type: "yes_no",
+    text: "Bạn đang tiến hành nghiên cứu trực tuyến bằng cách sử dụng tìm kiếm Boolean. Chọn Đúng nếu tìm kiếm Boolean sẽ đạt được kết quả mong muốn hoặc Sai nếu không đạt được kết quả mong muốn.",
+    statements: [
+      { text: "Để thu hẹp kết quả, hãy kết hợp các cụm từ tìm kiếm bằng toán tử AND.", correct: "True" },
+      { text: "Để mở rộng kết quả, hãy loại trừ các từ sử dụng toán tử NOT.", correct: "False" },
+      { text: "Để mở rộng kết quả tìm kiếm, hãy kết hợp các cụm từ tìm kiếm thay thế bằng toán tử OR.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm1-17",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 17,
+    type: "yes_no",
+    text: "Bạn được giao một nhiệm vụ để xác nhận quan điểm của kết quả tìm kiếm và tạo tác thuật số. Đối với mỗi tuyên bố về quan điểm xác thực, hãy sắp xếp nó theo Đúng hoặc Sai.",
+    statements: [
+      { text: "Một khuynh hướng cánh tả ủng hộ bình đẳng xã hội. Chủ nghĩa tự do và các ý tưởng cách mạng.", correct: "True" },
+      { text: "Khuynh hướng cánh hữu ủng hộ doanh nghiệp tự do, quyền sở hữu tư nhân và các ý tưởng bảo thủ về mặt xã hội.", correct: "True" },
+      { text: "Những câu chuyện được đăng tải bởi một mạng lưới truyền thông lớn luôn thể hiện cả hai mặt và một góc nhìn bình đẳng.", correct: "False" },
+      { text: "Tất cả các câu chuyện đăng trên Internet đều có quan điểm trung lập.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm1-18",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 18,
+    type: "matching",
+    text: "Làm thế nào bạn có thể đánh giá tính chính xác của kết quả tìm kiếm hoặc tạo tác kỹ thuật số? Phù hợp với mỗi công cụ kiểm tra thực tế với chức năng của nó.",
+    pairs: [
+      { left: "ClimateFeedback.org", right: "Một mạng lưới các nhà khoa học trên toàn thế giới phân loại thực tế từ hư cấu trong tin tức về biến đổi khí hậu. Mục đích là giúp người đọc biết nên tin tưởng vào tin tức nào." },
+      { left: "Leadstories.com", right: "Tìm kiếm các câu chuyện thịnh hành, hình ảnh, video và bài đăng có chứa thông tin sai lệch để xác minh thực tế chúng nhanh nhất có thể." },
+      { left: "Our.news", right: "Có sẵn dưới dạng một ứng dụng di động có tên là Newstrition®, nó cung cấp một nhãn dinh dưỡng tương tác được đính kèm với tất cả các tin bài trực tuyến." },
+      { left: "Tineye.com", right: "Tìm kiếm hình ảnh đã tải lên và cung cấp kết quả hiển thị các bài báo và ngày hình ảnh xuất hiện." }
+    ]
+  },
+  {
+    id: "lv3-gm1-19",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 19,
+    type: "yes_no",
+    text: "Bạn đã được giao nhiệm vụ tạo một video trình chiếu về ý nghĩa lịch sử của các di tích. Đối với mỗi tuyên bố về chỉnh sửa nội dung video và âm thanh, hãy sắp xếp nó thành Đúng hoặc Sai.",
+    statements: [
+      { text: "Bạn có thể sử dụng hình ảnh tĩnh và một số kỹ thuật chỉnh sửa đơn giản để tạo ra một video trực quan hấp dẫn.", correct: "True" },
+      { text: "Bạn có thể tạo một video trau chuốt chỉ bằng cách sử dụng các cảnh quay có sẵn.", correct: "True" },
+      { text: "Nói chung việc lồng tiếng một video cũ hơn để sử dụng lại là không khả thi.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm1-20",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "Định dạng tập tin nào trong số các định dạng tập tin này có khả năng chứa âm thanh, video và các phương tiện khác bằng cách chứa dữ liệu chứ không phải mã (code)?",
+    options: [
+      { key: "A", text: "WMA" },
+      { key: "B", text: "MP4" },
+      { key: "C", text: "MP3" },
+      { key: "D", text: "WAV" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm1-21",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 21,
+    type: "yes_no",
+    text: "Khi chọn cách tốt nhất để phân phối thông tin, bạn nên xem xét đối tượng và hình thức truyền thông có sẵn. Đối với mỗi tuyên bố, hãy sắp xếp chúng theo việc liệu nó có thể hiện hình thức giao tiếp tốt nhất cho khán giả hay không.",
+    statements: [
+      { text: "Một giám đốc tiếp thị chọn video để giới thiệu cho người dùng sự dễ dàng khi vận hành một máy may mới.", correct: "True" },
+      { text: "Một người hướng dẫn thiền tạo podcast âm thanh cho những người muốn học các phương pháp của cô ấy.", correct: "True" },
+      { text: "Tác giả của một bản tin dựa trên đăng ký hàng tuần về các lựa chọn của thị trường chứng khoán quyết định đăng thông tin cho công chúng trên phương tiện truyền thông xã hội.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm1-22",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 22,
+    type: "multiple_choice",
+    text: "Hai công cụ phần mềm nào sẽ tốt nhất để tạo ra đồ họa trực quan trong kinh doanh? (Chọn hai).",
+    options: [
+      { key: "A", text: "Affinity Designer" },
+      { key: "B", text: "Microsoft Excel" },
+      { key: "C", text: "Google Sheets" },
+      { key: "D", text: "Intuit QuickBooks" },
+      { key: "E", text: "Adobe Illustrator" }
+    ],
+    correctKeys: ["B", "C"]
+  },
+  {
+    id: "lv3-gm1-23",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Hai công cụ phần mềm nào sẽ tốt nhất để xây dựng bảng, biểu đồ và trình bày trực quan dữ liệu thô? (Chọn hai).",
+    options: [
+      { key: "A", text: "Adobe Illustrator" },
+      { key: "B", text: "Intuit QuickBooks" },
+      { key: "C", text: "Microsoft Excel" },
+      { key: "D", text: "Affinity Designer" },
+      { key: "E", text: "Google Sheets" }
+    ],
+    correctKeys: ["C", "E"]
+  },
+  {
+    id: "lv3-gm1-24",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Hai trường hợp nào sẽ tạo ra một phiên bản mới trên đám mây trong Google Drive? (Chọn hai)",
+    options: [
+      { key: "A", text: "Xem nội dung của một thư mục" },
+      { key: "B", text: "Hiệu đính với Google Doc" },
+      { key: "C", text: "Sao chép một thư mục" },
+      { key: "D", text: "Tải xuống tập tin" },
+      { key: "E", text: "Đổi tên thư mục" }
+    ],
+    correctKeys: ["B", "E"]
+  },
+  {
+    id: "lv3-gm1-25",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Độ phân giải màn hình cao nhất là gì?",
+    options: [
+      { key: "A", text: "1536×864" },
+      { key: "B", text: "1920×1080" },
+      { key: "C", text: "1440×900" },
+      { key: "D", text: "1366×768" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm1-26",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "Hai điều chỉnh nào sẽ giúp trang web dễ tiếp cận hơn với người dùng bị khiếm thị? (Chọn hai)",
+    options: [
+      { key: "A", text: "Sử dụng màu sắc để truyền tải thông tin" },
+      { key: "B", text: "Sử dụng chất liệu (textures) và hoa văn (patterns)" },
+      { key: "C", text: "Tránh phối màu đơn sắc" },
+      { key: "D", text: "Sử dụng nền tối với phông chữ có màu xanh nước biển, nâu hoặc đen" },
+      { key: "E", text: "Sử dụng màu sắc tương phản" }
+    ],
+    correctKeys: ["B", "E"]
+  },
+  {
+    id: "lv3-gm1-27",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Hai cách phổ biến nhất để phân biệt giữa tiêu đề đoạn (paragraph headings) và nội dung (body text) trên trang web là gì? (Chọn hai)",
+    options: [
+      { key: "A", text: "Chỉ sử dụng phông chữ serif." },
+      { key: "B", text: "Sử dụng cùng một kích thước phông chữ cho cả tiêu đề và nội dung." },
+      { key: "C", text: "Sử dụng phông chữ lớn hơn cho tiêu đề so với văn bản nội dung." },
+      { key: "D", text: "Sử dụng một phông chữ cho tiêu đề và một phông chữ khác cho văn bản nội dung." },
+      { key: "E", text: "Sử dụng cùng một phông chữ cho cả tiêu đề và nội dung." }
+    ],
+    correctKeys: ["C", "D"]
+  },
+  {
+    id: "lv3-gm1-28",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Khả năng đọc là gì?",
+    options: [
+      { key: "A", text: "Kích thước phông chữ rất lớn để có thể nhìn rõ." },
+      { key: "B", text: "Văn bản tràn trang" },
+      { key: "C", text: "Chất lượng văn bản được rõ ràng hoặc có thể đọc ra." },
+      { key: "D", text: "Phông chữ màu đỏ" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-29",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Văn bản thay thế (alt text) là gì?",
+    options: [
+      { key: "A", text: "Thay đổi nội dung trên một trang web" },
+      { key: "B", text: "Cung cấp cho người dùng các ngôn ngữ thay thế để xem các trang web" },
+      { key: "C", text: "Mô tả chức năng của hình ảnh" },
+      { key: "D", text: "Cho phép các kết thúc thay thế trong một câu chuyện" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-30",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 30,
+    type: "yes_no",
+    text: "Các tranh chấp về bản quyền sử dụng hợp lý (Fair Use copyright) được giải quyết bằng cách xem xét các yếu tố về tác phẩm bị sao chép bất hợp pháp. Thẩm phán sẽ sử dụng những yếu tố nào để xác định xem sử dụng hợp lý (Fair Use copyright) có bị vi phạm hay không? Đối với mỗi câu lệnh, hãy chọn Đúng nếu nó là một yếu tố hoặc Sai nếu nó không phải là một yếu tố.",
+    statements: [
+      { text: "Mục đích và công dụng của bản sao.", correct: "True" },
+      { text: "Bản chất của công việc được sao chép.", correct: "True" },
+      { text: "Số lượng và tính chất của phần được lấy.", correct: "True" },
+      { text: "Cho dù bản sao được sử dụng bởi học sinh hay giáo viên.", correct: "False" },
+      { text: "Ảnh hưởng của bản sao đối với thị trường tiềm năng của tác phẩm gốc.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm1-31",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "Điều gì được tạo ra từ ý tưởng của con người, được quốc tế bảo vệ bằng bản quyền, bằng sáng chế, nhãn hiệu hoặc bí mật thương mại?",
+    options: [
+      { key: "A", text: "Tài sản hữu hình" },
+      { key: "B", text: "Thuộc tính tưởng tượng" },
+      { key: "C", text: "Bất động sản" },
+      { key: "D", text: "Sở hữu trí tuệ" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm1-32",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 32,
+    type: "yes_no",
+    text: "Bạn đang phát triển một trang web chấp nhận các đơn đặt hàng trực tuyến được đóng gói và vận chuyển bởi khách hàng của bạn. Bạn đã quyết định tạo một nguyên mẫu (prototype) của trang web trước khi công bố rộng rãi. Chọn Đúng nếu nguyên mẫu đạt được mục tiêu đã nêu hoặc Sai nếu không đạt được mục tiêu.",
+    statements: [
+      { text: "Bạn muốn một người dùng được chọn để kiểm tra khả năng điều hướng và dễ dàng đặt hàng trên trang web.", correct: "True" },
+      { text: "Bạn muốn thu thập thông tin phản hồi từ khách hàng về các sản phẩm được bán trên website.", correct: "False" },
+      { text: "Bạn muốn kiểm tra độ chính xác của quy trình từ đặt hàng đến vận chuyển.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm1-33",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 33,
+    type: "multiple_choice",
+    text: "Lớp khoa học của bạn đã được chia thành các đội. Mỗi đội phải xây dựng một bài thuyết trình trực tuyến cho một trường tiểu học. Nhóm của bạn đã được chỉ định xây dựng một bài thuyết trình cho học sinh từ 5 đến 6 tuổi. Nhóm của bạn cần đảm bảo khán giả sẽ xem và nghe bài thuyết trình của bạn. Hành động nào sẽ tăng mức độ tương tác của khán giả này trong buổi thuyết trình của bạn?",
+    options: [
+      { key: "A", text: "Đặt toàn bộ kịch bản cho bài trình bày của bạn trên các trang trình bày để khán giả có thể đọc nó." },
+      { key: "B", text: "Chỉ sử dụng hình ảnh trong bài thuyết trình của bạn mà không nói chuyện." },
+      { key: "C", text: "Đặt một hình ảnh trên mỗi trang chiếu. Giữ câu chuyện cho mỗi slide thật ngắn gọn và thú vị." },
+      { key: "D", text: "Hỏi xem những học sinh họ muốn học, sau đó trình bày một cách ngẫu hứng." }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-34",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 34,
+    type: "yes_no",
+    text: "Bạn đã được chỉ định lãnh đạo nhóm dịch vụ khách hàng cho một sản phẩm cụ thể trong công ty của bạn. Các thành viên trong nhóm của bạn ở các múi giờ khác nhau. Mục tiêu của bạn là xác định và hiểu các vấn đề với sản phẩm để bạn có thể đề xuất các giải pháp cho công ty. Đối với mỗi phát biểu, hãy chọn Đúng nếu nó đạt được thành công trong một nhóm ảo hoặc Sai nếu không đạt được.",
+    statements: [
+      { text: "Nhấn mạnh rằng tất cả các giao tiếp của nhóm đều sử dụng video trực tiếp, ngay cả khi nó yêu cầu một số thành viên tham gia vào ban đêm.", correct: "False" },
+      { text: "Thiết lập vị trí lưu trữ dùng chung để các thành viên trong nhóm có thể truy cập và cộng tác trên các tập tin.", correct: "True" },
+      { text: "Yêu cầu mỗi thành viên trong nhóm xác định quỹ du lịch để gặp nhau hàng tháng để họ có thể hình thành mối quan hệ thân thiết hơn.", correct: "False" },
+      { text: "Chỉ sử dụng các hình thức giao tiếp không đồng bộ càng nhiều càng tốt.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm1-35",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 35,
+    type: "yes_no",
+    text: "Bạn làm việc tại một tổng đài. Công việc của bạn là giải quyết vấn đề của khách hàng và duy trì hoạt động kinh doanh của họ. Đối với mỗi phát biểu, hãy chọn Đúng nếu nó xây dựng lòng tin của khách hàng đối với việc giải quyết vấn đề hoặc Sai nếu không.",
+    statements: [
+      { text: "Sau khi khách hàng trình bày vấn đề, hãy diễn giải lại những gì khách hàng đã nói.", correct: "True" },
+      { text: "Cho khách hàng biết công ty đánh giá cao doanh nghiệp của họ như thế nào.", correct: "True" },
+      { text: "Nếu khách hàng có vẻ tức giận hoặc thất vọng, hãy đề nghị họ đưa doanh nghiệp của mình đi nơi khác.", correct: "False" },
+      { text: "Trả lời bằng ngôn ngữ mà khách hàng sử dụng để cho thấy rằng bạn có thể liên quan đến họ, ngay cả khi ngôn ngữ đó thô tục.", correct: "False" },
+      { text: "Đảm bảo với khách hàng rằng bạn sẽ giải quyết vấn đề.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm1-36",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 36,
+    type: "multiple_choice",
+    text: "Bạn đang thiết kế bảo mật cho một trang web. Ghép cái nào với mật khẩu để tạo ra xác thực đa yếu tố?",
+    options: [
+      { key: "A", text: "ID người dùng" },
+      { key: "B", text: "Số điện thoại" },
+      { key: "C", text: "Tên thời con gái của mẹ" },
+      { key: "D", text: "Vân tay" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm1-37",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 37,
+    type: "multiple_choice",
+    text: "Kỹ năng nào đang bị mất đi trong xã hội vì phụ thuộc vào công nghệ?",
+    options: [
+      { key: "A", text: "Tổ chức" },
+      { key: "B", text: "Nhận thức sâu sắc" },
+      { key: "C", text: "Điều hướng bản đồ" },
+      { key: "D", text: "Khéo léo" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-38",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 38,
+    type: "multiple_choice",
+    text: "Loại chất thải phát triển nhanh nhất trên toàn thế giới là gì?",
+    options: [
+      { key: "A", text: "Trí tuệ nhân tạo" },
+      { key: "B", text: "Giấy phép phần mềm không sử dụng" },
+      { key: "C", text: "Rác thải điện tử (E-waste)" },
+      { key: "D", text: "Kim loại quý tái chế" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm1-39",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 39,
+    type: "matching",
+    text: "Xác định định dạng trực quan thích hợp để thể hiện tập dữ liệu được mô tả. Hoàn thành các câu bằng cách chọn tùy chọn đúng từ mỗi danh sách thả xuống.",
+    pairs: [
+      { left: "Minh họa các mối quan hệ đơn giản giữa một phần và toàn bộ trong một tập dữ liệu nhỏ", right: "Pie Chart" },
+      { left: "Hiển thị cách một hoặc nhiều chuỗi dữ liệu thay đổi theo thời gian", right: "Line Graph" },
+      { left: "Hiển thị khối lượng bán hàng của các sản phẩm khác nhau", right: "Column Chart" }
+    ]
+  },
+  {
+    id: "lv3-gm1-40",
+    language: "vi",
+    levelId: "level-3",
+    subsetId: "GM1",
+    questionNumber: 40,
+    type: "matching",
+    text: "Bạn đang soạn một sơ đồ để đi kèm với một tập hợp các hướng dẫn. Tham khảo hình ảnh và hoàn thành các câu bằng cách chọn ký hiệu lưu đồ đúng.",
+    pairs: [
+      { left: "Quyết định (decision) như Có so với Không hoặc Đúng so với Sai", right: "B (Hình thoi)" },
+      { left: "Biểu diễn Đầu vào (input) hoặc Đầu ra (output) trong một lưu đồ", right: "C (Hình bình hành)" },
+      { left: "Đánh dấu phần đầu và phần cuối của một sơ đồ", right: "A (Hình chữ nhật bo góc)" },
+      { left: "Các quy trình trong một lưu đồ", right: "D (Hình chữ nhật)" }
     ]
   },
   
