@@ -1,6 +1,648 @@
 import { IC3Question } from "./ic3Questions";
 
 export const GS6_LEVEL3_EN: IC3Question[] = [
+
+  // Dữ liệu câu hỏi Level 3 — LV3_GM2 (id: "lv3-gm2-01-en" -> "lv3-gm2-40-en", language: "en", levelId: "level-3", subsetId: "GM2")
+
+  {
+    id: "lv3-gm2-01-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 1,
+    type: "matching",
+    text: "You have a large amount of raw data to share with a client and decide to create a visual presentation. Complete each statement by matching the data display goal on the left to the appropriate visual format on the right.",
+    pairs: [
+      { left: "Show a comparison ranking of data", right: "Bar chart" },
+      { left: "Summarize exact measurements", right: "Table" },
+      { left: "Show changes or trends in data over time", right: "Line chart" },
+      { left: "Show the relationship of data parts to a whole", right: "Pie chart" }
+    ]
+  },
+  {
+    id: "lv3-gm2-02-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 2,
+    type: "matching",
+    text: "When choosing the best way to distribute information, you should consider the audience and available media formats. Match each scenario on the left to the most appropriate distribution channel on the right.",
+    pairs: [
+      { left: "Share a theory with others in podcast form", right: "Audio" },
+      { left: "Send holiday sale coupons to loyal customers", right: "Email" },
+      { left: "Promote a new Christmas album and reach as many new subscribers as possible by previewing a few songs", right: "Social Media" },
+      { left: "Distribute a workout routine instruction lasting about 30 minutes to clients", right: "Video" }
+    ]
+  },
+  {
+    id: "lv3-gm2-03-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 3,
+    type: "yes_no",
+    text: "Determine whether the digital devices meet the specified requirements. Select Yes if the device meets the requirements, or No if it does not.",
+    statements: [
+      { text: "A smartphone can check email, send messages, and receive voice calls without Wi-Fi.", correct: "True" },
+      { text: "A tablet is sufficient to consolidate and edit large videos for your client's website.", correct: "False" },
+      { text: "A laptop can be portable for classroom use, support cloud access, and run most office applications.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-04-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 4,
+    type: "yes_no",
+    text: "A responsibility of being a good digital citizen is reporting dangerous, illegal, or harmful behavior. Select Yes if the behavior is dangerous, illegal, or harmful, or No if it is not.",
+    statements: [
+      { text: "After browsing a few gaming websites, a pop-up appears on your computer screen demanding payment to unlock your computer.", correct: "True" },
+      { text: "Requiring you to create an account—asking for your name, address, phone number, and date of birth—to access special discounts on a product website.", correct: "False" },
+      { text: "Creating multiple profiles on a social media site—one for personal use and one for business use.", correct: "False" },
+      { text: "You receive an email claiming your bank account has been compromised and instructing you to click a link in the email to sign in and verify your account.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-05-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 5,
+    type: "yes_no",
+    text: "You are trying to design an effective search query and realize you must first start with the right search tool. Select Yes if the tool will return the desired result, or No if it will not.",
+    statements: [
+      { text: "Shazam can identify the name of a song.", correct: "True" },
+      { text: "TinEye can report the first appearance of an image online.", correct: "True" },
+      { text: "Google verifies fake or misleading news posts.", correct: "False" },
+      { text: "Shodan lets you search for Smart TVs, power plants, refrigerators, or any Internet-connected IoT devices.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-06-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 6,
+    type: "yes_no",
+    text: "To communicate dataset findings, displaying them visually is helpful. Determine whether each visual format is appropriate for the described dataset. Select Yes if appropriate, or No if not.",
+    statements: [
+      { text: "A Table is best for illustrating simple part-to-whole relationships in a small dataset.", correct: "False" },
+      { text: "To show trends changing over time, you should use a Line Chart.", correct: "True" },
+      { text: "Showing sales volume across different products can be represented with a Column Chart.", correct: "True" },
+      { text: "Showing comparative rankings of data can be represented with a Bar Chart.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-07-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 7,
+    type: "yes_no",
+    text: "A group of college students is creating website content and was advised to follow accessibility standards for font usage. Select Yes if the stated practice follows accessibility standards, or No if it does not.",
+    statements: [
+      { text: "Serif fonts should be used because they are easiest to read online.", correct: "False" },
+      { text: "Body text font size should be between 15–25px.", correct: "True" },
+      { text: "The optimal line length for text is 45–90 characters, with an ideal width of 66 characters.", correct: "True" },
+      { text: "Whitespace between headings and body text should be between 15–30px.", correct: "True" }
+    ]
+  },
+  {
+    id: "lv3-gm2-08-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 8,
+    type: "yes_no",
+    text: "You are preparing to run tests on a prototype of a new website. For each statement, select Yes if it is a good research objective/question for testing the prototype, or No if it is not.",
+    statements: [
+      { text: "I want to test navigation through my website.", correct: "True" },
+      { text: "I want to test my prototype.", correct: "False" },
+      { text: "I want to test whether users can find specific products.", correct: "True" },
+      { text: "I want to test which version prototype users prefer.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-09-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 9,
+    type: "yes_no",
+    text: "Your science teacher arranged a virtual field trip to an aquarium with a live discussion via Zoom, Microsoft Teams, or similar video conferencing software. For each strategy, select Yes if it helps clarify ambiguity in this communication format, or No if it does not.",
+    statements: [
+      { text: "Turn on your webcam and focus on your screen so the speaker, classmates, and teacher can see you are paying attention.", correct: "True" },
+      { text: "Use the \"Raise Hand\" icon when you need to ask a question.", correct: "True" },
+      { text: "Unmute your microphone when called on to participate in the discussion.", correct: "True" },
+      { text: "Use private chat to message other students while the speaker is presenting.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-10-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 10,
+    type: "yes_no",
+    text: "At many conferences, keynote speakers do not take questions while presenting to a large auditorium audience and must rely on other methods to adjust their message based on audience feedback. For each method, select Yes if it helps tailor the speaker's message, or No if it does not.",
+    statements: [
+      { text: "Observe the audience for positive and negative body language.", correct: "True" },
+      { text: "Distribute a post-presentation evaluation to attendees and email clarification notes a few days later.", correct: "True" },
+      { text: "Measure product sales after each presentation.", correct: "False" },
+      { text: "Observe how many audience members stay afterward.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-11-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 11,
+    type: "yes_no",
+    text: "You are a graduate teaching assistant tutoring 30 first-year Business Communication students before a midterm exam. Most students appear confused by the information you are presenting, and you need to engage them to expand mutual understanding and learning. For each interaction, select Yes if it expands mutual understanding and learning, or No if it does not.",
+    statements: [
+      { text: "Analyze students' assignment questions.", correct: "True" },
+      { text: "Identify areas of confusion and explain them in a different way.", correct: "True" },
+      { text: "Ask students if they have any questions.", correct: "True" },
+      { text: "Review all topics from the beginning once more.", correct: "False" },
+      { text: "Provide a handout of basic business terms and definitions.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-12-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 12,
+    type: "yes_no",
+    text: "Your new employer assigned you to a project team, and you want to make a good impression by contributing constructively. For each statement, select Yes if it is a constructive contribution, or No if it is not.",
+    statements: [
+      { text: "Ask the team to verify your understanding of the project goals and the steps to achieve them.", correct: "True" },
+      { text: "Ask your employer how they want you to contribute to the team's success.", correct: "True" },
+      { text: "Speak up immediately and interrupt any team member presenting an idea you disagree with.", correct: "False" },
+      { text: "Explain to the team that your work, decisions, and effort will not affect the team.", correct: "False" }
+    ]
+  },
+  {
+    id: "lv3-gm2-13-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 13,
+    type: "multiple_choice",
+    text: "You use Google Chrome and want to add an extension that automatically displays Spanish websites in English. Which extension enables Chrome to display Spanish websites in English?",
+    options: [
+      { key: "A", text: "Read-a-Loud" },
+      { key: "B", text: "Dark Reader" },
+      { key: "C", text: "Google Translate" },
+      { key: "D", text: "Screencastify" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm2-14-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 14,
+    type: "multiple_choice",
+    text: "You are traveling and your smartphone has not received text messages for a few hours, though a friend just called to say she sent several texts. Now your phone cannot make outgoing calls. What is the first troubleshooting step you should take with your smartphone?",
+    options: [
+      { key: "A", text: "Turn your phone off and back on" },
+      { key: "B", text: "Perform a factory reset" },
+      { key: "C", text: "Replace the SIM card if you have one" },
+      { key: "D", text: "Call technical support" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-15-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 15,
+    type: "multiple_choice",
+    text: "Which type of creative work does Creative Commons NOT license?",
+    options: [
+      { key: "A", text: "Artwork" },
+      { key: "B", text: "Software" },
+      { key: "C", text: "Movies" },
+      { key: "D", text: "Music" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm2-16-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 16,
+    type: "multiple_choice",
+    text: "Your smartphone has Firefox, Google Chrome, and the phone manufacturer's browser installed, and web links currently open in the manufacturer's browser. You want websites to open automatically in Firefox. On an Android or iPhone smartphone, where can you change the setting that controls the default browser?",
+    options: [
+      { key: "A", text: "Task Manager" },
+      { key: "B", text: "In your phone's app store" },
+      { key: "C", text: "Email settings" },
+      { key: "D", text: "In the browser / device default app settings" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm2-17-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 17,
+    type: "multiple_choice",
+    text: "What is one of the most important actions you can take to protect your privacy after browsing the Internet?",
+    options: [
+      { key: "A", text: "Clear your browser cookies" },
+      { key: "B", text: "Use different browsers" },
+      { key: "C", text: "Use the same login credentials and password across multiple websites" },
+      { key: "D", text: "Stay signed in to the last website you visited" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-18-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 18,
+    type: "multiple_choice",
+    text: "What is the best way to maintain online privacy at your workplace?",
+    options: [
+      { key: "A", text: "Clear all cookies after doing personal shopping on your work computer" },
+      { key: "B", text: "Make sure no one is watching when you browse the Internet" },
+      { key: "C", text: "Send personal emails using your work account" },
+      { key: "D", text: "Do not use work devices for personal activities" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm2-19-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 19,
+    type: "multiple_choice",
+    text: "Which two actions are most likely to keep someone informed about technological advancements? (Choose two)",
+    options: [
+      { key: "A", text: "Watching movies produced using technology" },
+      { key: "B", text: "Joining technology groups on social media and reading their posts" },
+      { key: "C", text: "Using a computer device every day" },
+      { key: "D", text: "Subscribing to a technology news feed" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-gm2-20-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 20,
+    type: "multiple_choice",
+    text: "You are searching a job database for \"Project Manager\" roles involving SQL, but you do not speak Spanish. Searching \"Project Manager\" alone returns too many irrelevant results or ones requiring Spanish. Which Boolean search query returns project manager roles involving SQL, excluding Spanish?",
+    options: [
+      { key: "A", text: "\"Project Manager\" AND NOT SQL AND Spanish" },
+      { key: "B", text: "\"Project Manager\" AND SQL AND Spanish" },
+      { key: "C", text: "\"Project Manager\" AND NOT (SQL OR Spanish)" },
+      { key: "D", text: "\"Project Manager\" AND SQL AND NOT Spanish" }
+    ],
+    correctKeys: ["D"]
+  },
+  {
+    id: "lv3-gm2-21-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 21,
+    type: "multiple_choice",
+    text: "Which software suite is best for capturing and editing video, audio, and image content?",
+    options: [
+      { key: "A", text: "Adobe Creative Suite" },
+      { key: "B", text: "Microsoft Office" },
+      { key: "C", text: "Apple iWorks" },
+      { key: "D", text: "Google Docs" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-22-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 22,
+    type: "multiple_choice",
+    text: "You need to create a series of organizational charts. Which business software helps you quickly generate hierarchical diagrams?",
+    options: [
+      { key: "A", text: "Adobe Illustrator" },
+      { key: "B", text: "Intuit QuickBooks" },
+      { key: "C", text: "Microsoft PowerPoint" },
+      { key: "D", text: "Microsoft Excel" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm2-23-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 23,
+    type: "multiple_choice",
+    text: "Which two software tools are best suited for creating diagrams? (Choose two)",
+    options: [
+      { key: "A", text: "SmartDraw" },
+      { key: "B", text: "Intuit QuickBooks" },
+      { key: "C", text: "Adobe Illustrator" },
+      { key: "D", text: "Microsoft Visio" },
+      { key: "E", text: "Affinity Designer" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-gm2-24-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 24,
+    type: "multiple_choice",
+    text: "Which two actions create a new version in the cloud in Google Docs / Drive? (Choose two)",
+    options: [
+      { key: "A", text: "Adding a comment to a Google Doc" },
+      { key: "B", text: "Uploading a new file" },
+      { key: "C", text: "Copying a folder" },
+      { key: "D", text: "Viewing the contents of a folder" },
+      { key: "E", text: "Downloading a file" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-gm2-25-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 25,
+    type: "multiple_choice",
+    text: "Which storage size represents the largest capacity?",
+    options: [
+      { key: "A", text: "128 megabytes (MB)" },
+      { key: "B", text: "4 petabytes (PB)" },
+      { key: "C", text: "32 gigabytes (GB)" },
+      { key: "D", text: "8 terabytes (TB)" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm2-26-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 26,
+    type: "multiple_choice",
+    text: "How does color contrast affect users with visual impairments?",
+    options: [
+      { key: "A", text: "Adding many colors helps visually impaired users focus more easily" },
+      { key: "B", text: "Color contrast has no effect on visually impaired users" },
+      { key: "C", text: "Increasing contrast between an object and its background makes the object easier to see" },
+      { key: "D", text: "Increasing contrast between an object and its background makes the object harder to see" }
+    ],
+    correctKeys: ["C"]
+  },
+  {
+    id: "lv3-gm2-27-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 27,
+    type: "multiple_choice",
+    text: "Which three actions can improve readability? (Choose three)",
+    options: [
+      { key: "A", text: "Using many different text colors" },
+      { key: "B", text: "Keeping line length short, around 66 characters" },
+      { key: "C", text: "Using a font size between 15–25px" },
+      { key: "D", text: "Mixing bright red and green fonts" },
+      { key: "E", text: "Adjusting spacing between lines" },
+      { key: "F", text: "Using faint shades of text" }
+    ],
+    correctKeys: ["B", "C", "E"]
+  },
+  {
+    id: "lv3-gm2-28-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 28,
+    type: "multiple_choice",
+    text: "Which two webpage elements appropriately call for alternative text (alt text)? (Choose two)",
+    options: [
+      { key: "A", text: "Lengthy URL" },
+      { key: "B", text: "Caption" },
+      { key: "C", text: "Index" },
+      { key: "D", text: "Image" },
+      { key: "E", text: "Table of Contents" }
+    ],
+    correctKeys: ["A", "D"]
+  },
+  {
+    id: "lv3-gm2-29-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 29,
+    type: "multiple_choice",
+    text: "Which three metals are recovered or recycled from e-waste? (Choose three)",
+    options: [
+      { key: "A", text: "Titanium" },
+      { key: "B", text: "Gold" },
+      { key: "C", text: "Copper" },
+      { key: "D", text: "Silver" },
+      { key: "E", text: "Iron" },
+      { key: "F", text: "Tin" }
+    ],
+    correctKeys: ["B", "C", "D"]
+  },
+  {
+    id: "lv3-gm2-30-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 30,
+    type: "multiple_choice",
+    text: "Which two skills are declining in society due to reliance on technology? (Choose two)",
+    options: [
+      { key: "A", text: "Dexterity" },
+      { key: "B", text: "Map navigation" },
+      { key: "C", text: "Organization" },
+      { key: "D", text: "Depth perception" },
+      { key: "E", text: "Mental arithmetic" }
+    ],
+    correctKeys: ["B", "E"]
+  },
+  {
+    id: "lv3-gm2-31-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 31,
+    type: "multiple_choice",
+    text: "Which two actions should you take before selling your laptop to someone else? (Choose two)",
+    options: [
+      { key: "A", text: "Flash the BIOS" },
+      { key: "B", text: "Format your hard drive" },
+      { key: "C", text: "Remove the RAM" },
+      { key: "D", text: "Wipe / erase all storage devices" },
+      { key: "E", text: "Deauthorize software licenses" }
+    ],
+    correctKeys: ["B", "D"]
+  },
+  {
+    id: "lv3-gm2-32-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 32,
+    type: "multiple_choice",
+    text: "Which two authentication factors are paired to form multi-factor authentication? (Choose two)",
+    options: [
+      { key: "A", text: "Something you know" },
+      { key: "B", text: "Something you have" },
+      { key: "C", text: "Something you imagine" },
+      { key: "D", text: "Something you see" },
+      { key: "E", text: "Something you smell" }
+    ],
+    correctKeys: ["A", "B"]
+  },
+  {
+    id: "lv3-gm2-33-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 33,
+    type: "multiple_choice",
+    text: "When you arrive at work, your team lead calls you into her office looking frustrated and says: \"You are regularly late in the morning and I have to answer your calls until you arrive, which means I don't get my work done!\" How should you respond to clarify her message?",
+    options: [
+      { key: "A", text: "Sometimes I have trouble waking up after gaming on my computer all night" },
+      { key: "B", text: "So you're frustrated when I'm late because you have to cover my calls?" },
+      { key: "C", text: "I can really relate to what you're saying. I hate when you're late too" },
+      { key: "D", text: "Do you actually have that much work to do?" }
+    ],
+    correctKeys: ["B"]
+  },
+  {
+    id: "lv3-gm2-34-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 34,
+    type: "multiple_choice",
+    text: "Your community college posts a notice: \"ATTENTION STUDENTS: Starting October 15, the swimming pool will close for renovation until June 1. All university-sponsored swimming activities are suspended until renovations are complete. City officials have offered free access to the city recreation center for students presenting their student ID. We apologize for the inconvenience.\" Which two statements accurately identify the issues communicated?",
+    options: [
+      { key: "A", text: "The college is replacing the pool with a recreation center. The on-campus pool closes October 15." },
+      { key: "B", text: "The city closed the university swimming pool." },
+      { key: "C", text: "Students swim free at the city recreation center year-round just by showing their ID." },
+      { key: "D", text: "The pool will be closed from October 15 to June 1 for renovation." },
+      { key: "E", text: "University-sponsored swimming activities are temporarily suspended, though students can swim free at the city recreation center." }
+    ],
+    correctKeys: ["D", "E"]
+  },
+  {
+    id: "lv3-gm2-35-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 35,
+    type: "multiple_choice",
+    text: "Your supervisor promotes you to night manager at a small retail store and gives a checklist: • Close the register, count cash, and lock it in the safe. • Inventory any shipments arriving that day. • Set the alarm. • Lock the store. Which response best ensures you understand the instructions?",
+    options: [
+      { key: "A", text: "In what sequence should I complete these tasks?" },
+      { key: "B", text: "What happens if no shipment arrives to inventory?" },
+      { key: "C", text: "Which task is the most important?" },
+      { key: "D", text: "What happens if I don't have time to do all of these?" }
+    ],
+    correctKeys: ["A"]
+  },
+  {
+    id: "lv3-gm2-36-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 36,
+    type: "matching",
+    text: "You work in a video conferencing support call center and receive a call from an upset customer who cannot connect to her company's livestream. Place the resolution steps in the correct order.",
+    pairs: [
+      { left: "Greet the customer in a friendly tone and ask her to describe the issue", right: "Step 1" },
+      { left: "Ask appropriate questions to verify whether the customer has the minimum hardware and software required for video conferencing", right: "Step 2" },
+      { left: "If the customer lacks minimum hardware and software, gently inform her she cannot join the video conference and encourage her to speak with her company supervisor", right: "Step 3" },
+      { left: "If the customer meets hardware and software requirements, reset her connection and instruct her to restart and sign back in", right: "Step 4" },
+      { left: "Reassure the customer that you will help her", right: "Step 5" },
+      { left: "Log the call—including identified issues, possible solutions, and actions taken—and mark it resolved or escalate to the appropriate team member for follow-up", right: "Step 6" }
+    ]
+  },
+  {
+    id: "lv3-gm2-37-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 37,
+    type: "matching",
+    text: "You want to create a mobile game app. Place the steps for creating a game app in the correct order.",
+    pairs: [
+      { left: "Turn your game idea into a story by answering questions about your characters", right: "Step 1" },
+      { left: "Plan how to make the game engaging", right: "Step 2" },
+      { left: "Design compelling artwork", right: "Step 3" },
+      { left: "Integrate a monetization strategy", right: "Step 4" },
+      { left: "Choose a coding platform", right: "Step 5" },
+      { left: "Select appropriate developers", right: "Step 6" }
+    ]
+  },
+  {
+    id: "lv3-gm2-38-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 38,
+    type: "matching",
+    text: "You are researching intellectual property protection, specifically infringement or misappropriation. Match each intellectual property type on the left to its description of infringement/misappropriation on the right.",
+    pairs: [
+      { left: "Copyright", right: "Reproducing, distributing, displaying, or performing a work, or creating derivative works without the copyright owner's permission" },
+      { left: "Patent", right: "Using or selling a patented invention without authorization from the intellectual property owner" },
+      { left: "Trade Secrets", right: "Theft or misappropriation for economic purposes or to benefit foreign powers is a federal crime" },
+      { left: "Trademark", right: "Using a logo or name confusingly similar to one used by another party" }
+    ]
+  },
+  {
+    id: "lv3-gm2-39-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 39,
+    type: "matching",
+    text: "You need a photo for a class presentation and must select an appropriate Creative Commons license while following intellectual property guidelines. Match each Creative Commons license on the left to its condition on the right.",
+    pairs: [
+      { left: "CC BY-NC", right: "Allows non-commercial use of the work only" },
+      { left: "CC-BY", right: "Attribution must be given to the creator" },
+      { left: "CC BY-SA", right: "Adaptations must be shared under the same license terms" },
+      { left: "CC BY-ND", right: "No derivatives or adaptations of the work are permitted" }
+    ]
+  },
+  {
+    id: "lv3-gm2-40-en",
+    language: "en",
+    levelId: "level-3",
+    subsetId: "GM2",
+    questionNumber: 40,
+    type: "matching",
+    text: "Before distributing an audio recording, you want to identify file formats and their characteristics. Match each format on the left to its description on the right.",
+    pairs: [
+      { left: "MP4", right: "Container format capable of holding audio, video, and other media as data rather than code" },
+      { left: "WMA", right: "A Windows-based alternative to the more common and widely supported MP3 file format" },
+      { left: "MP3", right: "Uses compression to save space while maintaining near-original audio quality" },
+      { left: "WAV", right: "Commonly used on Windows systems" }
+    ]
+  },
+
 // Dữ liệu câu hỏi Level 3 — GM1 - English
   {
     id: "lv3-gm1-01-en",
